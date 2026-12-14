@@ -1,10 +1,10 @@
 {
   "network": "zksyncsepolia",
   "acmAddress": "0xD07f543d47c3a8997D6079958308e981AC14CD01",
-  "height": 8602150,
-  "updatedAt": "2026-09-29T08:33:45.941Z",
+  "height": 8968743,
+  "updatedAt": "2026-12-09T06:59:32.033Z",
   "verified": true,
-  "verifiedAt": "2026-07-27T16:41:05.677Z",
+  "verifiedAt": "2026-12-09T06:59:49.826Z",
   "schemaVersion": 1,
   "contracts": [
     {

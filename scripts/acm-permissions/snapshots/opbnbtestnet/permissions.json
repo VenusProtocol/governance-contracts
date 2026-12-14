@@ -1,10 +1,10 @@
 {
   "network": "opbnbtestnet",
   "acmAddress": "0x049f77F7046266d27C3bC96376f53C17Ef09c986",
-  "height": 207445996,
-  "updatedAt": "2026-09-29T08:34:05.823Z",
+  "height": 233671713,
+  "updatedAt": "2026-12-14T05:47:50.088Z",
   "verified": true,
-  "verifiedAt": "2026-07-27T16:40:56.269Z",
+  "verifiedAt": "2026-12-14T05:47:58.076Z",
   "schemaVersion": 1,
   "contracts": [
     {

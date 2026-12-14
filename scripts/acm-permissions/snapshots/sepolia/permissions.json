@@ -1,10 +1,10 @@
 {
   "network": "sepolia",
   "acmAddress": "0xbf705C00578d43B6147ab4eaE04DBBEd1ccCdc96",
-  "height": 11806497,
-  "updatedAt": "2026-09-29T08:33:47.326Z",
+  "height": 12333984,
+  "updatedAt": "2026-12-14T05:47:36.703Z",
   "verified": true,
-  "verifiedAt": "2026-07-27T16:41:03.820Z",
+  "verifiedAt": "2026-12-14T05:47:56.692Z",
   "schemaVersion": 1,
   "contracts": [
     {

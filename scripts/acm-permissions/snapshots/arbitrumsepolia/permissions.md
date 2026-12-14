@@ -1,6 +1,6 @@
 # ACM Permissions — arbitrumsepolia
 
-Snapshot block: 313892667 · Updated: 2026-09-29 · Contracts: 25 · Permissions: 138 · Verification: ✅ verified on-chain (as of 2026-09-29)
+Snapshot block: 337558158 · Updated: 2026-12-14 · Contracts: 25 · Permissions: 138 · Verification: ✅ verified on-chain (as of 2026-12-14)
 
 ## 0x6866b2BDaaEf6648ddd5b678B3e9f3352bF3d2A5 (`0x6866b2BDaaEf6648ddd5b678B3e9f3352bF3d2A5`)
 

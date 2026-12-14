@@ -1,6 +1,6 @@
 # ACM Permissions — bsctestnet
 
-Snapshot block: 133830834 · Updated: 2026-09-29 · Contracts: 121 · Permissions: 790 · Verification: ✅ verified on-chain (as of 2026-09-29)
+Snapshot block: 148374344 · Updated: 2026-12-14 · Contracts: 132 · Permissions: 897 · Verification: ✅ verified on-chain (as of 2026-12-14)
 
 ## 0x05968239d978601146D3e50eE1F29e8571249fB0 (`0x05968239d978601146D3e50eE1F29e8571249fB0`)
 
@@ -19,24 +19,24 @@ Snapshot block: 133830834 · Updated: 2026-09-29 · Contracts: 121 · Permission
 | `setMinAmountToConvert(uint256)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
 | `setPoolsAssetsDirectTransfer(address[],address[][],bool[][])` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
 
-## 0x11960c84d6c4F2a978a12372721C3A6A88C78f4c (`0x11960c84d6c4F2a978a12372721C3A6A88C78f4c`)
+## 0x09F7D0E84BB31D55216f010afcF0bE8A9d88324A (`0x09F7D0E84BB31D55216f010afcF0bE8A9d88324A`)
 
 | Function | Grantees |
 | --- | --- |
-| `enterMarketForAccount(address,address)` | 0xbB3304B6a1eB1d48E1d2EE78eadDadD4024DF358, Guardian |
+| `enterMarketForAccount(address,address)` | CollateralGateway, Guardian |
 | `setActionsPaused(address[],uint256[],bool)` | Guardian |
-| `setAllowedLiquidator(address,bool)` | Guardian, NormalTimelock |
-| `setAllowedSupplier(address,address,bool)` | Guardian, NormalTimelock |
-| `setCloseFactor(uint256)` | 0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B |
-| `setCollateralFactor(address,uint256,uint256)` | 0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B |
-| `setForcedLiquidation(address,bool)` | Guardian, NormalTimelock |
-| `setLiquidationAllowlistEnabled(bool)` | Guardian, NormalTimelock |
-| `setLiquidationIncentive(uint256)` | 0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B |
-| `setMarketBorrowCaps(address[],uint256[])` | 0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B |
-| `setMarketLiquidationIncentive(address,uint256)` | Guardian, NormalTimelock |
-| `setMarketSupplyCaps(address[],uint256[])` | 0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B |
-| `setMinLiquidatableCollateral(uint256)` | 0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B |
-| `setSupplyAllowlistEnabled(address,bool)` | Guardian, NormalTimelock |
+| `setAllowedLiquidator(address,bool)` | Guardian |
+| `setAllowedSupplier(address,address,bool)` | Guardian |
+| `setCloseFactor(uint256)` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setCollateralFactor(address,uint256,uint256)` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setForcedLiquidation(address,bool)` | Guardian |
+| `setLiquidationAllowlistEnabled(bool)` | Guardian |
+| `setLiquidationIncentive(uint256)` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setMarketBorrowCaps(address[],uint256[])` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setMarketLiquidationIncentive(address,uint256)` | Guardian |
+| `setMarketSupplyCaps(address[],uint256[])` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setMinLiquidatableCollateral(uint256)` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setSupplyAllowlistEnabled(address,bool)` | Guardian |
 | `unlistMarket(address)` | Guardian |
 
 ## 0x18F2543DCCD09dEb0e28575008CD24c0700e964B (`0x18F2543DCCD09dEb0e28575008CD24c0700e964B`)
@@ -130,13 +130,6 @@ Snapshot block: 133830834 · Updated: 2026-09-29 · Contracts: 121 · Permission
 | `pauseFundsTransfer()` | Guardian |
 | `resumeFundsTransfer()` | Guardian |
 | `setTokensDistributionSpeed(address[],uint256[])` | Guardian |
-
-## 0x309bC6e25672fDBCFa09D76bAA68be59f215f98d (`0x309bC6e25672fDBCFa09D76bAA68be59f215f98d`)
-
-| Function | Grantees |
-| --- | --- |
-| `setDirectPrice(address,uint256)` | NormalTimelock |
-| `setTokenConfig(TokenConfig)` | NormalTimelock |
 
 ## 0x31DEb4D1326838522697f7a012992f0824d80f2b (`0x31DEb4D1326838522697f7a012992f0824d80f2b`)
 
@@ -283,6 +276,30 @@ Snapshot block: 133830834 · Updated: 2026-09-29 · Contracts: 121 · Permission
 | `unpauseResource(address)` | Guardian |
 | `updateResourceAdapter(address,address)` | Guardian |
 
+## 0x55C571844021044F1E57d0D019e1d0A9541dc1e0 (`0x55C571844021044F1E57d0D019e1d0A9541dc1e0`)
+
+| Function | Grantees |
+| --- | --- |
+| `addPair(address,address,uint8,address,uint8,address)` | Guardian, NormalTimelock |
+| `forceBuy(uint32,uint256,uint256)` | Guardian, NormalTimelock |
+| `pause()` | Guardian, NormalTimelock |
+| `setAllowedRouter(address,bool)` | Guardian, NormalTimelock |
+| `setBuyBounds(uint8,uint8)` | Guardian, NormalTimelock |
+| `setFeeRate(uint16)` | Guardian, NormalTimelock |
+| `setForceBuyMaxDeviation(uint16)` | Guardian, NormalTimelock |
+| `setKeeper(address,bool)` | Guardian, NormalTimelock |
+| `setMaxFeeRate(uint16)` | Guardian, NormalTimelock |
+| `setMaxOracleDeviation(uint16)` | Guardian, NormalTimelock |
+| `setMaxSlippage(uint16)` | Guardian, NormalTimelock |
+| `setMinAmountPerBuy(address,uint256)` | Guardian, NormalTimelock |
+| `setPairEnabled(uint32,bool)` | Guardian, NormalTimelock |
+| `setPairPaused(uint32,bool)` | Guardian, NormalTimelock |
+| `setReserve(address)` | Guardian, NormalTimelock |
+| `setSwapHelper(address)` | Guardian, NormalTimelock |
+| `setYieldSource(uint32,uint8,uint8,address)` | Guardian, NormalTimelock |
+| `sweepToken(address,address)` | Guardian, NormalTimelock |
+| `unpause()` | Guardian, NormalTimelock |
+
 ## 0x5A53efCa9ac93c6456d60E3c33839e3F06BA9356 (`0x5A53efCa9ac93c6456d60E3c33839e3F06BA9356`)
 
 | Function | Grantees |
@@ -331,6 +348,12 @@ Snapshot block: 133830834 · Updated: 2026-09-29 · Contracts: 121 · Permission
 | `addTokenConverter(address)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
 | `removeTokenConverter(address)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
 
+## 0x67BB7ac021Fd37a226B7A99bA27EEE382f7c5E5b (`0x67BB7ac021Fd37a226B7A99bA27EEE382f7c5E5b`)
+
+| Function | Grantees |
+| --- | --- |
+| `updateResourceAdapter(address,address)` | NormalTimelock |
+
 ## 0x67dD3aD52f6b575654651B5228de88fEF9462724 (`0x67dD3aD52f6b575654651B5228de88fEF9462724`)
 
 | Function | Grantees |
@@ -360,6 +383,26 @@ Snapshot block: 133830834 · Updated: 2026-09-29 · Contracts: 121 · Permission
 | `setSendVersion(uint16)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
 | `setTrustedRemoteAddress(uint16,bytes)` | NormalTimelock |
 | `unpause()` | CriticalTimelock, FastTrackTimelock, Guardian, NormalTimelock |
+
+## 0x816e020b760819c640844fed22225E8056304a47 (`0x816e020b760819c640844fed22225E8056304a47`)
+
+| Function | Grantees |
+| --- | --- |
+| `enterMarketForAccount(address,address)` | CollateralGateway, Guardian |
+| `setActionsPaused(address[],uint256[],bool)` | Guardian |
+| `setAllowedLiquidator(address,bool)` | Guardian |
+| `setAllowedSupplier(address,address,bool)` | Guardian |
+| `setCloseFactor(uint256)` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setCollateralFactor(address,uint256,uint256)` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setForcedLiquidation(address,bool)` | Guardian |
+| `setLiquidationAllowlistEnabled(bool)` | Guardian |
+| `setLiquidationIncentive(uint256)` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setMarketBorrowCaps(address[],uint256[])` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setMarketLiquidationIncentive(address,uint256)` | Guardian |
+| `setMarketSupplyCaps(address[],uint256[])` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setMinLiquidatableCollateral(uint256)` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setSupplyAllowlistEnabled(address,bool)` | Guardian |
+| `unlistMarket(address)` | Guardian |
 
 ## 0x84e96554776607E5Ba78aeC299a81b70D03a53D6 (`0x84e96554776607E5Ba78aeC299a81b70D03a53D6`)
 
@@ -417,31 +460,6 @@ Snapshot block: 133830834 · Updated: 2026-09-29 · Contracts: 121 · Permission
 | `unpauseHub()` | CriticalTimelock, FastTrackTimelock, Guardian, NormalTimelock |
 | `unpauseYieldGroup(address)` | CriticalTimelock, FastTrackTimelock, Guardian, NormalTimelock |
 
-## 0x8DFF12277C44E73cbF551ceB6E5Ae1eD4CC85542 (`0x8DFF12277C44E73cbF551ceB6E5Ae1eD4CC85542`)
-
-| Function | Grantees |
-| --- | --- |
-| `addResource(address,address)` | NormalTimelock |
-| `cancelDepositRequest(address)` | Guardian, NormalTimelock |
-| `cancelRedeemRequest(address)` | Guardian, NormalTimelock |
-| `claimCancelDeposit(address)` | 0x55DBc82609005A0204008790852457dF1F979093, Guardian, NormalTimelock |
-| `claimCancelRedeem(address)` | 0x55DBc82609005A0204008790852457dF1F979093, Guardian, NormalTimelock |
-| `claimDeposit(address)` | 0x55DBc82609005A0204008790852457dF1F979093, Guardian, NormalTimelock |
-| `claimRedeem(address)` | 0x55DBc82609005A0204008790852457dF1F979093, Guardian, NormalTimelock |
-| `forceRemoveResource(address)` | NormalTimelock |
-| `pauseResource(address)` | NormalTimelock |
-| `removeResource(address)` | NormalTimelock |
-| `requestRedeem(address,uint256)` | Guardian, NormalTimelock |
-| `setInnerDepositQueue(address[])` | NormalTimelock |
-| `setInnerWithdrawQueue(address[])` | NormalTimelock |
-| `setNavGuardEnabled(address,bool,bool)` | Guardian, NormalTimelock |
-| `setNavGuardRate(address,uint16,uint16,uint16,uint32,bool,bool)` | Guardian, NormalTimelock |
-| `setNavGuardSnapshot(address,uint128,uint64)` | Guardian, NormalTimelock |
-| `setSpotAPYBps(address,uint64)` | Guardian, NormalTimelock |
-| `sweep(address,address)` | NormalTimelock |
-| `unpauseResource(address)` | NormalTimelock |
-| `updateResourceAdapter(address,address)` | NormalTimelock |
-
 ## 0x9084aFAaa6b06171B59Ce629295c86c8974CcEF8 (`0x9084aFAaa6b06171B59Ce629295c86c8974CcEF8`)
 
 | Function | Grantees |
@@ -482,21 +500,27 @@ Snapshot block: 133830834 · Updated: 2026-09-29 · Contracts: 121 · Permission
 
 | Function | Grantees |
 | --- | --- |
-| `enterMarketForAccount(address,address)` | Guardian |
-| `setActionsPaused(address[],uint256[],bool)` | Guardian |
+| `enterMarketForAccount(address,address)` | CollateralGateway, Guardian |
+| `setActionsPaused(address[],uint256[],bool)` | EBrake / EBrake_Proxy, Guardian |
 | `setAllowedLiquidator(address,bool)` | Guardian |
 | `setAllowedSupplier(address,address,bool)` | Guardian |
-| `setCloseFactor(uint256)` | 0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B |
-| `setCollateralFactor(address,uint256,uint256)` | 0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B |
+| `setCloseFactor(uint256)` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setCollateralFactor(address,uint256,uint256)` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
 | `setForcedLiquidation(address,bool)` | Guardian |
 | `setLiquidationAllowlistEnabled(bool)` | Guardian |
-| `setLiquidationIncentive(uint256)` | 0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B |
-| `setMarketBorrowCaps(address[],uint256[])` | 0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B |
+| `setLiquidationIncentive(uint256)` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setMarketBorrowCaps(address[],uint256[])` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
 | `setMarketLiquidationIncentive(address,uint256)` | Guardian |
-| `setMarketSupplyCaps(address[],uint256[])` | 0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B |
-| `setMinLiquidatableCollateral(uint256)` | 0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B |
+| `setMarketSupplyCaps(address[],uint256[])` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setMinLiquidatableCollateral(uint256)` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
 | `setSupplyAllowlistEnabled(address,bool)` | Guardian |
 | `unlistMarket(address)` | Guardian |
+
+## 0xB373788761b54258e69757D9A35715Be4e257CB7 (`0xB373788761b54258e69757D9A35715Be4e257CB7`)
+
+| Function | Grantees |
+| --- | --- |
+| `updateResourceAdapter(address,address)` | NormalTimelock |
 
 ## 0xB46BDd025F8FB78eD5174155F74Cb452DF15d6D4 (`0xB46BDd025F8FB78eD5174155F74Cb452DF15d6D4`)
 
@@ -505,6 +529,30 @@ Snapshot block: 133830834 · Updated: 2026-09-29 · Contracts: 121 · Permission
 | `addOrRemoveAssetFromPrime(address,bool)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
 | `addOrUpdateDistributionConfigs(DistributionConfig[])` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
 | `removeDistributionConfig(Schema,address)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
+
+## 0xc039F3D5C111a7e6B1B9515CcFe6Ae4C564c4546 (`0xc039F3D5C111a7e6B1B9515CcFe6Ae4C564c4546`)
+
+| Function | Grantees |
+| --- | --- |
+| `addPair(address,address,uint8,address,uint8,address)` | Guardian, NormalTimelock |
+| `forceBuy(uint32,uint8)` | Guardian, NormalTimelock |
+| `pause()` | Guardian, NormalTimelock |
+| `setAllowedRouter(address,bool)` | Guardian, NormalTimelock |
+| `setBuyBounds(uint8,uint8)` | Guardian, NormalTimelock |
+| `setFallbackRoute(uint32,address,bytes)` | Guardian, NormalTimelock |
+| `setFallbackSlippage(uint16)` | Guardian, NormalTimelock |
+| `setFeeRate(uint16)` | Guardian, NormalTimelock |
+| `setKeeper(address,bool)` | Guardian, NormalTimelock |
+| `setMaxFeeRate(uint16)` | Guardian, NormalTimelock |
+| `setMaxOracleDeviation(uint16)` | Guardian, NormalTimelock |
+| `setMaxParts(uint8)` | Guardian, NormalTimelock |
+| `setMaxSlippage(uint16)` | Guardian, NormalTimelock |
+| `setMinAmountPerBuy(address,uint256)` | Guardian, NormalTimelock |
+| `setPairEnabled(uint32,bool)` | Guardian, NormalTimelock |
+| `setReserve(address)` | Guardian, NormalTimelock |
+| `setYieldSource(uint32,uint8,uint8,address)` | Guardian, NormalTimelock |
+| `sweepToken(address,address)` | Guardian, NormalTimelock |
+| `unpause()` | Guardian, NormalTimelock |
 
 ## 0xc9cc8D6F8dE76943B8f34C8aA730A0e892322f28 (`0xc9cc8D6F8dE76943B8f34C8aA730A0e892322f28`)
 
@@ -530,6 +578,26 @@ Snapshot block: 133830834 · Updated: 2026-09-29 · Contracts: 121 · Permission
 | `setTokenConfig(TokenConfig)` | NormalTimelock |
 | `setTokenConfigs(TokenConfig[])` | NormalTimelock |
 | `unpause()` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
+
+## 0xDbDC68fd35949eeF4d3F084e9B2C5Bbe3b221926 (`0xDbDC68fd35949eeF4d3F084e9B2C5Bbe3b221926`)
+
+| Function | Grantees |
+| --- | --- |
+| `enterMarketForAccount(address,address)` | CollateralGateway, Guardian |
+| `setActionsPaused(address[],uint256[],bool)` | Guardian |
+| `setAllowedLiquidator(address,bool)` | Guardian |
+| `setAllowedSupplier(address,address,bool)` | Guardian |
+| `setCloseFactor(uint256)` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setCollateralFactor(address,uint256,uint256)` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setForcedLiquidation(address,bool)` | Guardian |
+| `setLiquidationAllowlistEnabled(bool)` | Guardian |
+| `setLiquidationIncentive(uint256)` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setMarketBorrowCaps(address[],uint256[])` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setMarketLiquidationIncentive(address,uint256)` | Guardian |
+| `setMarketSupplyCaps(address[],uint256[])` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setMinLiquidatableCollateral(uint256)` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setSupplyAllowlistEnabled(address,bool)` | Guardian |
+| `unlistMarket(address)` | Guardian |
 
 ## 0xDe0c98BeecA94bf9d5B87D025442F80c076A78D8 (`0xDe0c98BeecA94bf9d5B87D025442F80c076A78D8`)
 
@@ -580,12 +648,27 @@ Snapshot block: 133830834 · Updated: 2026-09-29 · Contracts: 121 · Permission
 | `setTokenConfigs(TokenConfig[])` | NormalTimelock |
 | `setUnderlyingPrice(VBep20Interface,uint256)` | NormalTimelock |
 
+## APROOracle / APROOracle_Proxy (`0x309bC6e25672fDBCFa09D76bAA68be59f215f98d`)
+
+| Function | Grantees |
+| --- | --- |
+| `setDirectPrice(address,uint256)` | NormalTimelock |
+| `setTokenConfig(TokenConfig)` | NormalTimelock |
+
 ## AtlasOracle / AtlasOracle_Proxy (`0x7F00af2f30a55e79311392C98fBBfA629D19b3A5`)
 
 | Function | Grantees |
 | --- | --- |
 | `setDirectPrice(address,uint256)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
 | `setTokenConfig(TokenConfig)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
+
+## AuxiliaryCommandsAggregator / AuxiliaryCommandsAggregator_Proxy (`0x65BF4644a6889A1dB18bad99B3d16cA00D4E504c`)
+
+| Function | Grantees |
+| --- | --- |
+| `addAuthorizedBatchers(address[])` | FastTrackTimelock, Guardian, NormalTimelock |
+| `executeBatch(uint256)` | FastTrackTimelock, NormalTimelock |
+| `removeAuthorizedBatchers(address[])` | FastTrackTimelock, Guardian, NormalTimelock |
 
 ## BinanceOracle / BinanceOracle_Proxy (`0xB58BFDCE610042311Dc0e034a80Cc7776c1D68f5`)
 
@@ -600,6 +683,13 @@ Snapshot block: 133830834 · Updated: 2026-09-29 · Contracts: 121 · Permission
 | --- | --- |
 | `setValidateConfig(ValidateConfig)` | NormalTimelock |
 | `setValidateConfigs(ValidateConfig[])` | NormalTimelock |
+
+## BStockPauseSentinel / BStockPauseSentinel_Proxy (`0xC25b2B657D24380eDd1a1Cff5296385541e85204`)
+
+| Function | Grantees |
+| --- | --- |
+| `setMarketMonitored(address,bool)` | Guardian, NormalTimelock |
+| `setTrustedKeeper(address,bool)` | Guardian, NormalTimelock |
 
 ## BTCBPrimeConverter (`0x989A1993C023a45DA141928921C0dE8fD123b7d1`)
 
@@ -618,6 +708,31 @@ Snapshot block: 133830834 · Updated: 2026-09-29 · Contracts: 121 · Permission
 | `forwardBaseAsset(address,uint256)` | Guardian |
 | `setDailyCapUsd(uint256)` | NormalTimelock |
 | `setSlippageEventUsd(uint256)` | NormalTimelock |
+
+## CentrifugeSource_USDT (`0x8DFF12277C44E73cbF551ceB6E5Ae1eD4CC85542`)
+
+| Function | Grantees |
+| --- | --- |
+| `addResource(address,address)` | NormalTimelock |
+| `cancelDepositRequest(address)` | Guardian, NormalTimelock |
+| `cancelRedeemRequest(address)` | Guardian, NormalTimelock |
+| `claimCancelDeposit(address)` | 0x55DBc82609005A0204008790852457dF1F979093, Guardian, NormalTimelock |
+| `claimCancelRedeem(address)` | 0x55DBc82609005A0204008790852457dF1F979093, Guardian, NormalTimelock |
+| `claimDeposit(address)` | 0x55DBc82609005A0204008790852457dF1F979093, Guardian, NormalTimelock |
+| `claimRedeem(address)` | 0x55DBc82609005A0204008790852457dF1F979093, Guardian, NormalTimelock |
+| `forceRemoveResource(address)` | NormalTimelock |
+| `pauseResource(address)` | NormalTimelock |
+| `removeResource(address)` | NormalTimelock |
+| `requestRedeem(address,uint256)` | Guardian, NormalTimelock |
+| `setInnerDepositQueue(address[])` | NormalTimelock |
+| `setInnerWithdrawQueue(address[])` | NormalTimelock |
+| `setNavGuardEnabled(address,bool,bool)` | Guardian, NormalTimelock |
+| `setNavGuardRate(address,uint16,uint16,uint16,uint32,bool,bool)` | Guardian, NormalTimelock |
+| `setNavGuardSnapshot(address,uint128,uint64)` | Guardian, NormalTimelock |
+| `setSpotAPYBps(address,uint64)` | Guardian, NormalTimelock |
+| `sweep(address,address)` | NormalTimelock |
+| `unpauseResource(address)` | NormalTimelock |
+| `updateResourceAdapter(address,address)` | NormalTimelock |
 
 ## ChainlinkOracle / ChainlinkOracle_Proxy (`0xCeA29f1266e880A1482c06eD656cD08C148BaA32`)
 
@@ -656,6 +771,26 @@ Snapshot block: 133830834 · Updated: 2026-09-29 · Contracts: 121 · Permission
 | `setForcedLiquidation(address,bool)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
 | `setMarketBorrowCaps(address[],uint256[])` | 0x05968239d978601146D3e50eE1F29e8571249fB0 |
 | `setMarketSupplyCaps(address[],uint256[])` | 0x05968239d978601146D3e50eE1F29e8571249fB0 |
+
+## Comptroller_HubSpoke (`0x11960c84d6c4F2a978a12372721C3A6A88C78f4c`)
+
+| Function | Grantees |
+| --- | --- |
+| `enterMarketForAccount(address,address)` | CollateralGateway, Guardian |
+| `setActionsPaused(address[],uint256[],bool)` | EBrake / EBrake_Proxy, Guardian |
+| `setAllowedLiquidator(address,bool)` | Guardian, NormalTimelock |
+| `setAllowedSupplier(address,address,bool)` | Guardian, NormalTimelock |
+| `setCloseFactor(uint256)` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setCollateralFactor(address,uint256,uint256)` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setForcedLiquidation(address,bool)` | Guardian, NormalTimelock |
+| `setLiquidationAllowlistEnabled(bool)` | Guardian, NormalTimelock |
+| `setLiquidationIncentive(uint256)` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setMarketBorrowCaps(address[],uint256[])` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setMarketLiquidationIncentive(address,uint256)` | Guardian, NormalTimelock |
+| `setMarketSupplyCaps(address[],uint256[])` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setMinLiquidatableCollateral(uint256)` | SpokePoolRegistry / SpokePoolRegistry_Proxy |
+| `setSupplyAllowlistEnabled(address,bool)` | Guardian, NormalTimelock |
+| `unlistMarket(address)` | Guardian |
 
 ## Comptroller_LiquidStakedBNB (`0x596B11acAACF03217287939f88d63b51d3771704`)
 
@@ -745,9 +880,11 @@ Snapshot block: 133830834 · Updated: 2026-09-29 · Contracts: 121 · Permission
 
 | Function | Grantees |
 | --- | --- |
-| `decreaseCF(address,uint256)` | DeviationSentinel / DeviationSentinel_Proxy, Executor / Executor_Proxy |
+| `decreaseCF(address,uint256)` | BStockPauseSentinel / BStockPauseSentinel_Proxy, DeviationSentinel / DeviationSentinel_Proxy, Executor / Executor_Proxy |
 | `pauseBorrow(address)` | DeviationSentinel / DeviationSentinel_Proxy, Executor / Executor_Proxy |
-| `pauseHub(address)` | 0x211c38CB5543D1dd589c06ba1a27eDcF0FE25e2f |
+| `pauseHub(address)` | 0x211c38CB5543D1dd589c06ba1a27eDcF0FE25e2f, CriticalTimelock, FastTrackTimelock, Guardian, HubNavDeviationSentinel / HubNavDeviationSentinel_Proxy, NormalTimelock |
+| `pauseHubResource(address,address)` | CriticalTimelock, FastTrackTimelock, Guardian, NormalTimelock |
+| `pauseHubYieldGroup(address)` | CriticalTimelock, FastTrackTimelock, Guardian, NormalTimelock |
 | `pauseSupply(address)` | DeviationSentinel / DeviationSentinel_Proxy, Executor / Executor_Proxy |
 | `setMarketBorrowCaps(address[],uint256[])` | Executor / Executor_Proxy |
 | `setMarketSupplyCaps(address[],uint256[])` | Executor / Executor_Proxy |
@@ -833,6 +970,14 @@ Snapshot block: 133830834 · Updated: 2026-09-29 · Contracts: 121 · Permission
 | `sweep(address,address)` | CriticalTimelock, FastTrackTimelock, Guardian, NormalTimelock |
 | `unpauseHub()` | CriticalTimelock, FastTrackTimelock, Guardian, NormalTimelock |
 | `unpauseYieldGroup(address)` | CriticalTimelock, FastTrackTimelock, Guardian, NormalTimelock |
+
+## HubNavDeviationSentinel / HubNavDeviationSentinel_Proxy (`0x347fBbC71C07496fbBb2fEc5D2a036605F14089D`)
+
+| Function | Grantees |
+| --- | --- |
+| `setHubNavConfig(address,address,uint16,uint16,uint256)` | Guardian, NormalTimelock |
+| `setNavMonitoringEnabled(address,address,bool)` | Guardian, NormalTimelock |
+| `setTrustedKeeper(address,bool)` | Guardian, NormalTimelock |
 
 ## HubRegistry (`0x5346f648029d1D1d1034e09e8AD7a115f5D7A159`)
 
@@ -1093,6 +1238,22 @@ Snapshot block: 133830834 · Updated: 2026-09-29 · Contracts: 121 · Permission
 | `updateNextBidderBlockLimit(uint256)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
 | `updateWaitForFirstBidder(uint256)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
 
+## SpokeSource_USDT (`0xb9Bf8232474aF0A18BbA0CbCc3bA10efD51542e2`)
+
+| Function | Grantees |
+| --- | --- |
+| `addResource(address,address)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
+| `lowerResourceCap(address,uint256)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
+| `pauseResource(address)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
+| `raiseResourceCap(address,uint256)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
+| `removeResource(address)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
+| `setBlocksPerYear(uint256)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
+| `setInnerDepositQueue(address[])` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
+| `setInnerWithdrawQueue(address[])` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
+| `sweep(address,address)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
+| `unpauseResource(address)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
+| `updateResourceAdapter(address,address)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
+
 ## Unitroller / Unitroller_Proxy (`0x94d1820b2D1c7c7452A163983Dc888CEC546b77D`)
 
 | Function | Grantees |
@@ -1106,7 +1267,7 @@ Snapshot block: 133830834 · Updated: 2026-09-29 · Contracts: 121 · Permission
 | `_supportMarket(address)` | Guardian, NormalTimelock |
 | `addPoolMarkets(uint96[],address[])` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
 | `createPool(string)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
-| `enterMarketForAccount(address,address)` | 0xbB3304B6a1eB1d48E1d2EE78eadDadD4024DF358 |
+| `enterMarketForAccount(address,address)` | CollateralGateway |
 | `removePoolMarket(uint96,address)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
 | `seizeVenus(address[],address,address[])` | CriticalTimelock, FastTrackTimelock, Guardian, NormalTimelock |
 | `seizeVenus(address[],address)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
@@ -1358,7 +1519,7 @@ Snapshot block: 133830834 · Updated: 2026-09-29 · Contracts: 121 · Permission
 | `setActionsPaused(address[],uint256[],bool)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
 | `setBlocksPerYear(uint256)` | Guardian |
 | `setCloseFactor(uint256)` | 0x1aF50D1Ee859Bb972384F1f96F3cFCccfC5Ac210, 0x22E7443A271A4A59EcF2c96134B579d60dc15a1A, 0x94911A95B9BB6d83eB7d3623DBCd2C75b6A0316B, 0xF57fdd25224807B1113f40E4F95c5f625fB458E2, NormalTimelock, PoolRegistry / PoolRegistry_Proxy |
-| `setCollateralFactor(address,uint256,uint256)` | 0x1aF50D1Ee859Bb972384F1f96F3cFCccfC5Ac210, 0x22E7443A271A4A59EcF2c96134B579d60dc15a1A, 0x94911A95B9BB6d83eB7d3623DBCd2C75b6A0316B, 0xF57fdd25224807B1113f40E4F95c5f625fB458E2, CriticalTimelock, EBrake / EBrake_Proxy, FastTrackTimelock, Guardian, NormalTimelock, PoolRegistry / PoolRegistry_Proxy |
+| `setCollateralFactor(address,uint256,uint256)` | 0x1aF50D1Ee859Bb972384F1f96F3cFCccfC5Ac210, 0x22E7443A271A4A59EcF2c96134B579d60dc15a1A, 0x94911A95B9BB6d83eB7d3623DBCd2C75b6A0316B, 0xF57fdd25224807B1113f40E4F95c5f625fB458E2, CollateralFactorsRiskSteward / CollateralFactorsRiskSteward_Proxy, CriticalTimelock, EBrake / EBrake_Proxy, FastTrackTimelock, Guardian, NormalTimelock, PoolRegistry / PoolRegistry_Proxy |
 | `setCollateralFactor(uint96,address,uint256,uint256)` | EBrake / EBrake_Proxy |
 | `setDirectPrice(address,uint256)` | 0x93cda8c581e174ae45844EF4F298D79106b201e3, Guardian |
 | `setFeeRecipient(address)` | Guardian |
@@ -1368,13 +1529,13 @@ Snapshot block: 133830834 · Updated: 2026-09-29 · Contracts: 121 · Permission
 | `setGrowthRate(uint256,uint256)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
 | `setInnerDepositQueue(address[])` | Guardian |
 | `setInnerWithdrawQueue(address[])` | Guardian |
-| `setInterestRateModel(address)` | 0x36190f4735A23D67C23AF9F9688617Ec00208Ddd, 0x3d6E0b2a7b389d7942C80657Ef898932e1fD63Cb, 0x6b28f5112f948dC820d302945A2cE06F664C207B, CriticalTimelock, FastTrackTimelock, NormalTimelock |
+| `setInterestRateModel(address)` | 0x36190f4735A23D67C23AF9F9688617Ec00208Ddd, 0x3d6E0b2a7b389d7942C80657Ef898932e1fD63Cb, 0x6b28f5112f948dC820d302945A2cE06F664C207B, CriticalTimelock, FastTrackTimelock, IRMRiskSteward / IRMRiskSteward_Proxy, NormalTimelock |
 | `setIsBorrowAllowed(uint96,address,bool)` | EBrake / EBrake_Proxy |
 | `setLastRewardingBlock(address[],uint32[],uint32[])` | NormalTimelock |
 | `setLiquidationIncentive(uint256)` | 0x1aF50D1Ee859Bb972384F1f96F3cFCccfC5Ac210, 0x22E7443A271A4A59EcF2c96134B579d60dc15a1A, 0x94911A95B9BB6d83eB7d3623DBCd2C75b6A0316B, 0xF57fdd25224807B1113f40E4F95c5f625fB458E2, NormalTimelock, PoolRegistry / PoolRegistry_Proxy |
 | `setManagementFeeBps(uint16)` | Guardian |
-| `setMarketBorrowCaps(address[],uint256[])` | 0x1aF50D1Ee859Bb972384F1f96F3cFCccfC5Ac210, 0x22E7443A271A4A59EcF2c96134B579d60dc15a1A, 0x67dD3aD52f6b575654651B5228de88fEF9462724, 0x94911A95B9BB6d83eB7d3623DBCd2C75b6A0316B, 0x9b40390771cAeEa69DE55EEd176aeDC72d70cA3E, 0xF57fdd25224807B1113f40E4F95c5f625fB458E2, CriticalTimelock, EBrake / EBrake_Proxy, FastTrackTimelock, Guardian, NormalTimelock, PoolRegistry / PoolRegistry_Proxy |
-| `setMarketSupplyCaps(address[],uint256[])` | 0x1aF50D1Ee859Bb972384F1f96F3cFCccfC5Ac210, 0x22E7443A271A4A59EcF2c96134B579d60dc15a1A, 0x67dD3aD52f6b575654651B5228de88fEF9462724, 0x94911A95B9BB6d83eB7d3623DBCd2C75b6A0316B, 0x9b40390771cAeEa69DE55EEd176aeDC72d70cA3E, 0xF57fdd25224807B1113f40E4F95c5f625fB458E2, CriticalTimelock, EBrake / EBrake_Proxy, FastTrackTimelock, Guardian, NormalTimelock, PoolRegistry / PoolRegistry_Proxy |
+| `setMarketBorrowCaps(address[],uint256[])` | 0x1aF50D1Ee859Bb972384F1f96F3cFCccfC5Ac210, 0x22E7443A271A4A59EcF2c96134B579d60dc15a1A, 0x67dD3aD52f6b575654651B5228de88fEF9462724, 0x94911A95B9BB6d83eB7d3623DBCd2C75b6A0316B, 0x9b40390771cAeEa69DE55EEd176aeDC72d70cA3E, 0xF57fdd25224807B1113f40E4F95c5f625fB458E2, CriticalTimelock, EBrake / EBrake_Proxy, FastTrackTimelock, Guardian, MarketCapsRiskSteward / MarketCapsRiskSteward_Proxy, NormalTimelock, PoolRegistry / PoolRegistry_Proxy |
+| `setMarketSupplyCaps(address[],uint256[])` | 0x1aF50D1Ee859Bb972384F1f96F3cFCccfC5Ac210, 0x22E7443A271A4A59EcF2c96134B579d60dc15a1A, 0x67dD3aD52f6b575654651B5228de88fEF9462724, 0x94911A95B9BB6d83eB7d3623DBCd2C75b6A0316B, 0x9b40390771cAeEa69DE55EEd176aeDC72d70cA3E, 0xF57fdd25224807B1113f40E4F95c5f625fB458E2, CriticalTimelock, EBrake / EBrake_Proxy, FastTrackTimelock, Guardian, MarketCapsRiskSteward / MarketCapsRiskSteward_Proxy, NormalTimelock, PoolRegistry / PoolRegistry_Proxy |
 | `setMaxLoopsLimit(uint256)` | NormalTimelock |
 | `setMinLiquidatableCollateral(uint256)` | 0x1aF50D1Ee859Bb972384F1f96F3cFCccfC5Ac210, 0x22E7443A271A4A59EcF2c96134B579d60dc15a1A, 0x94911A95B9BB6d83eB7d3623DBCd2C75b6A0316B, 0xF57fdd25224807B1113f40E4F95c5f625fB458E2, NormalTimelock, PoolRegistry / PoolRegistry_Proxy |
 | `setOuterDepositQueue(address[])` | Guardian |
@@ -1394,6 +1555,7 @@ Snapshot block: 133830834 · Updated: 2026-09-29 · Contracts: 121 · Permission
 | `supportMarket(address)` | 0x1aF50D1Ee859Bb972384F1f96F3cFCccfC5Ac210, 0x22E7443A271A4A59EcF2c96134B579d60dc15a1A, 0x94911A95B9BB6d83eB7d3623DBCd2C75b6A0316B, 0xF57fdd25224807B1113f40E4F95c5f625fB458E2, PoolRegistry / PoolRegistry_Proxy |
 | `swapPoolsAssets(address[],uint256[],address[][])` | Guardian |
 | `sweep(address,address)` | Guardian |
+| `syncReceipt(address,uint256)` | Guardian, NormalTimelock |
 | `unlistMarket(address)` | CriticalTimelock, FastTrackTimelock, NormalTimelock |
 | `unpauseHub()` | Guardian |
 | `unpauseResource(address)` | Guardian |

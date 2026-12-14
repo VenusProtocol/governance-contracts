@@ -1,10 +1,10 @@
 {
   "network": "bsctestnet",
   "acmAddress": "0x45f8a08F534f34A97187626E05d4b6648Eeaa9AA",
-  "height": 133830834,
-  "updatedAt": "2026-09-29T08:33:58.298Z",
+  "height": 148374344,
+  "updatedAt": "2026-12-14T05:47:43.841Z",
   "verified": true,
-  "verifiedAt": "2026-09-29T08:33:58.298Z",
+  "verifiedAt": "2026-12-14T05:48:25.115Z",
   "schemaVersion": 1,
   "contracts": [
     {
@@ -904,6 +904,10 @@
             {
               "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
               "name": "Guardian"
+            },
+            {
+              "address": "0xBf821F512EA224201108303cc6dA200391Eb38aC",
+              "name": "CollateralFactorsRiskSteward / CollateralFactorsRiskSteward_Proxy"
             }
           ],
           "transactions": [
@@ -916,7 +920,8 @@
             "0xae60bf9b56db40e82c4938805332f4e8072e30e9d8934706ebada6185dd22c85",
             "0x7c944ba11b20ff25551b3db77fdec175d0372648d7b4f3cc6f7dd4e567df0e41",
             "0x011c3a491cf6924534a2d11a869f0c696e4baba4fb6a9952760c25e9e8c9c79c",
-            "0x628339bfcba173f6c43a61ecfe3843e3857157ec1d7bc12c247737686f7777ae"
+            "0x628339bfcba173f6c43a61ecfe3843e3857157ec1d7bc12c247737686f7777ae",
+            "0x630a588360f87b4af4700c60e169dd807b3b9fe7f3d9a3c2c060f970f5014d47"
           ]
         },
         {
@@ -1103,6 +1108,10 @@
             {
               "address": "0x23B893a7C45a5Eb8c8C062b9F32d0D2e43eD286D",
               "name": "CriticalTimelock"
+            },
+            {
+              "address": "0xE7AcaF3d6CeBA793d94f867FFCE0A1e9a6b3977C",
+              "name": "IRMRiskSteward / IRMRiskSteward_Proxy"
             }
           ],
           "transactions": [
@@ -1114,7 +1123,8 @@
             "0x0d75f5335b94aa57c2c87cc897722d4828c22e8e87e125573e58498dcdcda53d",
             "0xd51a4c42475e332ff53b6f6c78a74135def955417e216e869666a5c80f7c7863",
             "0x72f70b5d1dbb5d286deeb9549adf1aa3dc2d5acfc36d0c7946b0776eb92faa8e",
-            "0x74302936d01b261643147ebbebb330342991130d3b996a6916ebbbeebd0f1d0f"
+            "0x74302936d01b261643147ebbebb330342991130d3b996a6916ebbbeebd0f1d0f",
+            "0x630a588360f87b4af4700c60e169dd807b3b9fe7f3d9a3c2c060f970f5014d47"
           ]
         },
         {
@@ -1250,6 +1260,10 @@
             {
               "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
               "name": "Guardian"
+            },
+            {
+              "address": "0xecC583037338D1EFE2C15bb2c6ac81E0294375C2",
+              "name": "MarketCapsRiskSteward / MarketCapsRiskSteward_Proxy"
             }
           ],
           "transactions": [
@@ -1263,7 +1277,8 @@
             "0xa8336ce85edc6dce9392cac8244a63100b26194af8facd7e1b03461ef96c4409",
             "0xde9a420c4c5c094995b6246fba6d7d7013651b2112be028ad3a32e573f670f20",
             "0x011c3a491cf6924534a2d11a869f0c696e4baba4fb6a9952760c25e9e8c9c79c",
-            "0x76e9b064f62b0b9eee10ab17810eec6b7d0b11f6ee750ccf6dc14baab5d79b01"
+            "0x76e9b064f62b0b9eee10ab17810eec6b7d0b11f6ee750ccf6dc14baab5d79b01",
+            "0x630a588360f87b4af4700c60e169dd807b3b9fe7f3d9a3c2c060f970f5014d47"
           ]
         },
         {
@@ -1318,6 +1333,10 @@
             {
               "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
               "name": "Guardian"
+            },
+            {
+              "address": "0xecC583037338D1EFE2C15bb2c6ac81E0294375C2",
+              "name": "MarketCapsRiskSteward / MarketCapsRiskSteward_Proxy"
             }
           ],
           "transactions": [
@@ -1331,7 +1350,8 @@
             "0xa8336ce85edc6dce9392cac8244a63100b26194af8facd7e1b03461ef96c4409",
             "0xde9a420c4c5c094995b6246fba6d7d7013651b2112be028ad3a32e573f670f20",
             "0x011c3a491cf6924534a2d11a869f0c696e4baba4fb6a9952760c25e9e8c9c79c",
-            "0x76e9b064f62b0b9eee10ab17810eec6b7d0b11f6ee750ccf6dc14baab5d79b01"
+            "0x76e9b064f62b0b9eee10ab17810eec6b7d0b11f6ee750ccf6dc14baab5d79b01",
+            "0x630a588360f87b4af4700c60e169dd807b3b9fe7f3d9a3c2c060f970f5014d47"
           ]
         },
         {
@@ -1695,6 +1715,24 @@
           ]
         },
         {
+          "functionSig": "syncReceipt(address,uint256)",
+          "roleHash": "0x379c20b775b2e09b95aa167c27e533252e8c5f9727cc1f4503bbbd0ca4cca505",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xb5321b29c125e806cc0417f70df07b38cb6659ad9396e86ae7882c51b68cfa92"
+          ]
+        },
+        {
           "functionSig": "unlistMarket(address)",
           "roleHash": "0xac045c11698291147db7c7f3edcb0e0a413a81c391c3e132446ca587ca600de0",
           "decoded": true,
@@ -1974,13 +2012,13 @@
       ]
     },
     {
-      "address": "0x11960c84d6c4F2a978a12372721C3A6A88C78f4c",
-      "name": "0x11960c84d6c4F2a978a12372721C3A6A88C78f4c",
+      "address": "0x09F7D0E84BB31D55216f010afcF0bE8A9d88324A",
+      "name": "0x09F7D0E84BB31D55216f010afcF0bE8A9d88324A",
       "scope": "contract",
       "permissions": [
         {
           "functionSig": "enterMarketForAccount(address,address)",
-          "roleHash": "0x199fe5533f8d6d50b1dab84a870d01966c7d00b0c580a7b4b808428feb840dfa",
+          "roleHash": "0x3209e5efb901aef0e9834113efeaca14e6059e37a8ea13ace131d442b5c95ed1",
           "decoded": true,
           "grantees": [
             {
@@ -1988,18 +2026,18 @@
               "name": "Guardian"
             },
             {
-              "address": "0xbB3304B6a1eB1d48E1d2EE78eadDadD4024DF358",
-              "name": "0xbB3304B6a1eB1d48E1d2EE78eadDadD4024DF358"
+              "address": "0x1B6D1ff76beb57CF7C9B2e05BE16cb9529DCa2F9",
+              "name": "CollateralGateway"
             }
           ],
           "transactions": [
-            "0xf24bf2623a8485cda5e90c4263842e6672127ec7882b09d70912c4983a53db3e",
-            "0xe42c1e9b9e4292b4f9412888ca4ded8c3c454fe8b6b7aed1d3f74e064ce0dbf9"
+            "0x3d24effc003cf1e6c75ac0a0827db2421cd959a002752946dc9a2c9d1dde9e0b",
+            "0xf9d0ccf57a18ee7756b0a187ea359606076cf42411c646e8fcb52a90c0212d34"
           ]
         },
         {
           "functionSig": "setActionsPaused(address[],uint256[],bool)",
-          "roleHash": "0x68fd9408ef0a21cb66563f4ad63c8f20b36b4b4187348f8bfe25a8a4c806b2cd",
+          "roleHash": "0x6a5345b41773183787365b76e9982935b3fa063f601ef607b59fa2fc7b900b50",
           "decoded": true,
           "grantees": [
             {
@@ -2008,204 +2046,180 @@
             }
           ],
           "transactions": [
-            "0xf24bf2623a8485cda5e90c4263842e6672127ec7882b09d70912c4983a53db3e"
+            "0x80ad71748187af906b15653eeba41b764c73205a28ed5644022f3a6f4c5d08e1"
           ]
         },
         {
           "functionSig": "setAllowedLiquidator(address,bool)",
-          "roleHash": "0x8d9092d78b62aede18057203fb411ab1fb829f05c293680fba6d05330df881cf",
+          "roleHash": "0x1bfeae2439f79210e3fe77a256df753c54032594825392058a3fbbfdecb4eb8c",
           "decoded": true,
           "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            },
             {
               "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
               "name": "Guardian"
             }
           ],
           "transactions": [
-            "0x3da87cd5d0430c45b6f90a5589ed93bf2eddfa8faf4e6e0b03be7dca55d850cb"
+            "0x9df5a813e0756e9fe4429d043ad8642a018f2fe2f7fa2325453b3b70c305523e"
           ]
         },
         {
           "functionSig": "setAllowedSupplier(address,address,bool)",
-          "roleHash": "0x3b53f7524a6c358ba38a0c8d29e5f216786774a1bfc77635923efb6a09ed0b70",
+          "roleHash": "0x550ef44a2ba9372cef2541ab20e50ad594a0152f7d44f50c3cb1dfcf416e5b2c",
           "decoded": true,
           "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            },
             {
               "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
               "name": "Guardian"
             }
           ],
           "transactions": [
-            "0x3da87cd5d0430c45b6f90a5589ed93bf2eddfa8faf4e6e0b03be7dca55d850cb"
+            "0x005885098d4c10781748b85e2ea8efab1865d562b83ef6af3e31f2cab852d935"
           ]
         },
         {
           "functionSig": "setCloseFactor(uint256)",
-          "roleHash": "0x6fd22907492ca5368b27d9b83efb101221fde276b42ed9a5ccebe728382d1d1f",
+          "roleHash": "0x42ad274eb5b035592fded37df58a54cfbb2cdd4b8081eb1cc69e1366dfed36d1",
           "decoded": true,
           "grantees": [
             {
               "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
-              "name": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B"
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
             }
           ],
           "transactions": [
-            "0x3da87cd5d0430c45b6f90a5589ed93bf2eddfa8faf4e6e0b03be7dca55d850cb"
+            "0xe7670bb8af560b553f533090249fd6aa8734ed8b7f2ba0b25afb84d4173454a4"
           ]
         },
         {
           "functionSig": "setCollateralFactor(address,uint256,uint256)",
-          "roleHash": "0x201b26e371de2313172b647f229ffd08017bb8d9e8fd15b1af84f046d9411afb",
+          "roleHash": "0xa04657b333950414982ef279ade3ead7a521299a117746c91a4ccaa7e216854b",
           "decoded": true,
           "grantees": [
             {
               "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
-              "name": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B"
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
             }
           ],
           "transactions": [
-            "0x3da87cd5d0430c45b6f90a5589ed93bf2eddfa8faf4e6e0b03be7dca55d850cb"
+            "0x477a2b760ad8a1da846efbea93824a0e336c1aa158c19c623fb7c06e7a9c8d06"
           ]
         },
         {
           "functionSig": "setForcedLiquidation(address,bool)",
-          "roleHash": "0x5afa65c428e6ea911b7e6a68f0f4a92534723747578d65770c00d5596fa53ed7",
+          "roleHash": "0x9b9da4f82f9d4b0ed57aa33a926859ad91c2e01db0f94ed15f32797c2cbbb89e",
           "decoded": true,
           "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            },
             {
               "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
               "name": "Guardian"
             }
           ],
           "transactions": [
-            "0x3da87cd5d0430c45b6f90a5589ed93bf2eddfa8faf4e6e0b03be7dca55d850cb"
+            "0xefc9f08cc956570769b9b089e38429ff97af30488b0575d73c8d3dae1c93335b"
           ]
         },
         {
           "functionSig": "setLiquidationAllowlistEnabled(bool)",
-          "roleHash": "0x3b539900056753565113cbea420893c788fd9909ca61657fb4d449e4454900e9",
+          "roleHash": "0x969b1e062879d070f67a4db152fbee33e98a1a8f73f20ccca156109aca226669",
           "decoded": true,
           "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            },
             {
               "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
               "name": "Guardian"
             }
           ],
           "transactions": [
-            "0x3da87cd5d0430c45b6f90a5589ed93bf2eddfa8faf4e6e0b03be7dca55d850cb"
+            "0x88a0eeefd61f6e5cba6be4149c8bc7d122d861e637fdb8a761c351442686f4b5"
           ]
         },
         {
           "functionSig": "setLiquidationIncentive(uint256)",
-          "roleHash": "0xd1251b14f939e48fe0a4661f041c6ac7a6a0495ed718cffa4e4c28c8c4c9f1fc",
+          "roleHash": "0x36c686d0a40ec513e06493a59698a43d82a21b273662ab60431d42be8fa10b14",
           "decoded": true,
           "grantees": [
             {
               "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
-              "name": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B"
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
             }
           ],
           "transactions": [
-            "0x3da87cd5d0430c45b6f90a5589ed93bf2eddfa8faf4e6e0b03be7dca55d850cb"
+            "0x9ae8618e358cc8a2539ccfa8cfb871973fe870a62fa5c818122eca195023ab25"
           ]
         },
         {
           "functionSig": "setMarketBorrowCaps(address[],uint256[])",
-          "roleHash": "0x29686cb9042b85e7db55fc272632103b8b6e4eb559558a0524e4cbefc29885e7",
+          "roleHash": "0xc8b50c03ade47bfd3baa7b7770a72296a9e44ab844cb94364b9383c0a23f9f73",
           "decoded": true,
           "grantees": [
             {
               "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
-              "name": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B"
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
             }
           ],
           "transactions": [
-            "0x3da87cd5d0430c45b6f90a5589ed93bf2eddfa8faf4e6e0b03be7dca55d850cb"
+            "0x349d744cc0f0373883e5ecdc2464bd5d89fe84f200466b14bb8b400957be9c6d"
           ]
         },
         {
           "functionSig": "setMarketLiquidationIncentive(address,uint256)",
-          "roleHash": "0xc03d64a6a61f2cf88263af0a1b30a560fd511d0351ed627782146a8fc12c3549",
+          "roleHash": "0x92bd3f4ea9d35ccc6f7a93b82005683a6d9aea6b7285e49d961c71e804c80099",
           "decoded": true,
           "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            },
             {
               "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
               "name": "Guardian"
             }
           ],
           "transactions": [
-            "0x3da87cd5d0430c45b6f90a5589ed93bf2eddfa8faf4e6e0b03be7dca55d850cb"
+            "0xd83fb20a5ff845c45c7ba085454ec82c871953a411a904c1bb812d02947b431b"
           ]
         },
         {
           "functionSig": "setMarketSupplyCaps(address[],uint256[])",
-          "roleHash": "0xf72fb7ff7bf4eadafe122a2105376bfd3876753c290652591fb97454f53b8ca2",
+          "roleHash": "0x76dac3878eeea13273feb789511790ce74d071b0073b07ccaa735b80a0fd724c",
           "decoded": true,
           "grantees": [
             {
               "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
-              "name": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B"
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
             }
           ],
           "transactions": [
-            "0x3da87cd5d0430c45b6f90a5589ed93bf2eddfa8faf4e6e0b03be7dca55d850cb"
+            "0x7671cbf92e024063b087966f7fee4353f8f5e8aef25ff2e05df1c3c99aadb4b2"
           ]
         },
         {
           "functionSig": "setMinLiquidatableCollateral(uint256)",
-          "roleHash": "0x81b580cd4399b95cbbff9f9614d2ebed487bda38a1b56e7818acaf03aa66258e",
+          "roleHash": "0x48791a8cc9ef9aacf3e60dcadbf7bb7bf13658f1bc191213f663e46076ab99ca",
           "decoded": true,
           "grantees": [
             {
               "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
-              "name": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B"
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
             }
           ],
           "transactions": [
-            "0x3da87cd5d0430c45b6f90a5589ed93bf2eddfa8faf4e6e0b03be7dca55d850cb"
+            "0xf433cd6015895bb16de4f55c6450faff5b5cda2b74045404574b0a5949e1af69"
           ]
         },
         {
           "functionSig": "setSupplyAllowlistEnabled(address,bool)",
-          "roleHash": "0x38ec7c600c136a1beaa55b1ae85b4652e755cda5a95f43a5c3f6a831960cc525",
+          "roleHash": "0x774559426ffee3742089bce63f56290acb2f8d02f8683f3c3f0531c64df610fd",
           "decoded": true,
           "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            },
             {
               "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
               "name": "Guardian"
             }
           ],
           "transactions": [
-            "0x3da87cd5d0430c45b6f90a5589ed93bf2eddfa8faf4e6e0b03be7dca55d850cb"
+            "0x2f856c7806f22766e39746f7f4b89015f967f518c70f4a6fd343c47546da5fab"
           ]
         },
         {
           "functionSig": "unlistMarket(address)",
-          "roleHash": "0x2283ec7b8347e1f52f5fdae3ea5bf7b1c079d51f56a429990f6e02b4f47be396",
+          "roleHash": "0x4a598462980ba933f96d62ce6ac891db6550ccd74e3a0c810dd88d17bbf17679",
           "decoded": true,
           "grantees": [
             {
@@ -2214,7 +2228,7 @@
             }
           ],
           "transactions": [
-            "0xf24bf2623a8485cda5e90c4263842e6672127ec7882b09d70912c4983a53db3e"
+            "0x08d921c860c90251d90905cfb34077126bbe8e1f37639ff4f0e312bf2c4e5cbc"
           ]
         }
       ]
@@ -3187,41 +3201,6 @@
           ],
           "transactions": [
             "0xfa7f3256f4233e88fb2fe00dd4af8c6bad18983cdb3cd9d8aa33868f43ba1ee3"
-          ]
-        }
-      ]
-    },
-    {
-      "address": "0x309bC6e25672fDBCFa09D76bAA68be59f215f98d",
-      "name": "0x309bC6e25672fDBCFa09D76bAA68be59f215f98d",
-      "scope": "contract",
-      "permissions": [
-        {
-          "functionSig": "setDirectPrice(address,uint256)",
-          "roleHash": "0xc17a380bbc4cdae0034d02bf93987652ff5abc8c85c4cdcdb47d9ab64a1a213f",
-          "decoded": true,
-          "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            }
-          ],
-          "transactions": [
-            "0xc3e11dd7df60cd8ebc6241a1d35b519d2e5153f4201b8cecd3ccbfec920421ba"
-          ]
-        },
-        {
-          "functionSig": "setTokenConfig(TokenConfig)",
-          "roleHash": "0x9e3052d82d72a6af41bafb3146fd7de7c6dfcbc6c58892263e1c2bdabd02ceff",
-          "decoded": true,
-          "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            }
-          ],
-          "transactions": [
-            "0xc3e11dd7df60cd8ebc6241a1d35b519d2e5153f4201b8cecd3ccbfec920421ba"
           ]
         }
       ]
@@ -4898,6 +4877,355 @@
       ]
     },
     {
+      "address": "0x55C571844021044F1E57d0D019e1d0A9541dc1e0",
+      "name": "0x55C571844021044F1E57d0D019e1d0A9541dc1e0",
+      "scope": "contract",
+      "permissions": [
+        {
+          "functionSig": "addPair(address,address,uint8,address,uint8,address)",
+          "roleHash": "0x24ff3ffb0930313ed70232d776c93e21a9ca99e1e1c81894e7faa5810e7d15f9",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xfd2d0f1a1f5a12fac3cb9e4b62f97ce45262350ba4c092926c07d7084d000d6c"
+          ]
+        },
+        {
+          "functionSig": "forceBuy(uint32,uint256,uint256)",
+          "roleHash": "0x7b81fef333796a67e8bd65d573fd5f6fee46bc6654d2ae543ef49308c506d29d",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xfd2d0f1a1f5a12fac3cb9e4b62f97ce45262350ba4c092926c07d7084d000d6c"
+          ]
+        },
+        {
+          "functionSig": "pause()",
+          "roleHash": "0x66c55a864ad132efd245231d3571d9e4c130388cfee5cc2e3ff7465df4e7f616",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xfd2d0f1a1f5a12fac3cb9e4b62f97ce45262350ba4c092926c07d7084d000d6c"
+          ]
+        },
+        {
+          "functionSig": "setAllowedRouter(address,bool)",
+          "roleHash": "0x9ece79ce30459c915e2923cf435c272f70b1d72f53351fcb606653a0f78969e3",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xfd2d0f1a1f5a12fac3cb9e4b62f97ce45262350ba4c092926c07d7084d000d6c"
+          ]
+        },
+        {
+          "functionSig": "setBuyBounds(uint8,uint8)",
+          "roleHash": "0xba6be6387e3f9c9d1174b89c9201dad756da6b5be8e6f807a010e10721dd6870",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xfd2d0f1a1f5a12fac3cb9e4b62f97ce45262350ba4c092926c07d7084d000d6c"
+          ]
+        },
+        {
+          "functionSig": "setFeeRate(uint16)",
+          "roleHash": "0xd1ce21e2075aaf8ee7c5a17541ea90b7bfe3d93adac286c48ae54731f87221e3",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xfd2d0f1a1f5a12fac3cb9e4b62f97ce45262350ba4c092926c07d7084d000d6c"
+          ]
+        },
+        {
+          "functionSig": "setForceBuyMaxDeviation(uint16)",
+          "roleHash": "0x7136a88cf68dd6c3372f2113ca9aa972acb5eed81fc7776dbe9d1a65ae9138a7",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xfd2d0f1a1f5a12fac3cb9e4b62f97ce45262350ba4c092926c07d7084d000d6c"
+          ]
+        },
+        {
+          "functionSig": "setKeeper(address,bool)",
+          "roleHash": "0x2d715e1740e697d4d725fdc01a782114e5e654bcd5aefc8e6d18f56bb92dbaaa",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xfd2d0f1a1f5a12fac3cb9e4b62f97ce45262350ba4c092926c07d7084d000d6c"
+          ]
+        },
+        {
+          "functionSig": "setMaxFeeRate(uint16)",
+          "roleHash": "0xb02a50d5d5f596dad28ecc6c63b1825aada3488d16e35950b83127f28c5f826c",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xfd2d0f1a1f5a12fac3cb9e4b62f97ce45262350ba4c092926c07d7084d000d6c"
+          ]
+        },
+        {
+          "functionSig": "setMaxOracleDeviation(uint16)",
+          "roleHash": "0x9d6400e677103a8137005985173e527f8043f85395540b8489dfe42cb818a3de",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xfd2d0f1a1f5a12fac3cb9e4b62f97ce45262350ba4c092926c07d7084d000d6c"
+          ]
+        },
+        {
+          "functionSig": "setMaxSlippage(uint16)",
+          "roleHash": "0x57dff791f376daf9ff2bfb0bce656e08078a3581662e4f874607244784b62f34",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xfd2d0f1a1f5a12fac3cb9e4b62f97ce45262350ba4c092926c07d7084d000d6c"
+          ]
+        },
+        {
+          "functionSig": "setMinAmountPerBuy(address,uint256)",
+          "roleHash": "0xd454c9b87b88e6289a282602dc69add004af626d84be38c14ac0a8026b8475fb",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xfd2d0f1a1f5a12fac3cb9e4b62f97ce45262350ba4c092926c07d7084d000d6c"
+          ]
+        },
+        {
+          "functionSig": "setPairEnabled(uint32,bool)",
+          "roleHash": "0xb73ef2100106b66488aa949d8c9104bad16b22b55b7d195e1dfc0b5ac2cea733",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xfd2d0f1a1f5a12fac3cb9e4b62f97ce45262350ba4c092926c07d7084d000d6c"
+          ]
+        },
+        {
+          "functionSig": "setPairPaused(uint32,bool)",
+          "roleHash": "0x7e5e7c708b5638780b8cbcb4843e14cb3efdd7648654aa10742cd706feca92d0",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xfd2d0f1a1f5a12fac3cb9e4b62f97ce45262350ba4c092926c07d7084d000d6c"
+          ]
+        },
+        {
+          "functionSig": "setReserve(address)",
+          "roleHash": "0x8ffd9a358fd6ef89dfdcd95eb1c1cecda1d41d4c09369660f3c4feb034204bc8",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xfd2d0f1a1f5a12fac3cb9e4b62f97ce45262350ba4c092926c07d7084d000d6c"
+          ]
+        },
+        {
+          "functionSig": "setSwapHelper(address)",
+          "roleHash": "0x5679695fb2c46380e47307c6f3a580d919e86a9ae588732e6bae0ed8fba219f5",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xfd2d0f1a1f5a12fac3cb9e4b62f97ce45262350ba4c092926c07d7084d000d6c"
+          ]
+        },
+        {
+          "functionSig": "setYieldSource(uint32,uint8,uint8,address)",
+          "roleHash": "0xc19b7fee00649c22b0e67d226f9a4a590b0eacbe7d1b5c6ecfb2dbce0eeebbc5",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xfd2d0f1a1f5a12fac3cb9e4b62f97ce45262350ba4c092926c07d7084d000d6c"
+          ]
+        },
+        {
+          "functionSig": "sweepToken(address,address)",
+          "roleHash": "0x027dc9943ad03fe31560b51dff3180afeefd77ffb3863fc0ee57f805638001eb",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xfd2d0f1a1f5a12fac3cb9e4b62f97ce45262350ba4c092926c07d7084d000d6c"
+          ]
+        },
+        {
+          "functionSig": "unpause()",
+          "roleHash": "0x7f48f58770baf20e1db01354cf8fe03d23c74f599e33ad92cb505307c0e54b37",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xfd2d0f1a1f5a12fac3cb9e4b62f97ce45262350ba4c092926c07d7084d000d6c"
+          ]
+        }
+      ]
+    },
+    {
       "address": "0x5A53efCa9ac93c6456d60E3c33839e3F06BA9356",
       "name": "0x5A53efCa9ac93c6456d60E3c33839e3F06BA9356",
       "scope": "contract",
@@ -5667,6 +5995,27 @@
       ]
     },
     {
+      "address": "0x67BB7ac021Fd37a226B7A99bA27EEE382f7c5E5b",
+      "name": "0x67BB7ac021Fd37a226B7A99bA27EEE382f7c5E5b",
+      "scope": "contract",
+      "permissions": [
+        {
+          "functionSig": "updateResourceAdapter(address,address)",
+          "roleHash": "0x5efc74fc5d304aa33e5ba8dbd37d0c67baff7af608d5353db32d058a88311d72",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            }
+          ],
+          "transactions": [
+            "0xb5321b29c125e806cc0417f70df07b38cb6659ad9396e86ae7882c51b68cfa92"
+          ]
+        }
+      ]
+    },
+    {
       "address": "0x67dD3aD52f6b575654651B5228de88fEF9462724",
       "name": "0x67dD3aD52f6b575654651B5228de88fEF9462724",
       "scope": "contract",
@@ -6035,6 +6384,228 @@
           ],
           "transactions": [
             "0x9cdc59b00124c854db0e206c23e59c9715212ccd4ba0a7ffe1d11df5c7125c4d"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x816e020b760819c640844fed22225E8056304a47",
+      "name": "0x816e020b760819c640844fed22225E8056304a47",
+      "scope": "contract",
+      "permissions": [
+        {
+          "functionSig": "enterMarketForAccount(address,address)",
+          "roleHash": "0x3021f46f1b70fdbc4bfc455bc7136b194350c00363edaee6547622229e3ca47e",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            },
+            {
+              "address": "0x1B6D1ff76beb57CF7C9B2e05BE16cb9529DCa2F9",
+              "name": "CollateralGateway"
+            }
+          ],
+          "transactions": [
+            "0xe37da4f2ed9ae59b322d23f75b128792df81e662da23bb8f4e059e8f76b9c235",
+            "0xd5827d38043acd6ff01f0b8c57afbc576354ce84fcf64385510524cc2680db09"
+          ]
+        },
+        {
+          "functionSig": "setActionsPaused(address[],uint256[],bool)",
+          "roleHash": "0xec835297e75de00e6fda9e240ef05b49ca0151564298c8cf55535c8b4353e251",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xb8c37148ba97fed65da3c6df0db877e3e3ed4ff95b04e4ccb4c6bd31bf1e11ce"
+          ]
+        },
+        {
+          "functionSig": "setAllowedLiquidator(address,bool)",
+          "roleHash": "0xb2c4d7ec170505f59de4cf7baa02bd4ad1fb0839bf00ce84650c905c120500b2",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xd97cb6c975c0063970155040553dffccf7dbb7d388a32fa2dc128ae112643f3a"
+          ]
+        },
+        {
+          "functionSig": "setAllowedSupplier(address,address,bool)",
+          "roleHash": "0xa36c40060e5f0968ff2c2cd8026288c746ab79047253c688d715d488b1de6654",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xe23323cc748b1818f289d96b4eccd243895add8dd304dcb117088ff77e3c0677"
+          ]
+        },
+        {
+          "functionSig": "setCloseFactor(uint256)",
+          "roleHash": "0xeae509d776a5e005d38484f5cd3755113fb1391e94f6e850629d6024a01f5e4a",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
+            }
+          ],
+          "transactions": [
+            "0xd6e56cc3aa02f076a20892b41a4a462f7cac3e01ce62feeba345019d07df5d43"
+          ]
+        },
+        {
+          "functionSig": "setCollateralFactor(address,uint256,uint256)",
+          "roleHash": "0x7b4ed039d6a3e813a721931414de3b2184b41119f1332b83cd8529d627911d3a",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
+            }
+          ],
+          "transactions": [
+            "0xde42536b1ae32cb755fb51e5ec0daded23b2d67cee5573642073f2a5bfb0e66a"
+          ]
+        },
+        {
+          "functionSig": "setForcedLiquidation(address,bool)",
+          "roleHash": "0x67bc0617c7c894f5908b7204c63d2e9d578b6b973d82e5c995864a3f1afe9820",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xda106a3fa940107b28c5677575c06badb2b8398d68f1729bb02f0c7732065c32"
+          ]
+        },
+        {
+          "functionSig": "setLiquidationAllowlistEnabled(bool)",
+          "roleHash": "0x579b60ac1143b19cfa27e24bccb9f064d9fe8b7750620c61e5273c38c459bcf2",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x60756810668eb5b97ce171679f5e4c137face0d6743f627ab74075377d5513ed"
+          ]
+        },
+        {
+          "functionSig": "setLiquidationIncentive(uint256)",
+          "roleHash": "0xf152338cd17491d01ec8a8eb8c19ff7bf5d8ba4f5ed1e2d0f8df86d941d78e2b",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
+            }
+          ],
+          "transactions": [
+            "0x634cccc1495c0683136bb0c89bbe3a905f79968484ac5d347a1ca7a462cb6e32"
+          ]
+        },
+        {
+          "functionSig": "setMarketBorrowCaps(address[],uint256[])",
+          "roleHash": "0x421aedf21d8e37f1f2377ff0b30cd75192026f50cb84e49547c1401e8a2471c9",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
+            }
+          ],
+          "transactions": [
+            "0x3da00997cd0a4789604e2313952a6780b17a0e8f4f6ced47a7d37c1a69894bd1"
+          ]
+        },
+        {
+          "functionSig": "setMarketLiquidationIncentive(address,uint256)",
+          "roleHash": "0x65a0f5823a57395db1d082e449bcb72245ed0474d9d4601fd94784e9b17bb6a2",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x1ffd6ecc0784684bd0b9721a451cefeb340ee439e55081be5adf3775997ba334"
+          ]
+        },
+        {
+          "functionSig": "setMarketSupplyCaps(address[],uint256[])",
+          "roleHash": "0xc7cf0fc8b2e2714bb4f270079d509cbc2668bb93cc11395856aea33b315cd7d6",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
+            }
+          ],
+          "transactions": [
+            "0x6d6ad3c273bc4ad1156d4ed42878e947703fec7b738c83335078f4caa12a62cb"
+          ]
+        },
+        {
+          "functionSig": "setMinLiquidatableCollateral(uint256)",
+          "roleHash": "0xff32293be5bdab13d8d2cc3c6d53252e6c3731b0d2489e9fd6283c8c433b3f12",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
+            }
+          ],
+          "transactions": [
+            "0x0b6bc2d08cc3f445aa61afa62f992cb0cc669e6588e044a6a6813cd05bfc0cf1"
+          ]
+        },
+        {
+          "functionSig": "setSupplyAllowlistEnabled(address,bool)",
+          "roleHash": "0x2ef46acd65724d983560487363e682b8dc7870e1db833a53a68f69bfc12e6ad7",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x659578dc8820e3ad827ebb34e63a31f5540b43d72fef29e983ea6158fcf7886e"
+          ]
+        },
+        {
+          "functionSig": "unlistMarket(address)",
+          "roleHash": "0x6425783d6d04e8ba46a3544ec53ea794c72007aaffb59f7358134dd3cc97d490",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x4f28e4f3b4009484a54822ea870cc6122bbafafdaec432ae4db6a3bebcc4b3a5"
           ]
         }
       ]
@@ -6858,361 +7429,6 @@
       ]
     },
     {
-      "address": "0x8DFF12277C44E73cbF551ceB6E5Ae1eD4CC85542",
-      "name": "0x8DFF12277C44E73cbF551ceB6E5Ae1eD4CC85542",
-      "scope": "contract",
-      "permissions": [
-        {
-          "functionSig": "addResource(address,address)",
-          "roleHash": "0xf6190d6d82531320b6d06cbe625903f5fd84e59a96a2d92e38db53fd3396634d",
-          "decoded": true,
-          "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            }
-          ],
-          "transactions": [
-            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
-          ]
-        },
-        {
-          "functionSig": "cancelDepositRequest(address)",
-          "roleHash": "0x4d11828d15b72c6041a20824ef9c1964c85b3791c2040d8e46820a8b7a29f4fa",
-          "decoded": true,
-          "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            },
-            {
-              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
-              "name": "Guardian"
-            }
-          ],
-          "transactions": [
-            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
-          ]
-        },
-        {
-          "functionSig": "cancelRedeemRequest(address)",
-          "roleHash": "0x9257e76e923176eee1a8a04c293c1da7299cdf59489d788e37c7ce2a4c119750",
-          "decoded": true,
-          "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            },
-            {
-              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
-              "name": "Guardian"
-            }
-          ],
-          "transactions": [
-            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
-          ]
-        },
-        {
-          "functionSig": "claimCancelDeposit(address)",
-          "roleHash": "0x5698db387d8d83bce2bb5d9448f87c2bfa2966fa5e1da64b577217ff652524e3",
-          "decoded": true,
-          "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            },
-            {
-              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
-              "name": "Guardian"
-            },
-            {
-              "address": "0x55DBc82609005A0204008790852457dF1F979093",
-              "name": "0x55DBc82609005A0204008790852457dF1F979093"
-            }
-          ],
-          "transactions": [
-            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240",
-            "0xd97dc7bff666687561991204897af4ee770b0a1c523bb0a7c5a544c9e77a4220",
-            "0xc8398fd1f8316bde440c8c9bf2dda204098eabae5732fc66bbaecf40c5f05f58"
-          ]
-        },
-        {
-          "functionSig": "claimCancelRedeem(address)",
-          "roleHash": "0x72850082f1085f1e38540a86f5e76906e8a71b24388c6d862605c1ac0f59840b",
-          "decoded": true,
-          "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            },
-            {
-              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
-              "name": "Guardian"
-            },
-            {
-              "address": "0x55DBc82609005A0204008790852457dF1F979093",
-              "name": "0x55DBc82609005A0204008790852457dF1F979093"
-            }
-          ],
-          "transactions": [
-            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240",
-            "0x5a7202830fc8d60f80798b5162e5e98b1b56f3d6ba5de768430cc1b3f56d9542",
-            "0xff6602cb23f4705f567eca7b71ccc820205ad14674f3bb6627ba1d43398ddabd"
-          ]
-        },
-        {
-          "functionSig": "claimDeposit(address)",
-          "roleHash": "0x059cf41b5d57983a553b35f984e03d714ffebd9f9574328d4b3229f74bd3cbf9",
-          "decoded": true,
-          "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            },
-            {
-              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
-              "name": "Guardian"
-            },
-            {
-              "address": "0x55DBc82609005A0204008790852457dF1F979093",
-              "name": "0x55DBc82609005A0204008790852457dF1F979093"
-            }
-          ],
-          "transactions": [
-            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240",
-            "0x162a98fe0465145c844e03ab63e972b68a80521ae30c1e722bffaac7e9d024b4",
-            "0x7fddcc87a85713fc963ee140e0d477b7eb423971a52cd6c21b16963aac4946fb"
-          ]
-        },
-        {
-          "functionSig": "claimRedeem(address)",
-          "roleHash": "0x7f7b5961fb4073a4509017c8e2e882a767600d38656fe3084ce51c657095962c",
-          "decoded": true,
-          "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            },
-            {
-              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
-              "name": "Guardian"
-            },
-            {
-              "address": "0x55DBc82609005A0204008790852457dF1F979093",
-              "name": "0x55DBc82609005A0204008790852457dF1F979093"
-            }
-          ],
-          "transactions": [
-            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240",
-            "0x949e8948980456d3dfd8f8402e8d5ebfb506fca1fb37ee47d2d075d35c0439c4",
-            "0xe4edc4644aecaec2c823242d19ddc16cec313d134fdc99d349467615c304c0f6"
-          ]
-        },
-        {
-          "functionSig": "forceRemoveResource(address)",
-          "roleHash": "0x68978d51a40647590dfbc7a2b629b072465c0c43b2a7cd778d541e7d982a87d2",
-          "decoded": true,
-          "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            }
-          ],
-          "transactions": [
-            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
-          ]
-        },
-        {
-          "functionSig": "pauseResource(address)",
-          "roleHash": "0xa0499ce7922aaf134bfce28f154c727e7ae8d52399e8c7bb3ce784dcbc569a7d",
-          "decoded": true,
-          "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            }
-          ],
-          "transactions": [
-            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
-          ]
-        },
-        {
-          "functionSig": "removeResource(address)",
-          "roleHash": "0x1f44b3917b9a465ff66b87b6511612524a0afc9b9111d043d68876a2a3423e4b",
-          "decoded": true,
-          "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            }
-          ],
-          "transactions": [
-            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
-          ]
-        },
-        {
-          "functionSig": "requestRedeem(address,uint256)",
-          "roleHash": "0x9a446d246b5303f40de3316446b465134b5c6b662f14cf1ef8761b17b321a3dc",
-          "decoded": true,
-          "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            },
-            {
-              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
-              "name": "Guardian"
-            }
-          ],
-          "transactions": [
-            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
-          ]
-        },
-        {
-          "functionSig": "setInnerDepositQueue(address[])",
-          "roleHash": "0xd70bfe75f108a6122c110b40c01d8a648f704c755a825e4fcccaebc989dd1d5e",
-          "decoded": true,
-          "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            }
-          ],
-          "transactions": [
-            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
-          ]
-        },
-        {
-          "functionSig": "setInnerWithdrawQueue(address[])",
-          "roleHash": "0xbcbe69229fe5e37da2b3d14f29fa9ccc491977ce74fadfb77bea56efa696250d",
-          "decoded": true,
-          "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            }
-          ],
-          "transactions": [
-            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
-          ]
-        },
-        {
-          "functionSig": "setNavGuardEnabled(address,bool,bool)",
-          "roleHash": "0x531530642a1cda25ba874ac181aeda588183f27cb80b6ea8d37eb6e702602681",
-          "decoded": true,
-          "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            },
-            {
-              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
-              "name": "Guardian"
-            }
-          ],
-          "transactions": [
-            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
-          ]
-        },
-        {
-          "functionSig": "setNavGuardRate(address,uint16,uint16,uint16,uint32,bool,bool)",
-          "roleHash": "0x352853169afe10bb8148368c33195102d0fdb6329eac015b8d8aa704bc8fff85",
-          "decoded": true,
-          "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            },
-            {
-              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
-              "name": "Guardian"
-            }
-          ],
-          "transactions": [
-            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
-          ]
-        },
-        {
-          "functionSig": "setNavGuardSnapshot(address,uint128,uint64)",
-          "roleHash": "0x77928b4edc1cab258e5108ff83653fb8777aa43f388687370a67ee74c157e7ab",
-          "decoded": true,
-          "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            },
-            {
-              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
-              "name": "Guardian"
-            }
-          ],
-          "transactions": [
-            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
-          ]
-        },
-        {
-          "functionSig": "setSpotAPYBps(address,uint64)",
-          "roleHash": "0x106123193a1a540d815e3893d8eb4885255dd9e3f3bace0ee9c6e3ee9f5fb6fb",
-          "decoded": true,
-          "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            },
-            {
-              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
-              "name": "Guardian"
-            }
-          ],
-          "transactions": [
-            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
-          ]
-        },
-        {
-          "functionSig": "sweep(address,address)",
-          "roleHash": "0x48fabfc8bbf32ec9119159bfe8a33d72e97d4867c88622f1bcebbc76ddfc5ac5",
-          "decoded": true,
-          "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            }
-          ],
-          "transactions": [
-            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
-          ]
-        },
-        {
-          "functionSig": "unpauseResource(address)",
-          "roleHash": "0xae74a4daed16d9ba6728ac91784e9429e063c36fc1267252488693da61e66f7e",
-          "decoded": true,
-          "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            }
-          ],
-          "transactions": [
-            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
-          ]
-        },
-        {
-          "functionSig": "updateResourceAdapter(address,address)",
-          "roleHash": "0xc17b0d8447bb8c3a98818f239a5ffd8196180edb8d21f46c85d13a57bd50f68b",
-          "decoded": true,
-          "grantees": [
-            {
-              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
-              "name": "NormalTimelock"
-            }
-          ],
-          "transactions": [
-            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
-          ]
-        }
-      ]
-    },
-    {
       "address": "0x9084aFAaa6b06171B59Ce629295c86c8974CcEF8",
       "name": "0x9084aFAaa6b06171B59Ce629295c86c8974CcEF8",
       "scope": "contract",
@@ -7494,10 +7710,16 @@
             {
               "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
               "name": "Guardian"
+            },
+            {
+              "address": "0x1B6D1ff76beb57CF7C9B2e05BE16cb9529DCa2F9",
+              "name": "CollateralGateway"
             }
           ],
           "transactions": [
-            "0x96e031d3e0d8e1ea26c80acd5d0aeedae4f941ecb3bb386de5838d04340869ca"
+            "0x96e031d3e0d8e1ea26c80acd5d0aeedae4f941ecb3bb386de5838d04340869ca",
+            "0x73e317eb49c4dec6725f984b56d4c5724d67793ff2d7b6e2c6c416f65134c931",
+            "0x09d29ab71c2fda1b2c128c4cdb3a96d13045d2ff9dc952f59715eebb7b245797"
           ]
         },
         {
@@ -7508,10 +7730,15 @@
             {
               "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
               "name": "Guardian"
+            },
+            {
+              "address": "0x957c09e3Ac3d9e689244DC74307c94111FBa8B42",
+              "name": "EBrake / EBrake_Proxy"
             }
           ],
           "transactions": [
-            "0x56ebdb402cac9427870b7d87a98f8ae6e90c85e673c7d4e533525f3c99ecdde1"
+            "0x56ebdb402cac9427870b7d87a98f8ae6e90c85e673c7d4e533525f3c99ecdde1",
+            "0x09d29ab71c2fda1b2c128c4cdb3a96d13045d2ff9dc952f59715eebb7b245797"
           ]
         },
         {
@@ -7549,7 +7776,7 @@
           "grantees": [
             {
               "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
-              "name": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B"
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
             }
           ],
           "transactions": [
@@ -7563,7 +7790,7 @@
           "grantees": [
             {
               "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
-              "name": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B"
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
             }
           ],
           "transactions": [
@@ -7605,7 +7832,7 @@
           "grantees": [
             {
               "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
-              "name": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B"
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
             }
           ],
           "transactions": [
@@ -7619,7 +7846,7 @@
           "grantees": [
             {
               "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
-              "name": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B"
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
             }
           ],
           "transactions": [
@@ -7647,7 +7874,7 @@
           "grantees": [
             {
               "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
-              "name": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B"
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
             }
           ],
           "transactions": [
@@ -7661,7 +7888,7 @@
           "grantees": [
             {
               "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
-              "name": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B"
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
             }
           ],
           "transactions": [
@@ -7694,6 +7921,27 @@
           ],
           "transactions": [
             "0xf2f0e808f6f2fb51a345b06b3c3d5c2caa666ed90dedf47a76d515d92d95bdcb"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0xB373788761b54258e69757D9A35715Be4e257CB7",
+      "name": "0xB373788761b54258e69757D9A35715Be4e257CB7",
+      "scope": "contract",
+      "permissions": [
+        {
+          "functionSig": "updateResourceAdapter(address,address)",
+          "roleHash": "0x5497d1032b667b19d28788bcb46116333c23dfe2d0ced5fbd656652c3a298dbf",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            }
+          ],
+          "transactions": [
+            "0xb5321b29c125e806cc0417f70df07b38cb6659ad9396e86ae7882c51b68cfa92"
           ]
         }
       ]
@@ -7767,6 +8015,355 @@
           ],
           "transactions": [
             "0xc7dd78655203a6a6128dc1840c4a0060c267959f46fa7c3f6668cbd4ca23aa67"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0xc039F3D5C111a7e6B1B9515CcFe6Ae4C564c4546",
+      "name": "0xc039F3D5C111a7e6B1B9515CcFe6Ae4C564c4546",
+      "scope": "contract",
+      "permissions": [
+        {
+          "functionSig": "addPair(address,address,uint8,address,uint8,address)",
+          "roleHash": "0xc564deb37f0d15f79040d20808b1f142b89f0addc3c72be57cc4c79b180490cd",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x67140417859c7eb0ad76e35f7e09157cfc98f86709e03c3b9627dd19564c52ed"
+          ]
+        },
+        {
+          "functionSig": "forceBuy(uint32,uint8)",
+          "roleHash": "0x521503529834635e4c989d6953bf8ad52b5f70b772d8a4afd4569fac002c0e52",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x67140417859c7eb0ad76e35f7e09157cfc98f86709e03c3b9627dd19564c52ed"
+          ]
+        },
+        {
+          "functionSig": "pause()",
+          "roleHash": "0x2bc05889132e0029202adf1e97f3e6156ec22645caf3bb62687becf026d19855",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x67140417859c7eb0ad76e35f7e09157cfc98f86709e03c3b9627dd19564c52ed"
+          ]
+        },
+        {
+          "functionSig": "setAllowedRouter(address,bool)",
+          "roleHash": "0xbcd7ec19ea339656e35bad37fd3159652f970ec90ac4b26aa1629806c6ffcb50",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x67140417859c7eb0ad76e35f7e09157cfc98f86709e03c3b9627dd19564c52ed"
+          ]
+        },
+        {
+          "functionSig": "setBuyBounds(uint8,uint8)",
+          "roleHash": "0x6b1147ed3da83fe02608505e567ec4519a112012a291135710a7e392ca8f4bcf",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x67140417859c7eb0ad76e35f7e09157cfc98f86709e03c3b9627dd19564c52ed"
+          ]
+        },
+        {
+          "functionSig": "setFallbackRoute(uint32,address,bytes)",
+          "roleHash": "0xa9e703e43b3e5234695e6c734f09fdc9213e2dcd8780ce6074805d75c9d03e6c",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x67140417859c7eb0ad76e35f7e09157cfc98f86709e03c3b9627dd19564c52ed"
+          ]
+        },
+        {
+          "functionSig": "setFallbackSlippage(uint16)",
+          "roleHash": "0xe9951b8950ef0c689d3361ddee3549f6623037dcde70b87eaf5dcf0a6468ac26",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x67140417859c7eb0ad76e35f7e09157cfc98f86709e03c3b9627dd19564c52ed"
+          ]
+        },
+        {
+          "functionSig": "setFeeRate(uint16)",
+          "roleHash": "0x59e3756706989607bdd861593903fe1aecf4f21d4d1b2fbfbc1e98b083d465e8",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x67140417859c7eb0ad76e35f7e09157cfc98f86709e03c3b9627dd19564c52ed"
+          ]
+        },
+        {
+          "functionSig": "setKeeper(address,bool)",
+          "roleHash": "0x65ac0e716e41a16fd4174486a2d4a7d5ee5f254715cf439a98050ab65458be9f",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x67140417859c7eb0ad76e35f7e09157cfc98f86709e03c3b9627dd19564c52ed"
+          ]
+        },
+        {
+          "functionSig": "setMaxFeeRate(uint16)",
+          "roleHash": "0xdba893a40eff7cdf41c019225c555ffbc90684a9c5b99b6fadc0896b1b52d6a3",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x67140417859c7eb0ad76e35f7e09157cfc98f86709e03c3b9627dd19564c52ed"
+          ]
+        },
+        {
+          "functionSig": "setMaxOracleDeviation(uint16)",
+          "roleHash": "0xf10b6e7b683b2f6b1b92bb38328d6d4867222aacf1ed839598e060637ba86252",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x67140417859c7eb0ad76e35f7e09157cfc98f86709e03c3b9627dd19564c52ed"
+          ]
+        },
+        {
+          "functionSig": "setMaxParts(uint8)",
+          "roleHash": "0xf2e91ba8cdb5c719dac2e9809367d74cc1009c40dc30aa15a9b0b7ee16c7fb71",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x67140417859c7eb0ad76e35f7e09157cfc98f86709e03c3b9627dd19564c52ed"
+          ]
+        },
+        {
+          "functionSig": "setMaxSlippage(uint16)",
+          "roleHash": "0xacf782f548b1469365659096ca0a105e89d9bcee2f24f4faa9e5d58bf4e1b0cb",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x67140417859c7eb0ad76e35f7e09157cfc98f86709e03c3b9627dd19564c52ed"
+          ]
+        },
+        {
+          "functionSig": "setMinAmountPerBuy(address,uint256)",
+          "roleHash": "0xc28ed705b367628ff02d51a705d1ab714880b06c50285bb5e06cc4e4e06cd5b9",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x67140417859c7eb0ad76e35f7e09157cfc98f86709e03c3b9627dd19564c52ed"
+          ]
+        },
+        {
+          "functionSig": "setPairEnabled(uint32,bool)",
+          "roleHash": "0xfc10411d5d502f47051ba85dd99f5b238616fbea95e729e08a3455cdeda8153e",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x67140417859c7eb0ad76e35f7e09157cfc98f86709e03c3b9627dd19564c52ed"
+          ]
+        },
+        {
+          "functionSig": "setReserve(address)",
+          "roleHash": "0x47a44a4de89ed5de3593357ca6caf0ee4f7718329787534bfbfc17c70d1efaf5",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x67140417859c7eb0ad76e35f7e09157cfc98f86709e03c3b9627dd19564c52ed"
+          ]
+        },
+        {
+          "functionSig": "setYieldSource(uint32,uint8,uint8,address)",
+          "roleHash": "0xe013040924d655825bb83560313b747b46624643ac824800db4a96e9d0dfb4fa",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x67140417859c7eb0ad76e35f7e09157cfc98f86709e03c3b9627dd19564c52ed"
+          ]
+        },
+        {
+          "functionSig": "sweepToken(address,address)",
+          "roleHash": "0x9a8e3864f5cc960b2793369ddc141cd20040ffe920a6e19badc55ae2170be30f",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x67140417859c7eb0ad76e35f7e09157cfc98f86709e03c3b9627dd19564c52ed"
+          ]
+        },
+        {
+          "functionSig": "unpause()",
+          "roleHash": "0x4fa169a490f4ff86be79ae3babbb71b95e514e0dad9962aa90eaee36f65e16a5",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x67140417859c7eb0ad76e35f7e09157cfc98f86709e03c3b9627dd19564c52ed"
           ]
         }
       ]
@@ -7944,6 +8541,228 @@
           ],
           "transactions": [
             "0x2f8c5410cafdd79bd76a3f23c36fbbee6af7e23e310d9ce3a92b1440a0344215"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0xDbDC68fd35949eeF4d3F084e9B2C5Bbe3b221926",
+      "name": "0xDbDC68fd35949eeF4d3F084e9B2C5Bbe3b221926",
+      "scope": "contract",
+      "permissions": [
+        {
+          "functionSig": "enterMarketForAccount(address,address)",
+          "roleHash": "0xc2d3ad5fc884f6c63c22716698ee4e36622ef8a61cef826d9c24d715f328d73b",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            },
+            {
+              "address": "0x1B6D1ff76beb57CF7C9B2e05BE16cb9529DCa2F9",
+              "name": "CollateralGateway"
+            }
+          ],
+          "transactions": [
+            "0x7060076539d6bb5efe185a867dd30280ca3171886d9590718d2c7d15b3091480",
+            "0xe0ce23a743bbdf367d2b0960c1c8cef7de34102bf10ec838859356fc418ebfbd"
+          ]
+        },
+        {
+          "functionSig": "setActionsPaused(address[],uint256[],bool)",
+          "roleHash": "0xb49f4c2a7c26a6c6ae9917859f74849235262a6fe0e939fbbabdbd359ca6b76e",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xc6d3078431fdd9b3cc180b2e0877567be4ef18bd697830f36b65e6a18de1273d"
+          ]
+        },
+        {
+          "functionSig": "setAllowedLiquidator(address,bool)",
+          "roleHash": "0x0ce453fe23058aaeff09374a0b901e350577aabd06a876675b8f440f8d6e0db7",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xd84d28448a60462fbe76610f737409d33cc052aad8d93009f25703eb6ff2e926"
+          ]
+        },
+        {
+          "functionSig": "setAllowedSupplier(address,address,bool)",
+          "roleHash": "0x7202f5e3aaefec3a3d2e35e7ede6d98ba84432728aec74306cb51b29499b4d9e",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xf7d83a3cf04879be7ef400bd1ee2518c843808205886fb23d7d56f9732df590b"
+          ]
+        },
+        {
+          "functionSig": "setCloseFactor(uint256)",
+          "roleHash": "0x3ff771a87aa4833925a1a1849a4646495c337ed0633a8bd68acb73401624618c",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
+            }
+          ],
+          "transactions": [
+            "0x01252a12fa17c965ec2ec78ff9d5e08207f4958952f4e1b59146a7524e58956b"
+          ]
+        },
+        {
+          "functionSig": "setCollateralFactor(address,uint256,uint256)",
+          "roleHash": "0x55c16d586c1ddcf27b8208337315c694b9b9414f764211408ce8a7e119384305",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
+            }
+          ],
+          "transactions": [
+            "0x5a58153366b3bd69904fd07711d9c13261bfd599484f5fcf9de7a4aa46ce19aa"
+          ]
+        },
+        {
+          "functionSig": "setForcedLiquidation(address,bool)",
+          "roleHash": "0xfeb8be68656be8b357f6768ba6be08b18dbcf2c1556fb2f57b719907f8f7a125",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xafe2e3e9a9262ccab9c73553880f5336fc63a4eaf37a96d26bc6223db413d6d1"
+          ]
+        },
+        {
+          "functionSig": "setLiquidationAllowlistEnabled(bool)",
+          "roleHash": "0x1a625a081cd5575381a0a8b348f9ff323fe30b020695db80b08f7974a177d878",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xa0079272400d4e134aa171bdfc042d6ab8ccf359055eba85f4a34b457208bb34"
+          ]
+        },
+        {
+          "functionSig": "setLiquidationIncentive(uint256)",
+          "roleHash": "0xcd37f4cfeb344621a6e31beeb4ad3c89fc70ed870cd84c4505eda74643852cc6",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
+            }
+          ],
+          "transactions": [
+            "0x8ced7c32ddd543111760a36804c28d44a42909981d1a9980ca507e596aa727b7"
+          ]
+        },
+        {
+          "functionSig": "setMarketBorrowCaps(address[],uint256[])",
+          "roleHash": "0xf117259007b495fc409afcf18b852282e14969b753fd6043ab026f99ff994676",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
+            }
+          ],
+          "transactions": [
+            "0x763dae3ca05ae2f3d628933047419f68fa7251189c6d7bf7087f914256ac4452"
+          ]
+        },
+        {
+          "functionSig": "setMarketLiquidationIncentive(address,uint256)",
+          "roleHash": "0xf3f6f1e9186dba6641c4fa933a58a8fee2a25bc14241e1a6d923ba7ce25f007e",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xc0acf3c1cf68f3d4e42aaefd725b1fdce0627ea45472bb59a9418382fe8e0646"
+          ]
+        },
+        {
+          "functionSig": "setMarketSupplyCaps(address[],uint256[])",
+          "roleHash": "0x6edb24278d3ee6616e85cb12faaf9ffffb029c358437fdfc075d673681c2524c",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
+            }
+          ],
+          "transactions": [
+            "0x1e7be2a551d41e56834380143d3a76b592f179336f4e6e64e26295caff6e3874"
+          ]
+        },
+        {
+          "functionSig": "setMinLiquidatableCollateral(uint256)",
+          "roleHash": "0xe4648619ed7edb3db523b8f669a357869d2ab5224ee8665db61cfbc284d76dc1",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
+            }
+          ],
+          "transactions": [
+            "0x956136a1234777680385a505f3976442b5885de8d43bad42dabb810ef9a88b38"
+          ]
+        },
+        {
+          "functionSig": "setSupplyAllowlistEnabled(address,bool)",
+          "roleHash": "0x108759b23af8d7aec92fb1030927ef239851a086a86e7cff05c2164f065f8ddd",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x4055b637cd80501b6dc18c51509f718144c75b6078583a1dd57b806a1d1a6056"
+          ]
+        },
+        {
+          "functionSig": "unlistMarket(address)",
+          "roleHash": "0x0e9e6ebbd0e945be1d06225f18f82e60ca196bdcbf67e1dbd6504b97ee849c6b",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x86ef4fed47a921f051b6ab96027956856e6912a4b2d73f22bf46ea2ff835c44a"
           ]
         }
       ]
@@ -8381,6 +9200,41 @@
       ]
     },
     {
+      "address": "0x309bC6e25672fDBCFa09D76bAA68be59f215f98d",
+      "name": "APROOracle / APROOracle_Proxy",
+      "scope": "contract",
+      "permissions": [
+        {
+          "functionSig": "setDirectPrice(address,uint256)",
+          "roleHash": "0xc17a380bbc4cdae0034d02bf93987652ff5abc8c85c4cdcdb47d9ab64a1a213f",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            }
+          ],
+          "transactions": [
+            "0xc3e11dd7df60cd8ebc6241a1d35b519d2e5153f4201b8cecd3ccbfec920421ba"
+          ]
+        },
+        {
+          "functionSig": "setTokenConfig(TokenConfig)",
+          "roleHash": "0x9e3052d82d72a6af41bafb3146fd7de7c6dfcbc6c58892263e1c2bdabd02ceff",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            }
+          ],
+          "transactions": [
+            "0xc3e11dd7df60cd8ebc6241a1d35b519d2e5153f4201b8cecd3ccbfec920421ba"
+          ]
+        }
+      ]
+    },
+    {
       "address": "0x7F00af2f30a55e79311392C98fBBfA629D19b3A5",
       "name": "AtlasOracle / AtlasOracle_Proxy",
       "scope": "contract",
@@ -8427,6 +9281,80 @@
           ],
           "transactions": [
             "0x1ca08225895adae344157f32b639b822e83a7966fde00eb73c2be413a1b15584"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x65BF4644a6889A1dB18bad99B3d16cA00D4E504c",
+      "name": "AuxiliaryCommandsAggregator / AuxiliaryCommandsAggregator_Proxy",
+      "scope": "contract",
+      "permissions": [
+        {
+          "functionSig": "addAuthorizedBatchers(address[])",
+          "roleHash": "0x3c5062ab97a71cb5e6ed164d2143f5b74b191da34fab2f3c7a0cb1b15546087a",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            },
+            {
+              "address": "0x3CFf21b7AF8390fE68799D58727d3b4C25a83cb6",
+              "name": "FastTrackTimelock"
+            }
+          ],
+          "transactions": [
+            "0x45f1bc3e64388300b562fc090e8848137a3ce44ab1bca128737000ef745e204b",
+            "0xae10fb35a77cecc2f3a1cb6ae12b99b0bdf717ac679cc71667f135c7e07af2e4",
+            "0x903353ffc64df79705befd8909d030ac3707685ea8187bcb6f363a5cc4df307b"
+          ]
+        },
+        {
+          "functionSig": "executeBatch(uint256)",
+          "roleHash": "0x74a9528e395a74f1f0979222b25461e230082a5aa740859fae8cb16ad2e560f1",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x3CFf21b7AF8390fE68799D58727d3b4C25a83cb6",
+              "name": "FastTrackTimelock"
+            }
+          ],
+          "transactions": [
+            "0xefd8e009d9d7274f979701c192524103c1c0d3c1cb37dda80be3c2eed5f9131e",
+            "0x903353ffc64df79705befd8909d030ac3707685ea8187bcb6f363a5cc4df307b"
+          ]
+        },
+        {
+          "functionSig": "removeAuthorizedBatchers(address[])",
+          "roleHash": "0x4db2246dd7a7523d1b8a0317c5b1b4fd29cb9cd35ed3bbf5b626f20b80237c36",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            },
+            {
+              "address": "0x3CFf21b7AF8390fE68799D58727d3b4C25a83cb6",
+              "name": "FastTrackTimelock"
+            }
+          ],
+          "transactions": [
+            "0xcc62d26cd71e69f21d274b8ef6fa9d554d2e1813d7f083ef086342144440a90b",
+            "0x34f03c041be744f796d256450579f2aaa29c8836dbebeb604e74e61a107a8c11",
+            "0x903353ffc64df79705befd8909d030ac3707685ea8187bcb6f363a5cc4df307b"
           ]
         }
       ]
@@ -8523,6 +9451,49 @@
           ],
           "transactions": [
             "0xdde75445146bd1895b1c54a23e1e28b4660ec4b411701411a8eb84757d9e857c"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0xC25b2B657D24380eDd1a1Cff5296385541e85204",
+      "name": "BStockPauseSentinel / BStockPauseSentinel_Proxy",
+      "scope": "contract",
+      "permissions": [
+        {
+          "functionSig": "setMarketMonitored(address,bool)",
+          "roleHash": "0xd397d242832ccf3cb9cda5656990934b91852a41b7b74f92630e7355d745ff24",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x09d29ab71c2fda1b2c128c4cdb3a96d13045d2ff9dc952f59715eebb7b245797"
+          ]
+        },
+        {
+          "functionSig": "setTrustedKeeper(address,bool)",
+          "roleHash": "0x94886d621be77825e0e87122bcbf56d86961efc9018fd3afbc13e8a272f86380",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x09d29ab71c2fda1b2c128c4cdb3a96d13045d2ff9dc952f59715eebb7b245797"
           ]
         }
       ]
@@ -8689,6 +9660,361 @@
           ],
           "transactions": [
             "0xfe60564d2c9358e3109bfaff62bca1d63d9099a62164a2849a444ab3424569e6"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x8DFF12277C44E73cbF551ceB6E5Ae1eD4CC85542",
+      "name": "CentrifugeSource_USDT",
+      "scope": "contract",
+      "permissions": [
+        {
+          "functionSig": "addResource(address,address)",
+          "roleHash": "0xf6190d6d82531320b6d06cbe625903f5fd84e59a96a2d92e38db53fd3396634d",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            }
+          ],
+          "transactions": [
+            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
+          ]
+        },
+        {
+          "functionSig": "cancelDepositRequest(address)",
+          "roleHash": "0x4d11828d15b72c6041a20824ef9c1964c85b3791c2040d8e46820a8b7a29f4fa",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
+          ]
+        },
+        {
+          "functionSig": "cancelRedeemRequest(address)",
+          "roleHash": "0x9257e76e923176eee1a8a04c293c1da7299cdf59489d788e37c7ce2a4c119750",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
+          ]
+        },
+        {
+          "functionSig": "claimCancelDeposit(address)",
+          "roleHash": "0x5698db387d8d83bce2bb5d9448f87c2bfa2966fa5e1da64b577217ff652524e3",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            },
+            {
+              "address": "0x55DBc82609005A0204008790852457dF1F979093",
+              "name": "0x55DBc82609005A0204008790852457dF1F979093"
+            }
+          ],
+          "transactions": [
+            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240",
+            "0xd97dc7bff666687561991204897af4ee770b0a1c523bb0a7c5a544c9e77a4220",
+            "0xc8398fd1f8316bde440c8c9bf2dda204098eabae5732fc66bbaecf40c5f05f58"
+          ]
+        },
+        {
+          "functionSig": "claimCancelRedeem(address)",
+          "roleHash": "0x72850082f1085f1e38540a86f5e76906e8a71b24388c6d862605c1ac0f59840b",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            },
+            {
+              "address": "0x55DBc82609005A0204008790852457dF1F979093",
+              "name": "0x55DBc82609005A0204008790852457dF1F979093"
+            }
+          ],
+          "transactions": [
+            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240",
+            "0x5a7202830fc8d60f80798b5162e5e98b1b56f3d6ba5de768430cc1b3f56d9542",
+            "0xff6602cb23f4705f567eca7b71ccc820205ad14674f3bb6627ba1d43398ddabd"
+          ]
+        },
+        {
+          "functionSig": "claimDeposit(address)",
+          "roleHash": "0x059cf41b5d57983a553b35f984e03d714ffebd9f9574328d4b3229f74bd3cbf9",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            },
+            {
+              "address": "0x55DBc82609005A0204008790852457dF1F979093",
+              "name": "0x55DBc82609005A0204008790852457dF1F979093"
+            }
+          ],
+          "transactions": [
+            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240",
+            "0x162a98fe0465145c844e03ab63e972b68a80521ae30c1e722bffaac7e9d024b4",
+            "0x7fddcc87a85713fc963ee140e0d477b7eb423971a52cd6c21b16963aac4946fb"
+          ]
+        },
+        {
+          "functionSig": "claimRedeem(address)",
+          "roleHash": "0x7f7b5961fb4073a4509017c8e2e882a767600d38656fe3084ce51c657095962c",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            },
+            {
+              "address": "0x55DBc82609005A0204008790852457dF1F979093",
+              "name": "0x55DBc82609005A0204008790852457dF1F979093"
+            }
+          ],
+          "transactions": [
+            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240",
+            "0x949e8948980456d3dfd8f8402e8d5ebfb506fca1fb37ee47d2d075d35c0439c4",
+            "0xe4edc4644aecaec2c823242d19ddc16cec313d134fdc99d349467615c304c0f6"
+          ]
+        },
+        {
+          "functionSig": "forceRemoveResource(address)",
+          "roleHash": "0x68978d51a40647590dfbc7a2b629b072465c0c43b2a7cd778d541e7d982a87d2",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            }
+          ],
+          "transactions": [
+            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
+          ]
+        },
+        {
+          "functionSig": "pauseResource(address)",
+          "roleHash": "0xa0499ce7922aaf134bfce28f154c727e7ae8d52399e8c7bb3ce784dcbc569a7d",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            }
+          ],
+          "transactions": [
+            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
+          ]
+        },
+        {
+          "functionSig": "removeResource(address)",
+          "roleHash": "0x1f44b3917b9a465ff66b87b6511612524a0afc9b9111d043d68876a2a3423e4b",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            }
+          ],
+          "transactions": [
+            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
+          ]
+        },
+        {
+          "functionSig": "requestRedeem(address,uint256)",
+          "roleHash": "0x9a446d246b5303f40de3316446b465134b5c6b662f14cf1ef8761b17b321a3dc",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
+          ]
+        },
+        {
+          "functionSig": "setInnerDepositQueue(address[])",
+          "roleHash": "0xd70bfe75f108a6122c110b40c01d8a648f704c755a825e4fcccaebc989dd1d5e",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            }
+          ],
+          "transactions": [
+            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
+          ]
+        },
+        {
+          "functionSig": "setInnerWithdrawQueue(address[])",
+          "roleHash": "0xbcbe69229fe5e37da2b3d14f29fa9ccc491977ce74fadfb77bea56efa696250d",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            }
+          ],
+          "transactions": [
+            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
+          ]
+        },
+        {
+          "functionSig": "setNavGuardEnabled(address,bool,bool)",
+          "roleHash": "0x531530642a1cda25ba874ac181aeda588183f27cb80b6ea8d37eb6e702602681",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
+          ]
+        },
+        {
+          "functionSig": "setNavGuardRate(address,uint16,uint16,uint16,uint32,bool,bool)",
+          "roleHash": "0x352853169afe10bb8148368c33195102d0fdb6329eac015b8d8aa704bc8fff85",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
+          ]
+        },
+        {
+          "functionSig": "setNavGuardSnapshot(address,uint128,uint64)",
+          "roleHash": "0x77928b4edc1cab258e5108ff83653fb8777aa43f388687370a67ee74c157e7ab",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
+          ]
+        },
+        {
+          "functionSig": "setSpotAPYBps(address,uint64)",
+          "roleHash": "0x106123193a1a540d815e3893d8eb4885255dd9e3f3bace0ee9c6e3ee9f5fb6fb",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
+          ]
+        },
+        {
+          "functionSig": "sweep(address,address)",
+          "roleHash": "0x48fabfc8bbf32ec9119159bfe8a33d72e97d4867c88622f1bcebbc76ddfc5ac5",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            }
+          ],
+          "transactions": [
+            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
+          ]
+        },
+        {
+          "functionSig": "unpauseResource(address)",
+          "roleHash": "0xae74a4daed16d9ba6728ac91784e9429e063c36fc1267252488693da61e66f7e",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            }
+          ],
+          "transactions": [
+            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
+          ]
+        },
+        {
+          "functionSig": "updateResourceAdapter(address,address)",
+          "roleHash": "0xc17b0d8447bb8c3a98818f239a5ffd8196180edb8d21f46c85d13a57bd50f68b",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            }
+          ],
+          "transactions": [
+            "0x8eeb2dec7a4fce2088b027b69c83a3efe87e72577ecee81fbde992259e100240"
           ]
         }
       ]
@@ -8936,6 +10262,259 @@
           ],
           "transactions": [
             "0xd992471f194cc06dedf3ba1ebed647daffa0129082c0f0ef6ccfa449907d675b"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x11960c84d6c4F2a978a12372721C3A6A88C78f4c",
+      "name": "Comptroller_HubSpoke",
+      "scope": "contract",
+      "permissions": [
+        {
+          "functionSig": "enterMarketForAccount(address,address)",
+          "roleHash": "0x199fe5533f8d6d50b1dab84a870d01966c7d00b0c580a7b4b808428feb840dfa",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            },
+            {
+              "address": "0x1B6D1ff76beb57CF7C9B2e05BE16cb9529DCa2F9",
+              "name": "CollateralGateway"
+            }
+          ],
+          "transactions": [
+            "0xf24bf2623a8485cda5e90c4263842e6672127ec7882b09d70912c4983a53db3e",
+            "0xe42c1e9b9e4292b4f9412888ca4ded8c3c454fe8b6b7aed1d3f74e064ce0dbf9",
+            "0x205e61a2ebafa64c0ea8c00c01b0f939dbcfa6719fa2ba32535cf92730412c88",
+            "0x09d29ab71c2fda1b2c128c4cdb3a96d13045d2ff9dc952f59715eebb7b245797"
+          ]
+        },
+        {
+          "functionSig": "setActionsPaused(address[],uint256[],bool)",
+          "roleHash": "0x68fd9408ef0a21cb66563f4ad63c8f20b36b4b4187348f8bfe25a8a4c806b2cd",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            },
+            {
+              "address": "0x957c09e3Ac3d9e689244DC74307c94111FBa8B42",
+              "name": "EBrake / EBrake_Proxy"
+            }
+          ],
+          "transactions": [
+            "0xf24bf2623a8485cda5e90c4263842e6672127ec7882b09d70912c4983a53db3e",
+            "0x09d29ab71c2fda1b2c128c4cdb3a96d13045d2ff9dc952f59715eebb7b245797"
+          ]
+        },
+        {
+          "functionSig": "setAllowedLiquidator(address,bool)",
+          "roleHash": "0x8d9092d78b62aede18057203fb411ab1fb829f05c293680fba6d05330df881cf",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x3da87cd5d0430c45b6f90a5589ed93bf2eddfa8faf4e6e0b03be7dca55d850cb"
+          ]
+        },
+        {
+          "functionSig": "setAllowedSupplier(address,address,bool)",
+          "roleHash": "0x3b53f7524a6c358ba38a0c8d29e5f216786774a1bfc77635923efb6a09ed0b70",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x3da87cd5d0430c45b6f90a5589ed93bf2eddfa8faf4e6e0b03be7dca55d850cb"
+          ]
+        },
+        {
+          "functionSig": "setCloseFactor(uint256)",
+          "roleHash": "0x6fd22907492ca5368b27d9b83efb101221fde276b42ed9a5ccebe728382d1d1f",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
+            }
+          ],
+          "transactions": [
+            "0x3da87cd5d0430c45b6f90a5589ed93bf2eddfa8faf4e6e0b03be7dca55d850cb"
+          ]
+        },
+        {
+          "functionSig": "setCollateralFactor(address,uint256,uint256)",
+          "roleHash": "0x201b26e371de2313172b647f229ffd08017bb8d9e8fd15b1af84f046d9411afb",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
+            }
+          ],
+          "transactions": [
+            "0x3da87cd5d0430c45b6f90a5589ed93bf2eddfa8faf4e6e0b03be7dca55d850cb"
+          ]
+        },
+        {
+          "functionSig": "setForcedLiquidation(address,bool)",
+          "roleHash": "0x5afa65c428e6ea911b7e6a68f0f4a92534723747578d65770c00d5596fa53ed7",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x3da87cd5d0430c45b6f90a5589ed93bf2eddfa8faf4e6e0b03be7dca55d850cb"
+          ]
+        },
+        {
+          "functionSig": "setLiquidationAllowlistEnabled(bool)",
+          "roleHash": "0x3b539900056753565113cbea420893c788fd9909ca61657fb4d449e4454900e9",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x3da87cd5d0430c45b6f90a5589ed93bf2eddfa8faf4e6e0b03be7dca55d850cb"
+          ]
+        },
+        {
+          "functionSig": "setLiquidationIncentive(uint256)",
+          "roleHash": "0xd1251b14f939e48fe0a4661f041c6ac7a6a0495ed718cffa4e4c28c8c4c9f1fc",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
+            }
+          ],
+          "transactions": [
+            "0x3da87cd5d0430c45b6f90a5589ed93bf2eddfa8faf4e6e0b03be7dca55d850cb"
+          ]
+        },
+        {
+          "functionSig": "setMarketBorrowCaps(address[],uint256[])",
+          "roleHash": "0x29686cb9042b85e7db55fc272632103b8b6e4eb559558a0524e4cbefc29885e7",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
+            }
+          ],
+          "transactions": [
+            "0x3da87cd5d0430c45b6f90a5589ed93bf2eddfa8faf4e6e0b03be7dca55d850cb"
+          ]
+        },
+        {
+          "functionSig": "setMarketLiquidationIncentive(address,uint256)",
+          "roleHash": "0xc03d64a6a61f2cf88263af0a1b30a560fd511d0351ed627782146a8fc12c3549",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x3da87cd5d0430c45b6f90a5589ed93bf2eddfa8faf4e6e0b03be7dca55d850cb"
+          ]
+        },
+        {
+          "functionSig": "setMarketSupplyCaps(address[],uint256[])",
+          "roleHash": "0xf72fb7ff7bf4eadafe122a2105376bfd3876753c290652591fb97454f53b8ca2",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
+            }
+          ],
+          "transactions": [
+            "0x3da87cd5d0430c45b6f90a5589ed93bf2eddfa8faf4e6e0b03be7dca55d850cb"
+          ]
+        },
+        {
+          "functionSig": "setMinLiquidatableCollateral(uint256)",
+          "roleHash": "0x81b580cd4399b95cbbff9f9614d2ebed487bda38a1b56e7818acaf03aa66258e",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B",
+              "name": "SpokePoolRegistry / SpokePoolRegistry_Proxy"
+            }
+          ],
+          "transactions": [
+            "0x3da87cd5d0430c45b6f90a5589ed93bf2eddfa8faf4e6e0b03be7dca55d850cb"
+          ]
+        },
+        {
+          "functionSig": "setSupplyAllowlistEnabled(address,bool)",
+          "roleHash": "0x38ec7c600c136a1beaa55b1ae85b4652e755cda5a95f43a5c3f6a831960cc525",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x3da87cd5d0430c45b6f90a5589ed93bf2eddfa8faf4e6e0b03be7dca55d850cb"
+          ]
+        },
+        {
+          "functionSig": "unlistMarket(address)",
+          "roleHash": "0x2283ec7b8347e1f52f5fdae3ea5bf7b1c079d51f56a429990f6e02b4f47be396",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0xf24bf2623a8485cda5e90c4263842e6672127ec7882b09d70912c4983a53db3e"
           ]
         }
       ]
@@ -9912,11 +11491,16 @@
             {
               "address": "0x6E447F044b59F4e0Ed46052cD7c5F6a2579FC661",
               "name": "Executor / Executor_Proxy"
+            },
+            {
+              "address": "0xC25b2B657D24380eDd1a1Cff5296385541e85204",
+              "name": "BStockPauseSentinel / BStockPauseSentinel_Proxy"
             }
           ],
           "transactions": [
             "0x76e9b064f62b0b9eee10ab17810eec6b7d0b11f6ee750ccf6dc14baab5d79b01",
-            "0xb94391d682f6d2d802042e07309dbe2da43fc357c4868cbad2a1036e480a62ce"
+            "0xb94391d682f6d2d802042e07309dbe2da43fc357c4868cbad2a1036e480a62ce",
+            "0x09d29ab71c2fda1b2c128c4cdb3a96d13045d2ff9dc952f59715eebb7b245797"
           ]
         },
         {
@@ -9946,10 +11530,84 @@
             {
               "address": "0x211c38CB5543D1dd589c06ba1a27eDcF0FE25e2f",
               "name": "0x211c38CB5543D1dd589c06ba1a27eDcF0FE25e2f"
+            },
+            {
+              "address": "0x347fBbC71C07496fbBb2fEc5D2a036605F14089D",
+              "name": "HubNavDeviationSentinel / HubNavDeviationSentinel_Proxy"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            },
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x3CFf21b7AF8390fE68799D58727d3b4C25a83cb6",
+              "name": "FastTrackTimelock"
+            },
+            {
+              "address": "0x23B893a7C45a5Eb8c8C062b9F32d0D2e43eD286D",
+              "name": "CriticalTimelock"
             }
           ],
           "transactions": [
-            "0x733b5535375ac8f9b8bfc4d83903b3ad7e7345acb83a248bec4f00ce337e8cf9"
+            "0x733b5535375ac8f9b8bfc4d83903b3ad7e7345acb83a248bec4f00ce337e8cf9",
+            "0x09d29ab71c2fda1b2c128c4cdb3a96d13045d2ff9dc952f59715eebb7b245797",
+            "0x4e201a2f69fe8773f955aba51ef3da1862b5b9f87ade1d3e73572b95578a3c60"
+          ]
+        },
+        {
+          "functionSig": "pauseHubResource(address,address)",
+          "roleHash": "0xe6fc827366f6bb9e281cf288e499758f19a32c98da3c4e4447045de249d18b68",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            },
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x3CFf21b7AF8390fE68799D58727d3b4C25a83cb6",
+              "name": "FastTrackTimelock"
+            },
+            {
+              "address": "0x23B893a7C45a5Eb8c8C062b9F32d0D2e43eD286D",
+              "name": "CriticalTimelock"
+            }
+          ],
+          "transactions": [
+            "0x4e201a2f69fe8773f955aba51ef3da1862b5b9f87ade1d3e73572b95578a3c60"
+          ]
+        },
+        {
+          "functionSig": "pauseHubYieldGroup(address)",
+          "roleHash": "0x6397094b73a5dc665fbc9b8cdeac9d1700e1a933e6f0b53dae32898e39ff3121",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            },
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x3CFf21b7AF8390fE68799D58727d3b4C25a83cb6",
+              "name": "FastTrackTimelock"
+            },
+            {
+              "address": "0x23B893a7C45a5Eb8c8C062b9F32d0D2e43eD286D",
+              "name": "CriticalTimelock"
+            }
+          ],
+          "transactions": [
+            "0x4e201a2f69fe8773f955aba51ef3da1862b5b9f87ade1d3e73572b95578a3c60"
           ]
         },
         {
@@ -11388,6 +13046,67 @@
             "0xff29cf860d8491142a767c7c6c87549c20993435c834a56d8f9bcd2f52ce0b51",
             "0x013279039d763ab42445c71f06ba5dabe7665c7b03906e38da6ab0eef4eea1bb",
             "0xae16ba9baf3e204277832fb9498bfb798c9005f81e2b376ff430572e752a90bb"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x347fBbC71C07496fbBb2fEc5D2a036605F14089D",
+      "name": "HubNavDeviationSentinel / HubNavDeviationSentinel_Proxy",
+      "scope": "contract",
+      "permissions": [
+        {
+          "functionSig": "setHubNavConfig(address,address,uint16,uint16,uint256)",
+          "roleHash": "0x61081de435cfc860d8a7a7e98117446f6abe668aebca9e50090a944675510655",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x4e201a2f69fe8773f955aba51ef3da1862b5b9f87ade1d3e73572b95578a3c60"
+          ]
+        },
+        {
+          "functionSig": "setNavMonitoringEnabled(address,address,bool)",
+          "roleHash": "0x6e010483707758931b86a2c2f77a64cd7168ecb170d3f03e138dfa480da37925",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x09d29ab71c2fda1b2c128c4cdb3a96d13045d2ff9dc952f59715eebb7b245797"
+          ]
+        },
+        {
+          "functionSig": "setTrustedKeeper(address,bool)",
+          "roleHash": "0x13e4845a2d925c02b2fe86585e831562206cddc0af575820732528bc28306690",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x2Ce1d0ffD7E869D9DF33e28552b12DdDed326706",
+              "name": "Guardian"
+            }
+          ],
+          "transactions": [
+            "0x09d29ab71c2fda1b2c128c4cdb3a96d13045d2ff9dc952f59715eebb7b245797"
           ]
         }
       ]
@@ -14647,6 +16366,255 @@
       ]
     },
     {
+      "address": "0xb9Bf8232474aF0A18BbA0CbCc3bA10efD51542e2",
+      "name": "SpokeSource_USDT",
+      "scope": "contract",
+      "permissions": [
+        {
+          "functionSig": "addResource(address,address)",
+          "roleHash": "0x9096966c6b70657b54bd733a1374183863508a55e22203f3c254008a50d3e6a4",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x3CFf21b7AF8390fE68799D58727d3b4C25a83cb6",
+              "name": "FastTrackTimelock"
+            },
+            {
+              "address": "0x23B893a7C45a5Eb8c8C062b9F32d0D2e43eD286D",
+              "name": "CriticalTimelock"
+            }
+          ],
+          "transactions": [
+            "0x5275f18e49f47efc5637cb891e364fb50b5176e3d4376e92e1fec1ff91c1859f"
+          ]
+        },
+        {
+          "functionSig": "lowerResourceCap(address,uint256)",
+          "roleHash": "0x1ffe8520e7de5333114368aba5026888398f8235e8fdfe95b21a80758e671105",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x3CFf21b7AF8390fE68799D58727d3b4C25a83cb6",
+              "name": "FastTrackTimelock"
+            },
+            {
+              "address": "0x23B893a7C45a5Eb8c8C062b9F32d0D2e43eD286D",
+              "name": "CriticalTimelock"
+            }
+          ],
+          "transactions": [
+            "0x5275f18e49f47efc5637cb891e364fb50b5176e3d4376e92e1fec1ff91c1859f"
+          ]
+        },
+        {
+          "functionSig": "pauseResource(address)",
+          "roleHash": "0x9302957460f0a9e8e08aa2df1a597ca83da205b5bdda54554a0a19e781a24db2",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x3CFf21b7AF8390fE68799D58727d3b4C25a83cb6",
+              "name": "FastTrackTimelock"
+            },
+            {
+              "address": "0x23B893a7C45a5Eb8c8C062b9F32d0D2e43eD286D",
+              "name": "CriticalTimelock"
+            }
+          ],
+          "transactions": [
+            "0x5275f18e49f47efc5637cb891e364fb50b5176e3d4376e92e1fec1ff91c1859f"
+          ]
+        },
+        {
+          "functionSig": "raiseResourceCap(address,uint256)",
+          "roleHash": "0xdfbb866a7640e5a4eedb40a96bed7a60c3ec8cd0d4641f94271702ff87481b81",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x3CFf21b7AF8390fE68799D58727d3b4C25a83cb6",
+              "name": "FastTrackTimelock"
+            },
+            {
+              "address": "0x23B893a7C45a5Eb8c8C062b9F32d0D2e43eD286D",
+              "name": "CriticalTimelock"
+            }
+          ],
+          "transactions": [
+            "0x5275f18e49f47efc5637cb891e364fb50b5176e3d4376e92e1fec1ff91c1859f"
+          ]
+        },
+        {
+          "functionSig": "removeResource(address)",
+          "roleHash": "0x77fc23fbdd6675e02c8d62681c35d9fb72cdf56ec753fdf0ac98d250fe10432b",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x3CFf21b7AF8390fE68799D58727d3b4C25a83cb6",
+              "name": "FastTrackTimelock"
+            },
+            {
+              "address": "0x23B893a7C45a5Eb8c8C062b9F32d0D2e43eD286D",
+              "name": "CriticalTimelock"
+            }
+          ],
+          "transactions": [
+            "0x5275f18e49f47efc5637cb891e364fb50b5176e3d4376e92e1fec1ff91c1859f"
+          ]
+        },
+        {
+          "functionSig": "setBlocksPerYear(uint256)",
+          "roleHash": "0xd732b125766d328efec4f3eebc9ff278208f93b5afe28b1249419cbe9a26b342",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x3CFf21b7AF8390fE68799D58727d3b4C25a83cb6",
+              "name": "FastTrackTimelock"
+            },
+            {
+              "address": "0x23B893a7C45a5Eb8c8C062b9F32d0D2e43eD286D",
+              "name": "CriticalTimelock"
+            }
+          ],
+          "transactions": [
+            "0x5275f18e49f47efc5637cb891e364fb50b5176e3d4376e92e1fec1ff91c1859f"
+          ]
+        },
+        {
+          "functionSig": "setInnerDepositQueue(address[])",
+          "roleHash": "0xe2a0edb47bbdacd40b7d1f596cc420c76c30e2de2baf882195b05e13f452f856",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x3CFf21b7AF8390fE68799D58727d3b4C25a83cb6",
+              "name": "FastTrackTimelock"
+            },
+            {
+              "address": "0x23B893a7C45a5Eb8c8C062b9F32d0D2e43eD286D",
+              "name": "CriticalTimelock"
+            }
+          ],
+          "transactions": [
+            "0x5275f18e49f47efc5637cb891e364fb50b5176e3d4376e92e1fec1ff91c1859f"
+          ]
+        },
+        {
+          "functionSig": "setInnerWithdrawQueue(address[])",
+          "roleHash": "0x89ad1c8ef43b83ee866bcb307438b4dc9d642d1da873bc6dbcfbd08f31a70efd",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x3CFf21b7AF8390fE68799D58727d3b4C25a83cb6",
+              "name": "FastTrackTimelock"
+            },
+            {
+              "address": "0x23B893a7C45a5Eb8c8C062b9F32d0D2e43eD286D",
+              "name": "CriticalTimelock"
+            }
+          ],
+          "transactions": [
+            "0x5275f18e49f47efc5637cb891e364fb50b5176e3d4376e92e1fec1ff91c1859f"
+          ]
+        },
+        {
+          "functionSig": "sweep(address,address)",
+          "roleHash": "0xe5d24218b2510b22e0fc7518af8646d8ec76e4a90307f4e9c452e4d19637626b",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x3CFf21b7AF8390fE68799D58727d3b4C25a83cb6",
+              "name": "FastTrackTimelock"
+            },
+            {
+              "address": "0x23B893a7C45a5Eb8c8C062b9F32d0D2e43eD286D",
+              "name": "CriticalTimelock"
+            }
+          ],
+          "transactions": [
+            "0x5275f18e49f47efc5637cb891e364fb50b5176e3d4376e92e1fec1ff91c1859f"
+          ]
+        },
+        {
+          "functionSig": "unpauseResource(address)",
+          "roleHash": "0x036a1cec615cc2e3fc49cdf98bced95f1f50bc91cc73610c90d0716dce36cc48",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x3CFf21b7AF8390fE68799D58727d3b4C25a83cb6",
+              "name": "FastTrackTimelock"
+            },
+            {
+              "address": "0x23B893a7C45a5Eb8c8C062b9F32d0D2e43eD286D",
+              "name": "CriticalTimelock"
+            }
+          ],
+          "transactions": [
+            "0x5275f18e49f47efc5637cb891e364fb50b5176e3d4376e92e1fec1ff91c1859f"
+          ]
+        },
+        {
+          "functionSig": "updateResourceAdapter(address,address)",
+          "roleHash": "0x7fd5ee98910e0ede6f36466e45f7453aafcb9e3b58b634981d866d076ce80041",
+          "decoded": true,
+          "grantees": [
+            {
+              "address": "0xce10739590001705F7FF231611ba4A48B2820327",
+              "name": "NormalTimelock"
+            },
+            {
+              "address": "0x3CFf21b7AF8390fE68799D58727d3b4C25a83cb6",
+              "name": "FastTrackTimelock"
+            },
+            {
+              "address": "0x23B893a7C45a5Eb8c8C062b9F32d0D2e43eD286D",
+              "name": "CriticalTimelock"
+            }
+          ],
+          "transactions": [
+            "0x5275f18e49f47efc5637cb891e364fb50b5176e3d4376e92e1fec1ff91c1859f"
+          ]
+        }
+      ]
+    },
+    {
       "address": "0x94d1820b2D1c7c7452A163983Dc888CEC546b77D",
       "name": "Unitroller / Unitroller_Proxy",
       "scope": "contract",
@@ -14909,12 +16877,14 @@
           "decoded": true,
           "grantees": [
             {
-              "address": "0xbB3304B6a1eB1d48E1d2EE78eadDadD4024DF358",
-              "name": "0xbB3304B6a1eB1d48E1d2EE78eadDadD4024DF358"
+              "address": "0x1B6D1ff76beb57CF7C9B2e05BE16cb9529DCa2F9",
+              "name": "CollateralGateway"
             }
           ],
           "transactions": [
-            "0xe42c1e9b9e4292b4f9412888ca4ded8c3c454fe8b6b7aed1d3f74e064ce0dbf9"
+            "0xe42c1e9b9e4292b4f9412888ca4ded8c3c454fe8b6b7aed1d3f74e064ce0dbf9",
+            "0x205e61a2ebafa64c0ea8c00c01b0f939dbcfa6719fa2ba32535cf92730412c88",
+            "0x09d29ab71c2fda1b2c128c4cdb3a96d13045d2ff9dc952f59715eebb7b245797"
           ]
         },
         {

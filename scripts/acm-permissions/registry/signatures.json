@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-22T11:11:40.007Z",
+  "generatedAt": "2026-12-08T07:03:58.116Z",
   "contracts": [
     {
       "name": "AAVE",
@@ -127,6 +127,83 @@
       ]
     },
     {
+      "name": "APROOracle",
+      "addresses": {
+        "bscmainnet": [
+          "0x04480f1Ba2252CDF89deB022B58d0a03d1B4cF91"
+        ],
+        "bsctestnet": [
+          "0x309bC6e25672fDBCFa09D76bAA68be59f215f98d"
+        ]
+      },
+      "signatures": [
+        "NATIVE_TOKEN_ADDR()",
+        "acceptOwnership()",
+        "accessControlManager()",
+        "admin()",
+        "getPrice(address)",
+        "implementation()",
+        "initialize(address)",
+        "owner()",
+        "pendingOwner()",
+        "prices(address)",
+        "renounceOwnership()",
+        "setAccessControlManager(address)",
+        "setDirectPrice(address,uint256)",
+        "setTokenConfig(tuple)",
+        "setTokenConfigs(tuple[])",
+        "tokenConfigs(address)",
+        "transferOwnership(address)",
+        "upgradeTo(address)",
+        "upgradeToAndCall(address,bytes)"
+      ]
+    },
+    {
+      "name": "APROOracle_Implementation",
+      "addresses": {
+        "bscmainnet": [
+          "0x5499Aa0d1a7Ee06B92f3d9213774Ae848bC8c9A4"
+        ],
+        "bsctestnet": [
+          "0x65527D9F60E6c6dEE2C5CF361C38499daf0587BA"
+        ]
+      },
+      "signatures": [
+        "NATIVE_TOKEN_ADDR()",
+        "acceptOwnership()",
+        "accessControlManager()",
+        "getPrice(address)",
+        "initialize(address)",
+        "owner()",
+        "pendingOwner()",
+        "prices(address)",
+        "renounceOwnership()",
+        "setAccessControlManager(address)",
+        "setDirectPrice(address,uint256)",
+        "setTokenConfig(tuple)",
+        "setTokenConfigs(tuple[])",
+        "tokenConfigs(address)",
+        "transferOwnership(address)"
+      ]
+    },
+    {
+      "name": "APROOracle_Proxy",
+      "addresses": {
+        "bscmainnet": [
+          "0x04480f1Ba2252CDF89deB022B58d0a03d1B4cF91"
+        ],
+        "bsctestnet": [
+          "0x309bC6e25672fDBCFa09D76bAA68be59f215f98d"
+        ]
+      },
+      "signatures": [
+        "admin()",
+        "implementation()",
+        "upgradeTo(address)",
+        "upgradeToAndCall(address,bytes)"
+      ]
+    },
+    {
       "name": "AbstractTokenConverter",
       "addresses": {},
       "signatures": [
@@ -216,13 +293,46 @@
       ]
     },
     {
+      "name": "AdapterCentrifuge",
+      "addresses": {
+        "bscmainnet": [
+          "0xaa9D52758890997D91950E595886FF9CDEca81ae"
+        ],
+        "bsctestnet": [
+          "0x63Ce07c3F1500B283B6d3451BdC3E3C6211a6c7F"
+        ]
+      },
+      "signatures": [
+        "accrue(address)",
+        "asset(address)",
+        "cancelDepositRequest(address)",
+        "cancelRedeemRequest(address)",
+        "claimCancelDeposit(address)",
+        "claimCancelRedeem(address)",
+        "claimDeposit(address)",
+        "claimRedeem(address)",
+        "deposit(address,uint256)",
+        "depositRoom(address,address)",
+        "maxDeposit(address)",
+        "maxWithdraw(address,address)",
+        "pricePerShare(address)",
+        "receiptBalance(address,address)",
+        "requestRedeem(address,uint256)",
+        "resourceName(address)",
+        "spotAPYBps(address,uint256)",
+        "totalAssets(address,address)",
+        "validateRegistration(address)",
+        "withdraw(address,uint256,address)"
+      ]
+    },
+    {
       "name": "AdapterCoreV1",
       "addresses": {
         "bscmainnet": [
-          "0x4E514a0C7aB9d140eE204dfA0017574270D92944"
+          "0x0f62927d18Fd35712622C2c6C3F730EB8a18b71B"
         ],
         "bsctestnet": [
-          "0xDf669957448eCB23309eEFda4de230c62d22AE33"
+          "0x32DfFD70B8E91C20B708d03C8051ad59F2C6391D"
         ]
       },
       "signatures": [
@@ -234,6 +344,8 @@
         "maxDeposit(address)",
         "maxWithdraw(address,address)",
         "receiptBalance(address,address)",
+        "receiptValue(address,uint256)",
+        "resourceName(address)",
         "spotAPYBps(address,uint256)",
         "totalAssets(address,address)",
         "validateRegistration(address)",
@@ -244,10 +356,10 @@
       "name": "AdapterFRV",
       "addresses": {
         "bscmainnet": [
-          "0x1FA0365bDd603452CE96BE3c0e12Db5515a35902"
+          "0x40fDc0fef94D607EE4341230afb09bcDB0B949E2"
         ],
         "bsctestnet": [
-          "0xeF0E85ab9A23F50EB4595CF7e2F5461feF7E7fc5"
+          "0x790960cBC0B5A88765cFE89C5bD604163f4E2D9C"
         ]
       },
       "signatures": [
@@ -257,6 +369,8 @@
         "maxDeposit(address)",
         "maxWithdraw(address,address)",
         "receiptBalance(address,address)",
+        "receiptValue(address,uint256)",
+        "resourceName(address)",
         "spotAPYBps(address,uint256)",
         "totalAssets(address,address)",
         "validateRegistration(address)",
@@ -267,10 +381,10 @@
       "name": "AdapterFlux",
       "addresses": {
         "bscmainnet": [
-          "0xA81bDf813A428053E764C34Bc679b3E4d0807be3"
+          "0x4Afb747ce8dDef689d5484FFdfB69Ac8bC7cAc8B"
         ],
         "bsctestnet": [
-          "0x15Dca35ae0b16BeceabAEC9Dea49630e8C601730"
+          "0xC17f2F74057a6beeeb32F3D1F6c8C6A7067e86f0"
         ]
       },
       "signatures": [
@@ -281,6 +395,35 @@
         "maxDeposit(address)",
         "maxWithdraw(address,address)",
         "receiptBalance(address,address)",
+        "receiptValue(address,uint256)",
+        "resourceName(address)",
+        "spotAPYBps(address,uint256)",
+        "totalAssets(address,address)",
+        "validateRegistration(address)",
+        "withdraw(address,uint256,address)"
+      ]
+    },
+    {
+      "name": "AdapterSpokeV1",
+      "addresses": {
+        "bscmainnet": [
+          "0xD08596E58325724C824100bA87f2470493Fe342d"
+        ],
+        "bsctestnet": [
+          "0xbeAE38F78944F62c00943Fc7e335E0D59c359E98"
+        ]
+      },
+      "signatures": [
+        "EXP_SCALE()",
+        "UNCAPPED_DEPOSIT_ROOM()",
+        "accrue(address)",
+        "asset(address)",
+        "deposit(address,uint256)",
+        "maxDeposit(address)",
+        "maxWithdraw(address,address)",
+        "receiptBalance(address,address)",
+        "receiptValue(address,uint256)",
+        "resourceName(address)",
         "spotAPYBps(address,uint256)",
         "totalAssets(address,address)",
         "validateRegistration(address)",
@@ -499,6 +642,9 @@
         "bscmainnet": [
           "0x528A428748dfE73DFcc844176B401475D1831057"
         ],
+        "bsctestnet": [
+          "0x65BF4644a6889A1dB18bad99B3d16cA00D4E504c"
+        ],
         "ethereum": [
           "0xc79Cb7efEBd121DC4B39eA141C214606595D665A"
         ],
@@ -515,9 +661,11 @@
         "admin()",
         "authorizedBatchers(address)",
         "batchCount()",
+        "batchExecuted(uint256)",
         "batches(uint256,uint256)",
         "executeBatch(uint256)",
         "getBatch(uint256)",
+        "getBatchCount()",
         "implementation()",
         "initialize(address)",
         "owner()",
@@ -534,19 +682,22 @@
       "name": "AuxiliaryCommandsAggregator_Implementation",
       "addresses": {
         "arbitrumone": [
-          "0xc79Cb7efEBd121DC4B39eA141C214606595D665A"
+          "0x75A71Ad878f6f24616A2AE21d046C0C8E72f67F8"
         ],
         "basemainnet": [
-          "0xc79Cb7efEBd121DC4B39eA141C214606595D665A"
+          "0x8A7d8589A597619A7842d3BC284b9a5a276FaE56"
         ],
         "bscmainnet": [
-          "0x68C120C4b35874593EE494faf4Db6deFcEFf53b4"
+          "0x459cbFFFA49530422fD81c3415686eD2187d047D"
+        ],
+        "bsctestnet": [
+          "0x692353b70F30f857232b4A6C9164dB5Ac81F7F65"
         ],
         "ethereum": [
-          "0x16691f500541ca35bd63DD878B6D78728C9518AE"
+          "0x05B2EC5B7437FB188175bf440e3EB36af79fe319"
         ],
         "zksyncmainnet": [
-          "0x37a8a74c9Bd7d77c51b0E33e66580BBeAaf3879C"
+          "0x59B60d543EA456942040DC6B48ECDA10d867A41C"
         ]
       },
       "signatures": [
@@ -556,10 +707,11 @@
         "addBatch(tuple[])",
         "addBatch(tuple[],uint256)",
         "authorizedBatchers(address)",
-        "batchCount()",
+        "batchExecuted(uint256)",
         "batches(uint256,uint256)",
         "executeBatch(uint256)",
         "getBatch(uint256)",
+        "getBatchCount()",
         "initialize(address)",
         "owner()",
         "pendingOwner()",
@@ -580,6 +732,9 @@
         ],
         "bscmainnet": [
           "0x528A428748dfE73DFcc844176B401475D1831057"
+        ],
+        "bsctestnet": [
+          "0x65BF4644a6889A1dB18bad99B3d16cA00D4E504c"
         ],
         "ethereum": [
           "0xc79Cb7efEBd121DC4B39eA141C214606595D665A"
@@ -694,6 +849,217 @@
         "snapshotMaxExchangeRate()",
         "snapshotTimestamp()",
         "updateSnapshot()"
+      ]
+    },
+    {
+      "name": "BPNC",
+      "addresses": {
+        "bscmainnet": [
+          "0x6d7C501cF2603d8A3d9aE10Fee8809fd4EA9D689"
+        ]
+      },
+      "signatures": [
+        "acceptOwnership()",
+        "accessControlManager()",
+        "allowance(address,address)",
+        "approve(address,uint256)",
+        "balanceOf(address)",
+        "burn(address,uint256)",
+        "decimals()",
+        "decreaseAllowance(address,uint256)",
+        "increaseAllowance(address,uint256)",
+        "mint(address,uint256)",
+        "name()",
+        "owner()",
+        "pause()",
+        "paused()",
+        "pendingOwner()",
+        "renounceOwnership()",
+        "setAccessControlManager(address)",
+        "symbol()",
+        "totalSupply()",
+        "transfer(address,uint256)",
+        "transferFrom(address,address,uint256)",
+        "transferOwnership(address)",
+        "unpause()"
+      ]
+    },
+    {
+      "name": "BStockLiquidator",
+      "addresses": {
+        "bscmainnet": [
+          "0x5974Badab6911a78Ba15229045514C2C1bD42343"
+        ],
+        "bsctestnet": [
+          "0x62B5EE2074dF7F5B027d829adF5EC7B69eead569"
+        ]
+      },
+      "signatures": [
+        "acceptOwnership()",
+        "admin()",
+        "changeAdmin(address)",
+        "comptroller()",
+        "coreFlashSource(address)",
+        "executeOperation(address[],uint256[],uint256[],address,address,bytes)",
+        "flashLiquidate(tuple)",
+        "implementation()",
+        "initialize(address)",
+        "isOperator(address)",
+        "isRouter(address)",
+        "liquidate(tuple)",
+        "owner()",
+        "pendingOwner()",
+        "poolRegistry()",
+        "renounceOwnership()",
+        "routerSpender(address)",
+        "setCoreFlashSource(address,address)",
+        "setOperator(address,bool)",
+        "setPoolRegistry(address)",
+        "setRouter(address,bool)",
+        "setRouterSpender(address,address)",
+        "sweep(address,address,uint256)",
+        "sweepNative(address,uint256)",
+        "transferOwnership(address)",
+        "upgradeTo(address)",
+        "upgradeToAndCall(address,bytes)",
+        "vBNB()",
+        "vWBNB()",
+        "wbnb()"
+      ]
+    },
+    {
+      "name": "BStockLiquidator_Implementation",
+      "addresses": {
+        "bscmainnet": [
+          "0x122E8f16a6cab6549075fa0b102c01E1b2dD63B6"
+        ],
+        "bsctestnet": [
+          "0xCE0cBAfcf39B6eCF83f3A60c0ae212D3714B8F16"
+        ]
+      },
+      "signatures": [
+        "acceptOwnership()",
+        "comptroller()",
+        "coreFlashSource(address)",
+        "executeOperation(address[],uint256[],uint256[],address,address,bytes)",
+        "flashLiquidate(tuple)",
+        "initialize(address)",
+        "isOperator(address)",
+        "isRouter(address)",
+        "liquidate(tuple)",
+        "owner()",
+        "pendingOwner()",
+        "poolRegistry()",
+        "renounceOwnership()",
+        "routerSpender(address)",
+        "setCoreFlashSource(address,address)",
+        "setOperator(address,bool)",
+        "setPoolRegistry(address)",
+        "setRouter(address,bool)",
+        "setRouterSpender(address,address)",
+        "sweep(address,address,uint256)",
+        "sweepNative(address,uint256)",
+        "transferOwnership(address)",
+        "vBNB()",
+        "vWBNB()",
+        "wbnb()"
+      ]
+    },
+    {
+      "name": "BStockLiquidator_Proxy",
+      "addresses": {
+        "bscmainnet": [
+          "0x5974Badab6911a78Ba15229045514C2C1bD42343"
+        ],
+        "bsctestnet": [
+          "0x62B5EE2074dF7F5B027d829adF5EC7B69eead569"
+        ]
+      },
+      "signatures": [
+        "admin()",
+        "changeAdmin(address)",
+        "implementation()",
+        "upgradeTo(address)",
+        "upgradeToAndCall(address,bytes)"
+      ]
+    },
+    {
+      "name": "BStockPauseSentinel",
+      "addresses": {
+        "bscmainnet": [
+          "0x0beAb536E620D094E1DddFe7f01D310F38390082"
+        ],
+        "bsctestnet": [
+          "0xC25b2B657D24380eDd1a1Cff5296385541e85204"
+        ]
+      },
+      "signatures": [
+        "EBRAKE()",
+        "acceptOwnership()",
+        "accessControlManager()",
+        "admin()",
+        "checkBStockPause(address)",
+        "getMonitoredMarkets()",
+        "handleBStockPause(address)",
+        "implementation()",
+        "initialize(address)",
+        "isMarketMonitored(address)",
+        "owner()",
+        "pendingOwner()",
+        "renounceOwnership()",
+        "setAccessControlManager(address)",
+        "setMarketMonitored(address,bool)",
+        "setTrustedKeeper(address,bool)",
+        "transferOwnership(address)",
+        "trustedKeepers(address)",
+        "upgradeTo(address)",
+        "upgradeToAndCall(address,bytes)"
+      ]
+    },
+    {
+      "name": "BStockPauseSentinel_Implementation",
+      "addresses": {
+        "bscmainnet": [
+          "0xb53F17D2aE94e88eea6864B2307a9760D95845A7"
+        ],
+        "bsctestnet": [
+          "0x0965e122751aC3Db4621eB7A571C9C4a7c9ED659"
+        ]
+      },
+      "signatures": [
+        "EBRAKE()",
+        "acceptOwnership()",
+        "accessControlManager()",
+        "checkBStockPause(address)",
+        "getMonitoredMarkets()",
+        "handleBStockPause(address)",
+        "initialize(address)",
+        "isMarketMonitored(address)",
+        "owner()",
+        "pendingOwner()",
+        "renounceOwnership()",
+        "setAccessControlManager(address)",
+        "setMarketMonitored(address,bool)",
+        "setTrustedKeeper(address,bool)",
+        "transferOwnership(address)",
+        "trustedKeepers(address)"
+      ]
+    },
+    {
+      "name": "BStockPauseSentinel_Proxy",
+      "addresses": {
+        "bscmainnet": [
+          "0x0beAb536E620D094E1DddFe7f01D310F38390082"
+        ],
+        "bsctestnet": [
+          "0xC25b2B657D24380eDd1a1Cff5296385541e85204"
+        ]
+      },
+      "signatures": [
+        "admin()",
+        "implementation()",
+        "upgradeTo(address)",
+        "upgradeToAndCall(address,bytes)"
       ]
     },
     {
@@ -1209,6 +1575,131 @@
         "transfer(address,uint256)",
         "transferFrom(address,address,uint256)",
         "transferOwnership(address)"
+      ]
+    },
+    {
+      "name": "CentrifugeBeacon",
+      "addresses": {
+        "bscmainnet": [
+          "0xAe90Cfb3E2Bc97508F58E7e076Acf38f3bfC820f"
+        ],
+        "bsctestnet": [
+          "0x1dcAAB89344eA7F4c2271598e4ED4Fd6a66A451C"
+        ]
+      },
+      "signatures": [
+        "implementation()",
+        "owner()",
+        "renounceOwnership()",
+        "transferOwnership(address)",
+        "upgradeTo(address)"
+      ]
+    },
+    {
+      "name": "CentrifugeSource_USDC",
+      "addresses": {
+        "bscmainnet": [
+          "0x84bAeCF7Ac76039f731a0780EB59A03b2C7B593c"
+        ]
+      },
+      "signatures": [
+        "accessControlManager()",
+        "accrue()",
+        "addResource(address,address)",
+        "asset()",
+        "cancelDepositRequest(address)",
+        "cancelRedeemRequest(address)",
+        "claimCancelDeposit(address)",
+        "claimCancelRedeem(address)",
+        "claimDeposit(address)",
+        "claimRedeem(address)",
+        "deposit(uint256)",
+        "depositResource(address,uint256)",
+        "dispatchDepositExternal(address,address,uint256)",
+        "dispatchWithdrawExternal(address,address,uint256,address)",
+        "forceRemoveResource(address)",
+        "hub()",
+        "initialize(address,address,address)",
+        "innerDepositQueue()",
+        "innerWithdrawQueue()",
+        "maxDeposit()",
+        "maxWithdraw()",
+        "navGuard(address)",
+        "navGuardStatus(address)",
+        "pauseResource(address)",
+        "removeResource(address)",
+        "requestRedeem(address,uint256)",
+        "resourceConfig(address)",
+        "resourceSpotAPYBps(address)",
+        "resources()",
+        "setInnerDepositQueue(address[])",
+        "setInnerWithdrawQueue(address[])",
+        "setNavGuardEnabled(address,bool,bool)",
+        "setNavGuardRate(address,uint16,uint16,uint16,uint32,bool,bool)",
+        "setNavGuardSnapshot(address,uint128,uint64)",
+        "setSpotAPYBps(address,uint64)",
+        "spotAPYBps()",
+        "sweep(address,address)",
+        "totalAssets()",
+        "unpauseResource(address)",
+        "updateResourceAdapter(address,address)",
+        "withdraw(uint256,address)",
+        "withdrawResource(address,uint256,address)"
+      ]
+    },
+    {
+      "name": "CentrifugeSource_USDT",
+      "addresses": {
+        "bscmainnet": [
+          "0xDA5AFfeb43719f517676E031a727071c7D400983"
+        ],
+        "bsctestnet": [
+          "0x8DFF12277C44E73cbF551ceB6E5Ae1eD4CC85542"
+        ]
+      },
+      "signatures": [
+        "accessControlManager()",
+        "accrue()",
+        "addResource(address,address)",
+        "asset()",
+        "cancelDepositRequest(address)",
+        "cancelRedeemRequest(address)",
+        "claimCancelDeposit(address)",
+        "claimCancelRedeem(address)",
+        "claimDeposit(address)",
+        "claimRedeem(address)",
+        "deposit(uint256)",
+        "depositResource(address,uint256)",
+        "dispatchDepositExternal(address,address,uint256)",
+        "dispatchWithdrawExternal(address,address,uint256,address)",
+        "forceRemoveResource(address)",
+        "hub()",
+        "initialize(address,address,address)",
+        "innerDepositQueue()",
+        "innerWithdrawQueue()",
+        "maxDeposit()",
+        "maxWithdraw()",
+        "navGuard(address)",
+        "navGuardStatus(address)",
+        "pauseResource(address)",
+        "removeResource(address)",
+        "requestRedeem(address,uint256)",
+        "resourceConfig(address)",
+        "resourceSpotAPYBps(address)",
+        "resources()",
+        "setInnerDepositQueue(address[])",
+        "setInnerWithdrawQueue(address[])",
+        "setNavGuardEnabled(address,bool,bool)",
+        "setNavGuardRate(address,uint16,uint16,uint16,uint32,bool,bool)",
+        "setNavGuardSnapshot(address,uint128,uint64)",
+        "setSpotAPYBps(address,uint64)",
+        "spotAPYBps()",
+        "sweep(address,address)",
+        "totalAssets()",
+        "unpauseResource(address)",
+        "updateResourceAdapter(address,address)",
+        "withdraw(uint256,address)",
+        "withdrawResource(address,uint256,address)"
       ]
     },
     {
@@ -4062,6 +4553,33 @@
       ]
     },
     {
+      "name": "CollateralGateway",
+      "addresses": {
+        "bscmainnet": [
+          "0xd0F7B94BF06675D13e8bA9a2546835a1c32a80b8"
+        ],
+        "bsctestnet": [
+          "0x1B6D1ff76beb57CF7C9B2e05BE16cb9529DCa2F9"
+        ]
+      },
+      "signatures": [
+        "COMPTROLLER()",
+        "POOL_REGISTRY()",
+        "acceptOwnership()",
+        "enterSpokeMarkets(address[])",
+        "executeOperation(address[],uint256[],uint256[],address,address,bytes)",
+        "owner()",
+        "pendingOwner()",
+        "renounceOwnership()",
+        "supplyAndEnterSpokeMarkets(address[],uint256[])",
+        "supplyFromCollateral(address,uint256,address,uint256)",
+        "supplyFromWallet(uint256,address,uint256)",
+        "sweepToken(address)",
+        "transferOwnership(address)",
+        "withdrawPosition(address,uint256,uint256)"
+      ]
+    },
+    {
       "name": "Comptroller",
       "addresses": {},
       "signatures": [
@@ -4263,10 +4781,10 @@
       "name": "ComptrollerLens",
       "addresses": {
         "bscmainnet": [
-          "0xd5DEb631cB6c6a667e926a482aadc95a471b120c"
+          "0x989DaAa33b9557EacB2AF9885d7f3cd28eD52749"
         ],
         "bsctestnet": [
-          "0x0Dab769617B2d690DDbe8A6D730D9C9b85F26ca0"
+          "0x671c262a4FA3A408C303279600D664f91bf57Fd2"
         ]
       },
       "signatures": [
@@ -4679,6 +5197,35 @@
         "implementation()",
         "upgradeTo(address)",
         "upgradeToAndCall(address,bytes)"
+      ]
+    },
+    {
+      "name": "CustodyReceiptToken",
+      "addresses": {},
+      "signatures": [
+        "acceptOwnership()",
+        "accessControlManager()",
+        "allowance(address,address)",
+        "approve(address,uint256)",
+        "balanceOf(address)",
+        "burn(address,uint256)",
+        "decimals()",
+        "decreaseAllowance(address,uint256)",
+        "increaseAllowance(address,uint256)",
+        "mint(address,uint256)",
+        "name()",
+        "owner()",
+        "pause()",
+        "paused()",
+        "pendingOwner()",
+        "renounceOwnership()",
+        "setAccessControlManager(address)",
+        "symbol()",
+        "totalSupply()",
+        "transfer(address,uint256)",
+        "transferFrom(address,address,uint256)",
+        "transferOwnership(address)",
+        "unpause()"
       ]
     },
     {
@@ -5318,6 +5865,9 @@
         "pauseActions(address[],uint8[])",
         "pauseBorrow(address)",
         "pauseFlashLoan()",
+        "pauseHub(address)",
+        "pauseHubResource(address,address)",
+        "pauseHubYieldGroup(address)",
         "pauseRedeem(address)",
         "pauseSupply(address)",
         "pauseTransfer(address)",
@@ -5325,6 +5875,7 @@
         "renounceOwnership()",
         "resetBorrowCapSnapshot(address)",
         "resetCFSnapshot(address)",
+        "resetCFSnapshot(address,uint96)",
         "resetMarketState(address)",
         "resetSupplyCapSnapshot(address)",
         "revokeFlashLoanAccess(address)",
@@ -5342,19 +5893,19 @@
       "name": "EBrake_Implementation",
       "addresses": {
         "arbitrumone": [
-          "0x99d41774E679588D82C7045324Bde8DfF97773b9"
+          "0xb61D283D201C2bee9Ed38e9Fb8D919A5F0AFf3eA"
         ],
         "basemainnet": [
-          "0x2013F372eb0d0D047cDb66b298999FDDa78a50FA"
+          "0x683A15b6F9b989CEc5f255d074050Dd1cb28e564"
         ],
         "bscmainnet": [
-          "0x2D36677EcA318c9536011D53aa752F042dd01DE8"
+          "0x0e18f3CA31080fBeF44378372Ec8602fA64cBC63"
         ],
         "bsctestnet": [
-          "0x9aF66C126d5E8b3088a947d4407a1bbE679Efdd4"
+          "0x73ab4fbfA8d04041ADc25Dd0151F8274191eCd24"
         ],
         "ethereum": [
-          "0x511a559a699cBd665546a1F75908f7E9454Bfc67"
+          "0x1902BDb7998d4583F01a20A01f5d9CDaF19D2C90"
         ],
         "sepolia": [
           "0xcFf74896eA14cA3bf308A6A7243fd5BA48dd886d"
@@ -5363,6 +5914,7 @@
       "signatures": [
         "COMPTROLLER()",
         "IS_ISOLATED_POOL()",
+        "IS_REMOTE_CHAIN()",
         "acceptOwnership()",
         "accessControlManager()",
         "decreaseCF(address,uint256)",
@@ -5375,6 +5927,9 @@
         "pauseActions(address[],uint8[])",
         "pauseBorrow(address)",
         "pauseFlashLoan()",
+        "pauseHub(address)",
+        "pauseHubResource(address,address)",
+        "pauseHubYieldGroup(address)",
         "pauseRedeem(address)",
         "pauseSupply(address)",
         "pauseTransfer(address)",
@@ -5382,6 +5937,7 @@
         "renounceOwnership()",
         "resetBorrowCapSnapshot(address)",
         "resetCFSnapshot(address)",
+        "resetCFSnapshot(address,uint96)",
         "resetSupplyCapSnapshot(address)",
         "revokeFlashLoanAccess(address)",
         "setAccessControlManager(address)",
@@ -6384,10 +6940,10 @@
       "name": "HubImpl",
       "addresses": {
         "bscmainnet": [
-          "0x44BCabAF2e63A7B883EDeA6A721d47b4bC081d02"
+          "0xb94925bF8Cc70d0F00226fA1f07d895Cb5Fbef4f"
         ],
         "bsctestnet": [
-          "0x9Ea3900fC0a413eFCe485F19d8681498b9600A41"
+          "0xf5BF6a82ebA3A06747f45de26D8AC9604ca5dbE4"
         ]
       },
       "signatures": [
@@ -6466,6 +7022,109 @@
         "withdraw(uint256,address,address)",
         "yieldGroupConfig(address)",
         "yieldGroupEffectiveCap(address)"
+      ]
+    },
+    {
+      "name": "HubLens",
+      "addresses": {
+        "bscmainnet": [
+          "0xE5d8A002A794CcDba248ba774a359eF2B9E4Ba8B"
+        ],
+        "bsctestnet": [
+          "0x0D0C640AA4da71cE610EFD6a04acCE6e3Ae419C2"
+        ]
+      },
+      "signatures": [
+        "depositCapacityBreakdown(address)",
+        "maxDeposit(address)",
+        "maxMint(address)",
+        "spotAPYBps(address)"
+      ]
+    },
+    {
+      "name": "HubNavDeviationSentinel",
+      "addresses": {
+        "bscmainnet": [
+          "0x26E9497384bC4d123b9e1C530E2bC3A0dF49d2AB"
+        ],
+        "bsctestnet": [
+          "0x347fBbC71C07496fbBb2fEc5D2a036605F14089D"
+        ]
+      },
+      "signatures": [
+        "EBRAKE()",
+        "HUB_REGISTRY()",
+        "MAX_DEVIATION_BPS()",
+        "acceptOwnership()",
+        "accessControlManager()",
+        "admin()",
+        "checkNavGuardDeviation(address,address)",
+        "handleNavGuardDeviation(address,address)",
+        "implementation()",
+        "initialize(address)",
+        "minHubNavGapBps()",
+        "navGuardConfigs(address,address)",
+        "owner()",
+        "pendingOwner()",
+        "renounceOwnership()",
+        "setAccessControlManager(address)",
+        "setHubNavConfig(address,address,uint16,uint16)",
+        "setHubNavConfig(address,address,uint16,uint16,uint256)",
+        "setMinHubNavGapBps(uint16)",
+        "setNavMonitoringEnabled(address,address,bool)",
+        "setTrustedKeeper(address,bool)",
+        "transferOwnership(address)",
+        "trustedKeepers(address)",
+        "upgradeTo(address)",
+        "upgradeToAndCall(address,bytes)"
+      ]
+    },
+    {
+      "name": "HubNavDeviationSentinel_Implementation",
+      "addresses": {
+        "bscmainnet": [
+          "0x579c526147dC599d3eb19AA9af4451331E1f6194"
+        ],
+        "bsctestnet": [
+          "0xF1E441C9035DE99714c013832Eca5060AA36Ec8a"
+        ]
+      },
+      "signatures": [
+        "EBRAKE()",
+        "HUB_REGISTRY()",
+        "MAX_DEVIATION_BPS()",
+        "acceptOwnership()",
+        "accessControlManager()",
+        "checkNavGuardDeviation(address,address)",
+        "handleNavGuardDeviation(address,address)",
+        "initialize(address)",
+        "navGuardConfigs(address,address)",
+        "owner()",
+        "pendingOwner()",
+        "renounceOwnership()",
+        "setAccessControlManager(address)",
+        "setHubNavConfig(address,address,uint16,uint16,uint256)",
+        "setNavMonitoringEnabled(address,address,bool)",
+        "setTrustedKeeper(address,bool)",
+        "transferOwnership(address)",
+        "trustedKeepers(address)"
+      ]
+    },
+    {
+      "name": "HubNavDeviationSentinel_Proxy",
+      "addresses": {
+        "bscmainnet": [
+          "0x26E9497384bC4d123b9e1C530E2bC3A0dF49d2AB"
+        ],
+        "bsctestnet": [
+          "0x347fBbC71C07496fbBb2fEc5D2a036605F14089D"
+        ]
+      },
+      "signatures": [
+        "admin()",
+        "implementation()",
+        "upgradeTo(address)",
+        "upgradeToAndCall(address,bytes)"
       ]
     },
     {
@@ -6985,6 +7644,7 @@
         "decreaseAllowance(address,uint256)",
         "deposit(uint256,address)",
         "depositCollateral(uint256)",
+        "depositWithConsent(uint256,address,bytes32)",
         "getCollateralValueUSD()",
         "getDebtValueUSD()",
         "getHypotheticalVaultLiquidity(uint256,uint256)",
@@ -7001,6 +7661,7 @@
         "maxRedeem(address)",
         "maxWithdraw(address)",
         "mint(uint256,address)",
+        "mintWithConsent(uint256,address,bytes32)",
         "name()",
         "openVault()",
         "outstandingDebt()",
@@ -9489,6 +10150,29 @@
       ]
     },
     {
+      "name": "JumpRateModelV2_base148bps_slope374bps_jump9984bps_kink9000bps_bpy70080000",
+      "addresses": {
+        "bscmainnet": [
+          "0xb3AEAcC027991171F8f6C05e4D9254DF507b52C7"
+        ]
+      },
+      "signatures": [
+        "accessControlManager()",
+        "baseRatePerBlock()",
+        "blocksOrSecondsPerYear()",
+        "getBlockNumberOrTimestamp()",
+        "getBorrowRate(uint256,uint256,uint256,uint256)",
+        "getSupplyRate(uint256,uint256,uint256,uint256,uint256)",
+        "isInterestRateModel()",
+        "isTimeBased()",
+        "jumpMultiplierPerBlock()",
+        "kink()",
+        "multiplierPerBlock()",
+        "updateJumpRateModel(uint256,uint256,uint256,uint256)",
+        "utilizationRate(uint256,uint256,uint256,uint256)"
+      ]
+    },
+    {
       "name": "JumpRateModelV2_base200bps_slope1000bps_jump25000bps_kink5000bps_bpy10512000",
       "addresses": {
         "bscmainnet": [
@@ -10664,6 +11348,29 @@
       "addresses": {
         "bsctestnet": [
           "0x109A960F34114bcF1D667e398501a79031d6c77c"
+        ]
+      },
+      "signatures": [
+        "accessControlManager()",
+        "baseRatePerBlock()",
+        "blocksOrSecondsPerYear()",
+        "getBlockNumberOrTimestamp()",
+        "getBorrowRate(uint256,uint256,uint256,uint256)",
+        "getSupplyRate(uint256,uint256,uint256,uint256,uint256)",
+        "isInterestRateModel()",
+        "isTimeBased()",
+        "jumpMultiplierPerBlock()",
+        "kink()",
+        "multiplierPerBlock()",
+        "updateJumpRateModel(uint256,uint256,uint256,uint256)",
+        "utilizationRate(uint256,uint256,uint256,uint256)"
+      ]
+    },
+    {
+      "name": "JumpRateModelV2_base582bps_slope0bps_jump0bps_kink10000bps_bpy70080000",
+      "addresses": {
+        "bscmainnet": [
+          "0xA3bCca7ab0a52953096e579f7A19740920C8D1e0"
         ]
       },
       "signatures": [
@@ -12927,10 +13634,10 @@
       "name": "MarketFacet",
       "addresses": {
         "bscmainnet": [
-          "0x21f8E1471b153f49BE1d645A008E4a57434eEd23"
+          "0x935905A58E91a406eead60cd9AAbC7a64EDAe264"
         ],
         "bsctestnet": [
-          "0x3372D6aeb32aa6AB0933127ac9194E8915172752"
+          "0x52f4c550a310340284e07B4A8A2722c20C71D39B"
         ]
       },
       "signatures": [
@@ -12952,6 +13659,7 @@
         "createPool(string)",
         "deviationBoundedOracle()",
         "enterMarketBehalf(address,address)",
+        "enterMarketForAccount(address,address)",
         "enterMarkets(address[])",
         "enterPool(uint96)",
         "exitMarket(address)",
@@ -13025,13 +13733,14 @@
       "name": "Migrator",
       "addresses": {
         "bscmainnet": [
-          "0xfe6b8BEf1215C19Cd247FbF495ef560932F1Eb9B"
+          "0xb0D77DC86d4E6a8282eECF3d4d456B3b94F2a7aD"
         ],
         "bsctestnet": [
-          "0x343D518d8C89f9B5D770000F1ed80f45bF1419f5"
+          "0x907d344E53A6e51Cb3E01cb76495D6C5325d72e8"
         ]
       },
       "signatures": [
+        "HUB_REGISTRY()",
         "VBNB()",
         "WBNB()",
         "migrateFromCore(address,uint256,address,address,uint256)",
@@ -13315,6 +14024,39 @@
       ]
     },
     {
+      "name": "MockBStockToken",
+      "addresses": {
+        "bsctestnet": [
+          "0x4E1abeeE79413b38CFCC6c59be3Dabf21A824cF3"
+        ]
+      },
+      "signatures": [
+        "allowance(address,address)",
+        "approve(address,uint256)",
+        "balanceOf(address)",
+        "blocked(address)",
+        "checkIsCompliant(address,address)",
+        "compliance()",
+        "decimals()",
+        "decreaseAllowance(address,uint256)",
+        "faucet(uint256)",
+        "increaseAllowance(address,uint256)",
+        "isTokenPaused(address)",
+        "name()",
+        "owner()",
+        "pauseManager()",
+        "paused()",
+        "renounceOwnership()",
+        "setBlocked(address,bool)",
+        "setPaused(bool)",
+        "symbol()",
+        "totalSupply()",
+        "transfer(address,uint256)",
+        "transferFrom(address,address,uint256)",
+        "transferOwnership(address)"
+      ]
+    },
+    {
       "name": "MockBTCB",
       "addresses": {
         "opbnbtestnet": [
@@ -13400,6 +14142,94 @@
         "totalSupply()",
         "transfer(address,uint256)",
         "transferFrom(address,address,uint256)"
+      ]
+    },
+    {
+      "name": "MockCentrifugeShare_USDT",
+      "addresses": {
+        "bsctestnet": [
+          "0xFF5254510b85D00a4f28fEb850bddF18d6deB043"
+        ]
+      },
+      "signatures": [
+        "allowance(address,address)",
+        "approve(address,uint256)",
+        "balanceOf(address)",
+        "burn(address,uint256)",
+        "decimals()",
+        "decreaseAllowance(address,uint256)",
+        "increaseAllowance(address,uint256)",
+        "isMember(address)",
+        "member(address)",
+        "memberlistEnabled()",
+        "mint(address,uint256)",
+        "name()",
+        "setMemberlistEnabled(bool)",
+        "setMembers(address[],bool)",
+        "symbol()",
+        "totalSupply()",
+        "transfer(address,uint256)",
+        "transferFrom(address,address,uint256)",
+        "vault()"
+      ]
+    },
+    {
+      "name": "MockCentrifugeVault_USDT",
+      "addresses": {
+        "bsctestnet": [
+          "0x8a3C1f806B635230b74741066DE9B0Aa902F83dC"
+        ]
+      },
+      "signatures": [
+        "SHARE_DECIMALS()",
+        "addFundManager(address)",
+        "anchorPrice()",
+        "anchoredAt()",
+        "asset()",
+        "assetDecimals()",
+        "assetId()",
+        "autoFulfill()",
+        "baseManager()",
+        "cancelDepositRequest(uint256,address)",
+        "cancelRedeemRequest(uint256,address)",
+        "claimCancelDepositRequest(uint256,address,address)",
+        "claimCancelRedeemRequest(uint256,address,address)",
+        "convertToAssets(uint256)",
+        "driftBps()",
+        "fulfillCancelDeposit(address)",
+        "fulfillCancelRedeem(address)",
+        "fulfillDeposit(address,uint256,uint256)",
+        "fulfillRedeem(address,uint256,uint256)",
+        "fundAssets(uint256)",
+        "fundManagers(address)",
+        "investmentOf(address)",
+        "investments(address,address)",
+        "isFundManager(address)",
+        "markerComputedAt()",
+        "markerMaxAge()",
+        "markersPricePoolPerAsset(uint64,bytes16,uint128)",
+        "markersPricePoolPerShare(uint64,bytes16)",
+        "maxWithdraw(address)",
+        "mint(uint256,address,address)",
+        "name()",
+        "owner()",
+        "poolId()",
+        "priceLastUpdated()",
+        "pricePerShare()",
+        "publishMarkers(uint64,uint64)",
+        "recoverAssets(address,uint256)",
+        "removeFundManager(address)",
+        "requestDeposit(uint256,address,address)",
+        "requestRedeem(uint256,address,address)",
+        "scId()",
+        "setAutoFulfill(bool)",
+        "setDrift(int32)",
+        "setMarketKeys(uint64,bytes16,uint128)",
+        "setPrice(uint256)",
+        "share()",
+        "transferOwnership(address)",
+        "vaultRegistry()",
+        "withdraw(uint256,address,address)"
       ]
     },
     {
@@ -14037,6 +14867,28 @@
         "transfer(address,uint256)",
         "transferFrom(address,address,uint256)",
         "transferOwnership(address)"
+      ]
+    },
+    {
+      "name": "MockSKHYB",
+      "addresses": {
+        "bsctestnet": [
+          "0xb52DE23C6D4be6Bb3E87fF64527E856Ab346FDf2"
+        ]
+      },
+      "signatures": [
+        "allowance(address,address)",
+        "approve(address,uint256)",
+        "balanceOf(address)",
+        "decimals()",
+        "decreaseAllowance(address,uint256)",
+        "faucet(uint256)",
+        "increaseAllowance(address,uint256)",
+        "name()",
+        "symbol()",
+        "totalSupply()",
+        "transfer(address,uint256)",
+        "transferFrom(address,address,uint256)"
       ]
     },
     {
@@ -15397,6 +16249,12 @@
     {
       "name": "NativeTokenGateway_vWBNB_Core",
       "addresses": {
+        "bscmainnet": [
+          "0x5143eb18aA057Cd8BC9734cCfD2651823e71585f"
+        ],
+        "bsctestnet": [
+          "0xF34AAfc540Adc827A84736553BD29DE87a117558"
+        ],
         "opbnbmainnet": [
           "0x7bAf6019C90B93aD30f8aD6a2EcCD2B11427b29f"
         ],
@@ -15920,6 +16778,68 @@
         "transferOwnership(address)",
         "trustedRemoteLookup(uint16)",
         "unpause()"
+      ]
+    },
+    {
+      "name": "PCSStableOracle",
+      "addresses": {
+        "bscmainnet": [
+          "0x8440889CaEC04FeFEB52c3c5cd729548864E7886"
+        ]
+      },
+      "signatures": [
+        "RESILIENT_ORACLE()",
+        "acceptOwnership()",
+        "accessControlManager()",
+        "admin()",
+        "getPrice(address)",
+        "implementation()",
+        "initialize(address)",
+        "owner()",
+        "pendingOwner()",
+        "poolConfigs(address)",
+        "renounceOwnership()",
+        "setAccessControlManager(address)",
+        "setPoolConfig(address,address,uint8,uint8,address,uint8)",
+        "transferOwnership(address)",
+        "upgradeTo(address)",
+        "upgradeToAndCall(address,bytes)"
+      ]
+    },
+    {
+      "name": "PCSStableOracle_Implementation",
+      "addresses": {
+        "bscmainnet": [
+          "0x48bb4aA4B41f70FfFeaa67b1b6202879A5eb9e86"
+        ]
+      },
+      "signatures": [
+        "RESILIENT_ORACLE()",
+        "acceptOwnership()",
+        "accessControlManager()",
+        "getPrice(address)",
+        "initialize(address)",
+        "owner()",
+        "pendingOwner()",
+        "poolConfigs(address)",
+        "renounceOwnership()",
+        "setAccessControlManager(address)",
+        "setPoolConfig(address,address,uint8,uint8,address,uint8)",
+        "transferOwnership(address)"
+      ]
+    },
+    {
+      "name": "PCSStableOracle_Proxy",
+      "addresses": {
+        "bscmainnet": [
+          "0x8440889CaEC04FeFEB52c3c5cd729548864E7886"
+        ]
+      },
+      "signatures": [
+        "admin()",
+        "implementation()",
+        "upgradeTo(address)",
+        "upgradeToAndCall(address,bytes)"
       ]
     },
     {
@@ -17587,10 +18507,10 @@
       "name": "PrimeLens",
       "addresses": {
         "bscmainnet": [
-          "0x2f8c5e4562E22DB7908C56Bf99961C053436473c"
+          "0x645B99bDBD9e9125740907B17F19a3ca8544Bc83"
         ],
         "bsctestnet": [
-          "0x13b3C3442e5fD642bc31D34db43d547E8C4322f7"
+          "0x71B429fCE1b2449a9EAE9c7Fc8896BE918F0D12D"
         ]
       },
       "signatures": [
@@ -18003,6 +18923,87 @@
       ]
     },
     {
+      "name": "PrimeV2_Impl",
+      "addresses": {
+        "bscmainnet": [
+          "0xb61137934C9D52cF3ebe9BCe92586DcA048b5F88"
+        ],
+        "bsctestnet": [
+          "0x0191Bb3CD28A96691F5EC5066ad42A0373ae11C6"
+        ]
+      },
+      "signatures": [
+        "NATIVE_MARKET()",
+        "WRAPPED_NATIVE_TOKEN()",
+        "acceptOwnership()",
+        "accessControlManager()",
+        "accrueInterest(address)",
+        "accrueInterestAndUpdateScore(address)",
+        "accrueInterestAndUpdateScore(address,address)",
+        "addMarket(address,uint256,uint256)",
+        "alphaDenominator()",
+        "alphaNumerator()",
+        "blocksOrSecondsPerYear()",
+        "burn(address)",
+        "burnBatch(address[])",
+        "claimInterest(address)",
+        "claimInterest(address,address)",
+        "claimPrime(address)",
+        "claimPrimeBatch(address[])",
+        "corePoolComptroller()",
+        "getAllMarkets()",
+        "getBlockNumberOrTimestamp()",
+        "getLifetimeAccruedByMarket(address,address[])",
+        "getLifetimeAccruedByUser(address,address[])",
+        "getPendingRewards(address)",
+        "getPendingRewardsStatic(address)",
+        "initialize(uint128,uint128,address,address,address,address,uint256)",
+        "interests(address,address)",
+        "isPrimeHolder(address)",
+        "isScoreUpdated(uint256,address)",
+        "isTimeBased()",
+        "isUserPrimeHolder(address)",
+        "issue(address)",
+        "issueBatch(address[])",
+        "markets(address)",
+        "maxLoopsLimit()",
+        "mintDeadline()",
+        "mintThreshold()",
+        "nextScoreUpdateRoundId()",
+        "oracle()",
+        "owner()",
+        "pause()",
+        "paused()",
+        "pendingOwner()",
+        "pendingScoreUpdates()",
+        "primeLeaderboard()",
+        "primeLiquidityProvider()",
+        "recordCycleSnapshot(uint256)",
+        "removeMarket(address)",
+        "renounceOwnership()",
+        "setAccessControlManager(address)",
+        "setLimit(uint256)",
+        "setMaxLoopsLimit(uint256)",
+        "setMintThreshold(uint256,uint256)",
+        "setPrimeLeaderboard(address)",
+        "sweepUndistributed(address,address)",
+        "tokenLimit()",
+        "totalTokens()",
+        "transferOwnership(address)",
+        "undistributedReward(address)",
+        "unpause()",
+        "unreleasedPLPIncome(address)",
+        "updateAlpha(uint128,uint128)",
+        "updateMultipliers(address,uint256,uint256)",
+        "updateScores(address[])",
+        "vTokenForAsset(address)",
+        "xvsBalanceOfUser(address)",
+        "xvsVault()",
+        "xvsVaultPoolId()",
+        "xvsVaultRewardToken()"
+      ]
+    },
+    {
       "name": "PrimeV2_Implementation",
       "addresses": {
         "bscmainnet": [
@@ -18373,10 +19374,10 @@
           "0x4f43F45066A371F38Bb9257c3A9d6a5036665F23"
         ],
         "bscmainnet": [
-          "0x4eC6D748a2647000895b455c408f85602A144Ed6"
+          "0x842B9774eeff04b0497fA52d5F235A79D144764b"
         ],
         "bsctestnet": [
-          "0x6eFa596c53E6A753DdA643e3e3FEcA1570879b7C"
+          "0xADdE8c59097955B5A3b0677AF7a7a4255dC92930"
         ],
         "ethereum": [
           "0xfD6Ef8B67f82a0ddA8E078954E04B749a75cE326"
@@ -18416,20 +19417,28 @@
         "acceptOwnership()",
         "accessControlManager()",
         "addOrUpdateDistributionConfigs(tuple[])",
+        "addPoolRegistry(address)",
+        "additionalPoolRegistries(uint256)",
         "assetsReserves(address,address,uint8)",
         "distributionTargets(uint256)",
         "getPercentageDistribution(address,uint8)",
+        "getPoolRegistries()",
         "getUnreleasedFunds(address,uint8,address,address)",
         "initialize(address,uint256)",
+        "isAdditionalPoolRegistry(address)",
+        "isMarketRegistered(address,address)",
         "maxLoopsLimit()",
         "owner()",
         "pendingOwner()",
         "poolRegistry()",
         "releaseFunds(address,address[])",
         "removeDistributionConfig(uint8,address)",
+        "removePoolRegistry(address)",
         "renounceOwnership()",
         "setAccessControlManager(address)",
+        "setMaxLoopsLimit(uint256)",
         "setPoolRegistry(address)",
+        "totalAdditionalPoolRegistries()",
         "totalAssetReserve(address)",
         "totalDistributions()",
         "transferOwnership(address)",
@@ -22002,6 +23011,24 @@
       ]
     },
     {
+      "name": "RiskStewardLens",
+      "addresses": {
+        "bscmainnet": [
+          "0x1Ce917B3c4236596AA0bA2735DcdE62b0D0ca4c2"
+        ],
+        "bsctestnet": [
+          "0x21f8E1471b153f49BE1d645A008E4a57434eEd23"
+        ]
+      },
+      "signatures": [
+        "CORE_POOL_COMPTROLLER()",
+        "RISK_ORACLE()",
+        "RISK_STEWARD_RECEIVER()",
+        "getUpdateDetails(uint256)",
+        "previewUpdate(string,bytes,string,address,uint96,uint32,bytes)"
+      ]
+    },
+    {
       "name": "RiskStewardReceiver",
       "addresses": {
         "bscmainnet": [
@@ -23081,6 +24108,508 @@
         "snapshotMaxExchangeRate()",
         "snapshotTimestamp()",
         "updateSnapshot()"
+      ]
+    },
+    {
+      "name": "SpokeBeacon",
+      "addresses": {
+        "bscmainnet": [
+          "0x652AAa1CD21f47a92D04680C1d9Bf99cC1Fb8975"
+        ],
+        "bsctestnet": [
+          "0x58099BEaa6A00F493eF67fF953866DDA4a502389"
+        ]
+      },
+      "signatures": [
+        "implementation()",
+        "owner()",
+        "renounceOwnership()",
+        "transferOwnership(address)",
+        "upgradeTo(address)"
+      ]
+    },
+    {
+      "name": "SpokeComptroller",
+      "addresses": {},
+      "signatures": [
+        "enterMarketForAccount(address,address)",
+        "setActionsPaused(address[],uint256[],bool)",
+        "setAllowedLiquidator(address,bool)",
+        "setAllowedSupplier(address,address,bool)",
+        "setCloseFactor(uint256)",
+        "setCollateralFactor(address,uint256,uint256)",
+        "setForcedLiquidation(address,bool)",
+        "setLiquidationAllowlistEnabled(bool)",
+        "setLiquidationIncentive(uint256)",
+        "setMarketBorrowCaps(address[],uint256[])",
+        "setMarketLiquidationIncentive(address,uint256)",
+        "setMarketSupplyCaps(address[],uint256[])",
+        "setMinLiquidatableCollateral(uint256)",
+        "setSupplyAllowlistEnabled(address,bool)",
+        "unlistMarket(address)"
+      ]
+    },
+    {
+      "name": "SpokeComptrollerBeacon",
+      "addresses": {
+        "bscmainnet": [
+          "0xDE74d82bF2379DD75FbBF753fcc9141cA83Ba1f3"
+        ],
+        "bsctestnet": [
+          "0x076f3fb34C8937a62aD562c33249798367542d75"
+        ]
+      },
+      "signatures": [
+        "implementation()",
+        "owner()",
+        "renounceOwnership()",
+        "transferOwnership(address)",
+        "upgradeTo(address)"
+      ]
+    },
+    {
+      "name": "SpokeComptrollerImpl",
+      "addresses": {
+        "bscmainnet": [
+          "0xb63bd9E55993569B280Bf8B40ED0e981Fb8494B6"
+        ],
+        "bsctestnet": [
+          "0x9D46801Ad4a0877dF1DB17431f131799B9a8348e"
+        ]
+      },
+      "signatures": [
+        "acceptOwnership()",
+        "accessControlManager()",
+        "accountAssets(address,uint256)",
+        "actionPaused(address,uint8)",
+        "addRewardsDistributor(address)",
+        "allMarkets(uint256)",
+        "approvedDelegates(address,address)",
+        "borrowCaps(address)",
+        "borrowVerify(address,address,uint256)",
+        "checkMembership(address,address)",
+        "closeFactorMantissa()",
+        "deviationBoundedOracle()",
+        "effectiveLiquidationIncentive(address)",
+        "enterMarketForAccount(address,address)",
+        "enterMarkets(address[])",
+        "exitMarket(address)",
+        "getAccountLiquidity(address)",
+        "getAllMarkets()",
+        "getAssetsIn(address)",
+        "getBorrowingPower(address)",
+        "getHypotheticalAccountLiquidity(address,address,uint256,uint256)",
+        "getRewardDistributors()",
+        "getRewardsByMarket(address)",
+        "healAccount(address)",
+        "initialize(uint256,address)",
+        "isAllowedLiquidator(address)",
+        "isAllowedSupplier(address,address)",
+        "isComptroller()",
+        "isForcedLiquidationEnabled(address)",
+        "isLiquidationAllowlistEnabled()",
+        "isMarketListed(address)",
+        "isSupplyAllowlistEnabled(address)",
+        "liquidateAccount(address,tuple[])",
+        "liquidateBorrowVerify(address,address,address,address,uint256,uint256)",
+        "liquidateCalculateSeizeTokens(address,address,uint256)",
+        "liquidationIncentiveMantissa()",
+        "liquidationIncentives(address)",
+        "markets(address)",
+        "maxLoopsLimit()",
+        "minLiquidatableCollateral()",
+        "mintVerify(address,address,uint256,uint256)",
+        "oracle()",
+        "owner()",
+        "pendingOwner()",
+        "poolRegistry()",
+        "preBorrowHook(address,address,uint256)",
+        "preLiquidateHook(address,address,address,uint256,bool)",
+        "preMintHook(address,address,uint256)",
+        "preRedeemHook(address,address,uint256)",
+        "preRepayHook(address,address)",
+        "preSeizeHook(address,address,address,address)",
+        "preTransferHook(address,address,address,uint256)",
+        "redeemVerify(address,address,uint256,uint256)",
+        "renounceOwnership()",
+        "repayBorrowVerify(address,address,address,uint256,uint256)",
+        "seizeVerify(address,address,address,address,uint256)",
+        "setAccessControlManager(address)",
+        "setActionsPaused(address[],uint8[],bool)",
+        "setAllowedLiquidator(address,bool)",
+        "setAllowedSupplier(address,address,bool)",
+        "setCloseFactor(uint256)",
+        "setCollateralFactor(address,uint256,uint256)",
+        "setDeviationBoundedOracle(address)",
+        "setForcedLiquidation(address,bool)",
+        "setLiquidationAllowlistEnabled(bool)",
+        "setLiquidationIncentive(uint256)",
+        "setMarketBorrowCaps(address[],uint256[])",
+        "setMarketLiquidationIncentive(address,uint256)",
+        "setMarketSupplyCaps(address[],uint256[])",
+        "setMaxLoopsLimit(uint256)",
+        "setMinLiquidatableCollateral(uint256)",
+        "setPriceOracle(address)",
+        "setSupplyAllowlistEnabled(address,bool)",
+        "supplyCaps(address)",
+        "supportMarket(address)",
+        "transferOwnership(address)",
+        "transferVerify(address,address,address,uint256)",
+        "unlistMarket(address)",
+        "updateDelegate(address,bool)",
+        "updatePrices(address)"
+      ]
+    },
+    {
+      "name": "SpokePoolLens",
+      "addresses": {
+        "bscmainnet": [
+          "0x475f6A963BDE18fD579F50598c514aE082405A9b"
+        ],
+        "bsctestnet": [
+          "0x128EF4460b8649a42Bc86d014f4e5f23E78CE9B2"
+        ]
+      },
+      "signatures": [
+        "MAX_BORROW_RATE_MANTISSA()",
+        "blocksOrSecondsPerYear()",
+        "getAllSpokePools(address)",
+        "getBlockNumberOrTimestamp()",
+        "getPendingRewards(address,address)",
+        "getPoolBadDebt(address)",
+        "getPoolsSupportedByAsset(address,address)",
+        "getSpokePoolByComptroller(address,address)",
+        "getSpokePoolData(address,tuple)",
+        "getVTokenForAsset(address,address,address)",
+        "isTimeBased()",
+        "spokeLiquidationPermission(address,address)",
+        "spokeSupplyPermissions(address,address[],address)",
+        "spokeVTokenMetadata(address)",
+        "spokeVTokenMetadataAll(address[])",
+        "spokeVTokenPrices(address)",
+        "spokeVTokenPricesAll(address[])",
+        "vTokenBalances(address,address)",
+        "vTokenBalancesAll(address[],address)",
+        "vTokenUnderlyingPrice(address)",
+        "vTokenUnderlyingPriceAll(address[])"
+      ]
+    },
+    {
+      "name": "SpokePoolRegistry",
+      "addresses": {
+        "bscmainnet": [
+          "0x372D0eE44993B5c6eb641364BAB939311e8e5B4c"
+        ],
+        "bsctestnet": [
+          "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B"
+        ]
+      },
+      "signatures": [
+        "acceptOwnership()",
+        "accessControlManager()",
+        "addMarket(tuple)",
+        "addPool(string,address,uint256,uint256,uint256)",
+        "admin()",
+        "getAllPools()",
+        "getPoolByComptroller(address)",
+        "getPoolsSupportedByAsset(address)",
+        "getVTokenForAsset(address,address)",
+        "getVenusPoolMetadata(address)",
+        "implementation()",
+        "initialize(address)",
+        "metadata(address)",
+        "owner()",
+        "pendingOwner()",
+        "renounceOwnership()",
+        "setAccessControlManager(address)",
+        "setPoolName(address,string)",
+        "transferOwnership(address)",
+        "updatePoolMetadata(address,tuple)",
+        "upgradeTo(address)",
+        "upgradeToAndCall(address,bytes)"
+      ]
+    },
+    {
+      "name": "SpokePoolRegistry_Implementation",
+      "addresses": {
+        "bscmainnet": [
+          "0xb59B2b57C38DECAFB2772e409D396D9Fa981d013"
+        ],
+        "bsctestnet": [
+          "0x266e65b6D81802F2BAFa0c07288A62891172DAD8"
+        ]
+      },
+      "signatures": [
+        "acceptOwnership()",
+        "accessControlManager()",
+        "addMarket(tuple)",
+        "addPool(string,address,uint256,uint256,uint256)",
+        "getAllPools()",
+        "getPoolByComptroller(address)",
+        "getPoolsSupportedByAsset(address)",
+        "getVTokenForAsset(address,address)",
+        "getVenusPoolMetadata(address)",
+        "initialize(address)",
+        "metadata(address)",
+        "owner()",
+        "pendingOwner()",
+        "renounceOwnership()",
+        "setAccessControlManager(address)",
+        "setPoolName(address,string)",
+        "transferOwnership(address)",
+        "updatePoolMetadata(address,tuple)"
+      ]
+    },
+    {
+      "name": "SpokePoolRegistry_Proxy",
+      "addresses": {
+        "bscmainnet": [
+          "0x372D0eE44993B5c6eb641364BAB939311e8e5B4c"
+        ],
+        "bsctestnet": [
+          "0xeAA45288d804971e5a76f33559e629F5b2b1Cb8B"
+        ]
+      },
+      "signatures": [
+        "admin()",
+        "implementation()",
+        "upgradeTo(address)",
+        "upgradeToAndCall(address,bytes)"
+      ]
+    },
+    {
+      "name": "SpokeSource_U",
+      "addresses": {
+        "bscmainnet": [
+          "0xcA3f9AFD7C4c1022E4A37a12671Ef57B8A7bfc51"
+        ]
+      },
+      "signatures": [
+        "accessControlManager()",
+        "accrue()",
+        "addResource(address,address)",
+        "asset()",
+        "blocksPerYear()",
+        "deposit(uint256)",
+        "depositResource(address,uint256)",
+        "dispatchDepositExternal(address,address,uint256)",
+        "dispatchWithdrawExternal(address,address,uint256,address)",
+        "hub()",
+        "initialize(address,address,uint256,address)",
+        "innerDepositQueue()",
+        "innerWithdrawQueue()",
+        "lowerResourceCap(address,uint256)",
+        "maxDeposit()",
+        "maxWithdraw()",
+        "pauseResource(address)",
+        "raiseResourceCap(address,uint256)",
+        "removeResource(address)",
+        "resourceCap(address)",
+        "resourceConfig(address)",
+        "resources()",
+        "setBlocksPerYear(uint256)",
+        "setInnerDepositQueue(address[])",
+        "setInnerWithdrawQueue(address[])",
+        "spotAPYBps()",
+        "sweep(address,address)",
+        "totalAssets()",
+        "unpauseResource(address)",
+        "updateResourceAdapter(address,address)",
+        "withdraw(uint256,address)",
+        "withdrawResource(address,uint256,address)"
+      ]
+    },
+    {
+      "name": "SpokeSource_USDC",
+      "addresses": {
+        "bscmainnet": [
+          "0x4cd4aB2F88E39D3F3e481bb2555EcdF00266f717"
+        ]
+      },
+      "signatures": [
+        "accessControlManager()",
+        "accrue()",
+        "addResource(address,address)",
+        "asset()",
+        "blocksPerYear()",
+        "deposit(uint256)",
+        "depositResource(address,uint256)",
+        "dispatchDepositExternal(address,address,uint256)",
+        "dispatchWithdrawExternal(address,address,uint256,address)",
+        "hub()",
+        "initialize(address,address,uint256,address)",
+        "innerDepositQueue()",
+        "innerWithdrawQueue()",
+        "lowerResourceCap(address,uint256)",
+        "maxDeposit()",
+        "maxWithdraw()",
+        "pauseResource(address)",
+        "raiseResourceCap(address,uint256)",
+        "removeResource(address)",
+        "resourceCap(address)",
+        "resourceConfig(address)",
+        "resources()",
+        "setBlocksPerYear(uint256)",
+        "setInnerDepositQueue(address[])",
+        "setInnerWithdrawQueue(address[])",
+        "spotAPYBps()",
+        "sweep(address,address)",
+        "totalAssets()",
+        "unpauseResource(address)",
+        "updateResourceAdapter(address,address)",
+        "withdraw(uint256,address)",
+        "withdrawResource(address,uint256,address)"
+      ]
+    },
+    {
+      "name": "SpokeSource_USDT",
+      "addresses": {
+        "bscmainnet": [
+          "0x3cC1eDE91419dC7EC199a06704EC8ECAb665a684"
+        ],
+        "bsctestnet": [
+          "0xb9Bf8232474aF0A18BbA0CbCc3bA10efD51542e2"
+        ]
+      },
+      "signatures": [
+        "accessControlManager()",
+        "accrue()",
+        "addResource(address,address)",
+        "asset()",
+        "blocksPerYear()",
+        "deposit(uint256)",
+        "depositResource(address,uint256)",
+        "dispatchDepositExternal(address,address,uint256)",
+        "dispatchWithdrawExternal(address,address,uint256,address)",
+        "hub()",
+        "initialize(address,address,uint256,address)",
+        "innerDepositQueue()",
+        "innerWithdrawQueue()",
+        "lowerResourceCap(address,uint256)",
+        "maxDeposit()",
+        "maxWithdraw()",
+        "pauseResource(address)",
+        "raiseResourceCap(address,uint256)",
+        "removeResource(address)",
+        "resourceCap(address)",
+        "resourceConfig(address)",
+        "resources()",
+        "setBlocksPerYear(uint256)",
+        "setInnerDepositQueue(address[])",
+        "setInnerWithdrawQueue(address[])",
+        "spotAPYBps()",
+        "sweep(address,address)",
+        "totalAssets()",
+        "unpauseResource(address)",
+        "updateResourceAdapter(address,address)",
+        "withdraw(uint256,address)",
+        "withdrawResource(address,uint256,address)"
+      ]
+    },
+    {
+      "name": "SpokeVTokenBeacon",
+      "addresses": {
+        "bscmainnet": [
+          "0xd8BC6C3624187649A222eacE8eF2eA13fF3B0D48"
+        ],
+        "bsctestnet": [
+          "0xB9c3b5A6f13FD5BEF51eE8B62ED3EA384a9d1B45"
+        ]
+      },
+      "signatures": [
+        "implementation()",
+        "owner()",
+        "renounceOwnership()",
+        "transferOwnership(address)",
+        "upgradeTo(address)"
+      ]
+    },
+    {
+      "name": "SpokeVTokenImpl",
+      "addresses": {
+        "bscmainnet": [
+          "0x0D8d1e8C52962Ec3A1F33eA4b43eD75A1aB7cb5D"
+        ],
+        "bsctestnet": [
+          "0x0A2399b0fC9A5921D0d843f2960589c1300Ac601"
+        ]
+      },
+      "signatures": [
+        "NO_ERROR()",
+        "acceptOwnership()",
+        "accessControlManager()",
+        "accrualBlockNumber()",
+        "accrueInterest()",
+        "addReserves(uint256)",
+        "allowance(address,address)",
+        "approve(address,uint256)",
+        "badDebt()",
+        "badDebtRecovered(uint256)",
+        "balanceOf(address)",
+        "balanceOfUnderlying(address)",
+        "blocksOrSecondsPerYear()",
+        "borrow(uint256)",
+        "borrowBalanceCurrent(address)",
+        "borrowBalanceStored(address)",
+        "borrowBehalf(address,uint256)",
+        "borrowIndex()",
+        "borrowRatePerBlock()",
+        "comptroller()",
+        "decimals()",
+        "decreaseAllowance(address,uint256)",
+        "exchangeRateCurrent()",
+        "exchangeRateStored()",
+        "forceLiquidateBorrow(address,address,uint256,address,bool)",
+        "getAccountSnapshot(address)",
+        "getBlockNumberOrTimestamp()",
+        "getCash()",
+        "healBorrow(address,address,uint256)",
+        "increaseAllowance(address,uint256)",
+        "initialize(address,address,address,uint256,string,string,uint8,address,address,tuple,uint256)",
+        "interestRateModel()",
+        "internalCash()",
+        "isTimeBased()",
+        "isVToken()",
+        "liquidateBorrow(address,uint256,address)",
+        "mint(uint256)",
+        "mintBehalf(address,uint256)",
+        "name()",
+        "owner()",
+        "pendingOwner()",
+        "protocolSeizeShareMantissa()",
+        "protocolShareReserve()",
+        "redeem(uint256)",
+        "redeemBehalf(address,uint256)",
+        "redeemUnderlying(uint256)",
+        "redeemUnderlyingBehalf(address,uint256)",
+        "reduceReserves(uint256)",
+        "reduceReservesBlockDelta()",
+        "reduceReservesBlockNumber()",
+        "renounceOwnership()",
+        "repayBorrow(uint256)",
+        "repayBorrowBehalf(address,uint256)",
+        "reserveFactorMantissa()",
+        "seize(address,address,uint256)",
+        "setAccessControlManager(address)",
+        "setInterestRateModel(address)",
+        "setProtocolSeizeShare(uint256)",
+        "setProtocolShareReserve(address)",
+        "setReduceReservesBlockDelta(uint256)",
+        "setReserveFactor(uint256)",
+        "setShortfallContract(address)",
+        "shortfall()",
+        "supplyRatePerBlock()",
+        "sweepToken(address)",
+        "symbol()",
+        "syncCash()",
+        "totalBorrows()",
+        "totalBorrowsCurrent()",
+        "totalReserves()",
+        "totalSupply()",
+        "transfer(address,uint256)",
+        "transferFrom(address,address,uint256)",
+        "transferOwnership(address)",
+        "underlying()"
       ]
     },
     {
@@ -24334,6 +25863,36 @@
         "renounceOwnership()",
         "sweepTokens(address,address)",
         "transferOwnership(address)"
+      ]
+    },
+    {
+      "name": "TreasuryTokenBuybackDistributor",
+      "addresses": {
+        "bscmainnet": [
+          "0xc594053D4b2FaA311b55dDbFAb2338f7c90D6632"
+        ]
+      },
+      "signatures": [
+        "BTCB_BUYBACK()",
+        "BTCB_WEIGHT()",
+        "ETH_BUYBACK()",
+        "ETH_WEIGHT()",
+        "MAX_BPS()",
+        "STABLE_TOKEN()",
+        "TREASURY()",
+        "USDC_BUYBACK()",
+        "USDC_WEIGHT()",
+        "USDT_BUYBACK()",
+        "USDT_WEIGHT()",
+        "U_BUYBACK()",
+        "U_WEIGHT()",
+        "VAI()",
+        "VAI_PSM()",
+        "XVS_BUYBACK()",
+        "XVS_WEIGHT()",
+        "_convertVaiViaPsm()",
+        "convertVaiViaPsm()",
+        "distribute(address[])"
       ]
     },
     {
@@ -28465,17 +30024,24 @@
       "name": "WhitePaperInterestRateModel_base0bps_slope0bps_bpy70080000",
       "addresses": {
         "bscmainnet": [
+          "0x11C29b4b3cDbC7069920b2bE9A0b9D1711617A4d",
           "0x42Ec3Eb6F23460dFDfa3aE5688f3415CDfE0C6AD"
         ]
       },
       "signatures": [
         "baseRatePerBlock()",
+        "blocksOrSecondsPerYear()",
         "blocksPerYear()",
+        "getBlockNumberOrTimestamp()",
         "getBorrowRate(uint256,uint256,uint256)",
+        "getBorrowRate(uint256,uint256,uint256,uint256)",
         "getSupplyRate(uint256,uint256,uint256,uint256)",
+        "getSupplyRate(uint256,uint256,uint256,uint256,uint256)",
         "isInterestRateModel()",
+        "isTimeBased()",
         "multiplierPerBlock()",
-        "utilizationRate(uint256,uint256,uint256)"
+        "utilizationRate(uint256,uint256,uint256)",
+        "utilizationRate(uint256,uint256,uint256,uint256)"
       ]
     },
     {
@@ -30139,18 +31705,89 @@
         "setInnerDepositQueue(address[])",
         "setInnerWithdrawQueue(address[])",
         "sweep(address,address)",
+        "syncReceipt(address,uint256)",
         "unpauseResource(address)",
         "updateResourceAdapter(address,address)"
+      ]
+    },
+    {
+      "name": "YieldGroupCentrifuge",
+      "addresses": {},
+      "signatures": [
+        "cancelDepositRequest(address)",
+        "cancelRedeemRequest(address)",
+        "claimCancelDeposit(address)",
+        "claimCancelRedeem(address)",
+        "claimDeposit(address)",
+        "claimRedeem(address)",
+        "forceRemoveResource(address)",
+        "requestRedeem(address,uint256)",
+        "setSpotAPYBps(address,uint64)"
+      ]
+    },
+    {
+      "name": "YieldGroupCentrifugeImpl",
+      "addresses": {
+        "bscmainnet": [
+          "0x4996aa488f5269B5C544Dab1C2d1126F6bBdFF24"
+        ],
+        "bsctestnet": [
+          "0xDF8bfE261508b0814973AB2598A168f648Ed6fa6"
+        ]
+      },
+      "signatures": [
+        "accessControlManager()",
+        "accrue()",
+        "addResource(address,address)",
+        "asset()",
+        "cancelDepositRequest(address)",
+        "cancelRedeemRequest(address)",
+        "claimCancelDeposit(address)",
+        "claimCancelRedeem(address)",
+        "claimDeposit(address)",
+        "claimRedeem(address)",
+        "deposit(uint256)",
+        "depositResource(address,uint256)",
+        "dispatchDepositExternal(address,address,uint256)",
+        "dispatchWithdrawExternal(address,address,uint256,address)",
+        "forceRemoveResource(address)",
+        "hub()",
+        "initialize(address,address,address)",
+        "innerDepositQueue()",
+        "innerWithdrawQueue()",
+        "maxDeposit()",
+        "maxWithdraw()",
+        "navGuard(address)",
+        "navGuardStatus(address)",
+        "pauseResource(address)",
+        "removeResource(address)",
+        "requestRedeem(address,uint256)",
+        "resourceConfig(address)",
+        "resourceSpotAPYBps(address)",
+        "resources()",
+        "setInnerDepositQueue(address[])",
+        "setInnerWithdrawQueue(address[])",
+        "setNavGuardEnabled(address,bool,bool)",
+        "setNavGuardRate(address,uint16,uint16,uint16,uint32,bool,bool)",
+        "setNavGuardSnapshot(address,uint128,uint64)",
+        "setSpotAPYBps(address,uint64)",
+        "spotAPYBps()",
+        "sweep(address,address)",
+        "totalAssets()",
+        "unpauseResource(address)",
+        "updateResourceAdapter(address,address)",
+        "withdraw(uint256,address)",
+        "withdrawResource(address,uint256,address)"
       ]
     },
     {
       "name": "YieldGroupCoreImpl",
       "addresses": {
         "bscmainnet": [
-          "0x3BccED778CAaf97AE8ff8Bedc16d2165aA15771b"
+          "0xedB1c751Eb03274e9D15D0609B4593CC113fB09F"
         ],
         "bsctestnet": [
-          "0x96b839765b7bc062e354f57c8F9f7Be328C4fb63"
+          "0x1c38e8c91c335Ac2B052E882eB8F7c069E63Da4d"
         ]
       },
       "signatures": [
@@ -30181,7 +31818,9 @@
         "setInnerWithdrawQueue(address[])",
         "spotAPYBps()",
         "sweep(address,address)",
+        "syncReceipt(address,uint256)",
         "totalAssets()",
+        "trackedReceipt(address)",
         "unpauseResource(address)",
         "updateResourceAdapter(address,address)",
         "withdraw(uint256,address)",
@@ -30199,10 +31838,10 @@
       "name": "YieldGroupFRVImpl",
       "addresses": {
         "bscmainnet": [
-          "0x72D115b1Be69a2065fED0B0574F95B3E46BD4502"
+          "0xcffcDBCfEDBf33FB22bdd5FadB3916b871711A06"
         ],
         "bsctestnet": [
-          "0x4fC5cFafCa279777DfF65f7D7e19205d3785304C"
+          "0x40bBb4d943BeEd8Dc9646c570c9C91fac9dd2457"
         ]
       },
       "signatures": [
@@ -30229,7 +31868,9 @@
         "setInnerWithdrawQueue(address[])",
         "spotAPYBps()",
         "sweep(address,address)",
+        "syncReceipt(address,uint256)",
         "totalAssets()",
+        "trackedReceipt(address)",
         "unpauseResource(address)",
         "updateResourceAdapter(address,address)",
         "withdraw(uint256,address)",
@@ -30240,10 +31881,10 @@
       "name": "YieldGroupFluxImpl",
       "addresses": {
         "bscmainnet": [
-          "0xFD49a719E0bF7f588F77bBEdf10dd8E843774499"
+          "0xedB1c751Eb03274e9D15D0609B4593CC113fB09F"
         ],
         "bsctestnet": [
-          "0xEe52fb9ec5bcD6868a3D7f2FBb3e71e9D6Fc97dd"
+          "0x1c38e8c91c335Ac2B052E882eB8F7c069E63Da4d"
         ]
       },
       "signatures": [
@@ -30274,7 +31915,56 @@
         "setInnerWithdrawQueue(address[])",
         "spotAPYBps()",
         "sweep(address,address)",
+        "syncReceipt(address,uint256)",
         "totalAssets()",
+        "trackedReceipt(address)",
+        "unpauseResource(address)",
+        "updateResourceAdapter(address,address)",
+        "withdraw(uint256,address)",
+        "withdrawResource(address,uint256,address)"
+      ]
+    },
+    {
+      "name": "YieldGroupSpokeImpl",
+      "addresses": {
+        "bscmainnet": [
+          "0xedB1c751Eb03274e9D15D0609B4593CC113fB09F"
+        ],
+        "bsctestnet": [
+          "0x1c38e8c91c335Ac2B052E882eB8F7c069E63Da4d"
+        ]
+      },
+      "signatures": [
+        "accessControlManager()",
+        "accrue()",
+        "addResource(address,address)",
+        "asset()",
+        "blocksPerYear()",
+        "deposit(uint256)",
+        "depositResource(address,uint256)",
+        "dispatchDepositExternal(address,address,uint256)",
+        "dispatchWithdrawExternal(address,address,uint256,address)",
+        "hub()",
+        "initialize(address,address,uint256,address)",
+        "innerDepositQueue()",
+        "innerWithdrawQueue()",
+        "lowerResourceCap(address,uint256)",
+        "maxDeposit()",
+        "maxWithdraw()",
+        "pauseResource(address)",
+        "raiseResourceCap(address,uint256)",
+        "removeResource(address)",
+        "resourceCap(address)",
+        "resourceConfig(address)",
+        "resources()",
+        "setBlocksPerYear(uint256)",
+        "setInnerDepositQueue(address[])",
+        "setInnerWithdrawQueue(address[])",
+        "spotAPYBps()",
+        "sweep(address,address)",
+        "syncReceipt(address,uint256)",
+        "totalAssets()",
+        "trackedReceipt(address)",
         "unpauseResource(address)",
         "updateResourceAdapter(address,address)",
         "withdraw(uint256,address)",
@@ -30731,6 +32421,20 @@
         "snapshotMaxExchangeRate()",
         "snapshotTimestamp()",
         "updateSnapshot()"
+      ]
+    },
+    {
+      "name": "sUSN_StorkChainlinkAdapter",
+      "addresses": {
+        "bscmainnet": [
+          "0xBa0331C346280A20c6b67C43512466030bAf13E0"
+        ]
+      },
+      "signatures": [
+        "PRICE_ID()",
+        "STORK()",
+        "decimals()",
+        "latestRoundData()"
       ]
     },
     {
@@ -32325,6 +34029,79 @@
         "getCash()",
         "implementation()",
         "interestRateModel()",
+        "isVToken()",
+        "liquidateBorrow(address,uint256,address)",
+        "mint(uint256)",
+        "mintBehalf(address,uint256)",
+        "name()",
+        "pendingAdmin()",
+        "protocolShareReserve()",
+        "redeem(uint256)",
+        "redeemUnderlying(uint256)",
+        "reduceReservesBlockDelta()",
+        "reduceReservesBlockNumber()",
+        "repayBorrow(uint256)",
+        "repayBorrowBehalf(address,uint256)",
+        "reserveFactorMantissa()",
+        "seize(address,address,uint256)",
+        "supplyRatePerBlock()",
+        "symbol()",
+        "totalBorrows()",
+        "totalBorrowsCurrent()",
+        "totalReserves()",
+        "totalSupply()",
+        "transfer(address,uint256)",
+        "transferFrom(address,address,uint256)",
+        "underlying()"
+      ]
+    },
+    {
+      "name": "vSKHYB",
+      "addresses": {
+        "bscmainnet": [
+          "0x3E281461efb3D53EC20DB207674373Ed8Ef3BbA9"
+        ],
+        "bsctestnet": [
+          "0x101843eAbA6b98fbF4bba078b86EFdE62DF0fc16"
+        ]
+      },
+      "signatures": [
+        "_acceptAdmin()",
+        "_addReserves(uint256)",
+        "_reduceReserves(uint256)",
+        "_setComptroller(address)",
+        "_setImplementation(address,bool,bytes)",
+        "_setInterestRateModel(address)",
+        "_setPendingAdmin(address)",
+        "_setReserveFactor(uint256)",
+        "accessControlManager()",
+        "accrualBlockNumber()",
+        "accrueInterest()",
+        "admin()",
+        "allowance(address,address)",
+        "approve(address,uint256)",
+        "balanceOf(address)",
+        "balanceOfUnderlying(address)",
+        "borrow(uint256)",
+        "borrowBalanceCurrent(address)",
+        "borrowBalanceStored(address)",
+        "borrowIndex()",
+        "borrowRatePerBlock()",
+        "comptroller()",
+        "decimals()",
+        "delegateToImplementation(bytes)",
+        "delegateToViewImplementation(bytes)",
+        "exchangeRateCurrent()",
+        "exchangeRateStored()",
+        "flashLoanAmount()",
+        "flashLoanFeeMantissa()",
+        "flashLoanProtocolShareMantissa()",
+        "getAccountSnapshot(address)",
+        "getCash()",
+        "implementation()",
+        "interestRateModel()",
+        "internalCash()",
+        "isFlashLoanEnabled()",
         "isVToken()",
         "liquidateBorrow(address,uint256,address)",
         "mint(uint256)",
@@ -34129,6 +35906,93 @@
       ]
     },
     {
+      "name": "vhUSDC_ERC4626Oracle",
+      "addresses": {
+        "bscmainnet": [
+          "0x85aa49526287F06cb36d57121BC7abAF58a8787a"
+        ]
+      },
+      "signatures": [
+        "ACCESS_CONTROL_MANAGER()",
+        "CORRELATED_TOKEN()",
+        "ONE_CORRELATED_TOKEN()",
+        "RESILIENT_ORACLE()",
+        "UNDERLYING_TOKEN()",
+        "getMaxAllowedExchangeRate()",
+        "getPrice(address)",
+        "getUnderlyingAmount()",
+        "growthRatePerSecond()",
+        "isCapped()",
+        "setGrowthRate(uint256,uint256)",
+        "setSnapshot(uint256,uint256)",
+        "setSnapshotGap(uint256)",
+        "snapshotGap()",
+        "snapshotInterval()",
+        "snapshotMaxExchangeRate()",
+        "snapshotTimestamp()",
+        "updateSnapshot()"
+      ]
+    },
+    {
+      "name": "vhUSDT_ERC4626Oracle",
+      "addresses": {
+        "bscmainnet": [
+          "0x50a998cf59Fe719129702125C9078b0B429DA6E7"
+        ],
+        "bsctestnet": [
+          "0xB5A17EB6A135A61057bc2F4f102c633899256BFa"
+        ]
+      },
+      "signatures": [
+        "ACCESS_CONTROL_MANAGER()",
+        "CORRELATED_TOKEN()",
+        "ONE_CORRELATED_TOKEN()",
+        "RESILIENT_ORACLE()",
+        "UNDERLYING_TOKEN()",
+        "getMaxAllowedExchangeRate()",
+        "getPrice(address)",
+        "getUnderlyingAmount()",
+        "growthRatePerSecond()",
+        "isCapped()",
+        "setGrowthRate(uint256,uint256)",
+        "setSnapshot(uint256,uint256)",
+        "setSnapshotGap(uint256)",
+        "snapshotGap()",
+        "snapshotInterval()",
+        "snapshotMaxExchangeRate()",
+        "snapshotTimestamp()",
+        "updateSnapshot()"
+      ]
+    },
+    {
+      "name": "vhU_ERC4626Oracle",
+      "addresses": {
+        "bscmainnet": [
+          "0x5b3735F362ed89b51FBe244509e398BFDDaC8da9"
+        ]
+      },
+      "signatures": [
+        "ACCESS_CONTROL_MANAGER()",
+        "CORRELATED_TOKEN()",
+        "ONE_CORRELATED_TOKEN()",
+        "RESILIENT_ORACLE()",
+        "UNDERLYING_TOKEN()",
+        "getMaxAllowedExchangeRate()",
+        "getPrice(address)",
+        "getUnderlyingAmount()",
+        "growthRatePerSecond()",
+        "isCapped()",
+        "setGrowthRate(uint256,uint256)",
+        "setSnapshot(uint256,uint256)",
+        "setSnapshotGap(uint256)",
+        "snapshotGap()",
+        "snapshotInterval()",
+        "snapshotMaxExchangeRate()",
+        "snapshotTimestamp()",
+        "updateSnapshot()"
+      ]
+    },
+    {
       "name": "vlisUSD",
       "addresses": {
         "bscmainnet": [
@@ -34306,6 +36170,219 @@
         "getCash()",
         "implementation()",
         "interestRateModel()",
+        "isVToken()",
+        "liquidateBorrow(address,uint256,address)",
+        "mint(uint256)",
+        "mintBehalf(address,uint256)",
+        "name()",
+        "pendingAdmin()",
+        "protocolShareReserve()",
+        "redeem(uint256)",
+        "redeemUnderlying(uint256)",
+        "reduceReservesBlockDelta()",
+        "reduceReservesBlockNumber()",
+        "repayBorrow(uint256)",
+        "repayBorrowBehalf(address,uint256)",
+        "reserveFactorMantissa()",
+        "seize(address,address,uint256)",
+        "supplyRatePerBlock()",
+        "symbol()",
+        "totalBorrows()",
+        "totalBorrowsCurrent()",
+        "totalReserves()",
+        "totalSupply()",
+        "transfer(address,uint256)",
+        "transferFrom(address,address,uint256)",
+        "underlying()"
+      ]
+    },
+    {
+      "name": "vvhU",
+      "addresses": {
+        "bscmainnet": [
+          "0x80a5694441810d2b871BEeD644b6d16D113ce06E"
+        ]
+      },
+      "signatures": [
+        "_acceptAdmin()",
+        "_addReserves(uint256)",
+        "_reduceReserves(uint256)",
+        "_setComptroller(address)",
+        "_setImplementation(address,bool,bytes)",
+        "_setInterestRateModel(address)",
+        "_setPendingAdmin(address)",
+        "_setReserveFactor(uint256)",
+        "accessControlManager()",
+        "accrualBlockNumber()",
+        "accrueInterest()",
+        "admin()",
+        "allowance(address,address)",
+        "approve(address,uint256)",
+        "balanceOf(address)",
+        "balanceOfUnderlying(address)",
+        "borrow(uint256)",
+        "borrowBalanceCurrent(address)",
+        "borrowBalanceStored(address)",
+        "borrowIndex()",
+        "borrowRatePerBlock()",
+        "comptroller()",
+        "decimals()",
+        "delegateToImplementation(bytes)",
+        "delegateToViewImplementation(bytes)",
+        "exchangeRateCurrent()",
+        "exchangeRateStored()",
+        "flashLoanAmount()",
+        "flashLoanFeeMantissa()",
+        "flashLoanProtocolShareMantissa()",
+        "getAccountSnapshot(address)",
+        "getCash()",
+        "implementation()",
+        "interestRateModel()",
+        "internalCash()",
+        "isFlashLoanEnabled()",
+        "isVToken()",
+        "liquidateBorrow(address,uint256,address)",
+        "mint(uint256)",
+        "mintBehalf(address,uint256)",
+        "name()",
+        "pendingAdmin()",
+        "protocolShareReserve()",
+        "redeem(uint256)",
+        "redeemUnderlying(uint256)",
+        "reduceReservesBlockDelta()",
+        "reduceReservesBlockNumber()",
+        "repayBorrow(uint256)",
+        "repayBorrowBehalf(address,uint256)",
+        "reserveFactorMantissa()",
+        "seize(address,address,uint256)",
+        "supplyRatePerBlock()",
+        "symbol()",
+        "totalBorrows()",
+        "totalBorrowsCurrent()",
+        "totalReserves()",
+        "totalSupply()",
+        "transfer(address,uint256)",
+        "transferFrom(address,address,uint256)",
+        "underlying()"
+      ]
+    },
+    {
+      "name": "vvhUSDC",
+      "addresses": {
+        "bscmainnet": [
+          "0xb1AB0399766997C5d66a30b2f2055277B7FA5D6C"
+        ]
+      },
+      "signatures": [
+        "_acceptAdmin()",
+        "_addReserves(uint256)",
+        "_reduceReserves(uint256)",
+        "_setComptroller(address)",
+        "_setImplementation(address,bool,bytes)",
+        "_setInterestRateModel(address)",
+        "_setPendingAdmin(address)",
+        "_setReserveFactor(uint256)",
+        "accessControlManager()",
+        "accrualBlockNumber()",
+        "accrueInterest()",
+        "admin()",
+        "allowance(address,address)",
+        "approve(address,uint256)",
+        "balanceOf(address)",
+        "balanceOfUnderlying(address)",
+        "borrow(uint256)",
+        "borrowBalanceCurrent(address)",
+        "borrowBalanceStored(address)",
+        "borrowIndex()",
+        "borrowRatePerBlock()",
+        "comptroller()",
+        "decimals()",
+        "delegateToImplementation(bytes)",
+        "delegateToViewImplementation(bytes)",
+        "exchangeRateCurrent()",
+        "exchangeRateStored()",
+        "flashLoanAmount()",
+        "flashLoanFeeMantissa()",
+        "flashLoanProtocolShareMantissa()",
+        "getAccountSnapshot(address)",
+        "getCash()",
+        "implementation()",
+        "interestRateModel()",
+        "internalCash()",
+        "isFlashLoanEnabled()",
+        "isVToken()",
+        "liquidateBorrow(address,uint256,address)",
+        "mint(uint256)",
+        "mintBehalf(address,uint256)",
+        "name()",
+        "pendingAdmin()",
+        "protocolShareReserve()",
+        "redeem(uint256)",
+        "redeemUnderlying(uint256)",
+        "reduceReservesBlockDelta()",
+        "reduceReservesBlockNumber()",
+        "repayBorrow(uint256)",
+        "repayBorrowBehalf(address,uint256)",
+        "reserveFactorMantissa()",
+        "seize(address,address,uint256)",
+        "supplyRatePerBlock()",
+        "symbol()",
+        "totalBorrows()",
+        "totalBorrowsCurrent()",
+        "totalReserves()",
+        "totalSupply()",
+        "transfer(address,uint256)",
+        "transferFrom(address,address,uint256)",
+        "underlying()"
+      ]
+    },
+    {
+      "name": "vvhUSDT",
+      "addresses": {
+        "bscmainnet": [
+          "0xc0768948e668B7BacFf8b4BD1BaBe0eD2b512d3c"
+        ],
+        "bsctestnet": [
+          "0xb846eEbaC8b014296709dc660Bfcb6ea182718e8"
+        ]
+      },
+      "signatures": [
+        "_acceptAdmin()",
+        "_addReserves(uint256)",
+        "_reduceReserves(uint256)",
+        "_setComptroller(address)",
+        "_setImplementation(address,bool,bytes)",
+        "_setInterestRateModel(address)",
+        "_setPendingAdmin(address)",
+        "_setReserveFactor(uint256)",
+        "accessControlManager()",
+        "accrualBlockNumber()",
+        "accrueInterest()",
+        "admin()",
+        "allowance(address,address)",
+        "approve(address,uint256)",
+        "balanceOf(address)",
+        "balanceOfUnderlying(address)",
+        "borrow(uint256)",
+        "borrowBalanceCurrent(address)",
+        "borrowBalanceStored(address)",
+        "borrowIndex()",
+        "borrowRatePerBlock()",
+        "comptroller()",
+        "decimals()",
+        "delegateToImplementation(bytes)",
+        "delegateToViewImplementation(bytes)",
+        "exchangeRateCurrent()",
+        "exchangeRateStored()",
+        "flashLoanAmount()",
+        "flashLoanFeeMantissa()",
+        "flashLoanProtocolShareMantissa()",
+        "getAccountSnapshot(address)",
+        "getCash()",
+        "implementation()",
+        "interestRateModel()",
+        "internalCash()",
+        "isFlashLoanEnabled()",
         "isVToken()",
         "liquidateBorrow(address,uint256,address)",
         "mint(uint256)",
@@ -34785,6 +36862,34 @@
         "ACCESS_CONTROL_MANAGER()",
         "CORRELATED_TOKEN()",
         "ONE_CORRELATED_TOKEN()",
+        "RESILIENT_ORACLE()",
+        "UNDERLYING_TOKEN()",
+        "getMaxAllowedExchangeRate()",
+        "getPrice(address)",
+        "getUnderlyingAmount()",
+        "growthRatePerSecond()",
+        "isCapped()",
+        "setGrowthRate(uint256,uint256)",
+        "setSnapshot(uint256,uint256)",
+        "setSnapshotGap(uint256)",
+        "snapshotGap()",
+        "snapshotInterval()",
+        "snapshotMaxExchangeRate()",
+        "snapshotTimestamp()",
+        "updateSnapshot()"
+      ]
+    },
+    {
+      "name": "xSolvBTCOneJumpChainlinkOracle",
+      "addresses": {
+        "bscmainnet": [
+          "0xDfDbF9DAFbc94Cb1F827d3364637dDBB26823739"
+        ]
+      },
+      "signatures": [
+        "ACCESS_CONTROL_MANAGER()",
+        "CORRELATED_TOKEN()",
+        "INTERMEDIATE_ORACLE()",
         "RESILIENT_ORACLE()",
         "UNDERLYING_TOKEN()",
         "getMaxAllowedExchangeRate()",

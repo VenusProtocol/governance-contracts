@@ -1,6 +1,6 @@
 # ACM Permissions — opbnbtestnet
 
-Snapshot block: 207445996 · Updated: 2026-09-29 · Contracts: 12 · Permissions: 123 · Verification: ✅ verified on-chain (as of 2026-07-27)
+Snapshot block: 233671713 · Updated: 2026-12-14 · Contracts: 12 · Permissions: 123 · Verification: ✅ verified on-chain (as of 2026-12-14)
 
 ## 0x22E504FaD56cc14B0Cf258C374C44384772c8A40 (`0x22E504FaD56cc14B0Cf258C374C44384772c8A40`)
 

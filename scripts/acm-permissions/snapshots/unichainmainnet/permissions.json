@@ -1,10 +1,10 @@
 {
   "network": "unichainmainnet",
   "acmAddress": "0x1f12014c497a9d905155eB9BfDD9FaC6885e61d0",
-  "height": 59922566,
-  "updatedAt": "2026-09-29T08:36:00.684Z",
+  "height": 66479074,
+  "updatedAt": "2026-12-14T05:54:23.335Z",
   "verified": true,
-  "verifiedAt": "2026-07-27T16:40:56.734Z",
+  "verifiedAt": "2026-12-14T05:54:32.254Z",
   "schemaVersion": 1,
   "contracts": [
     {

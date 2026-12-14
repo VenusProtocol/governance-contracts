@@ -1,6 +1,6 @@
 # ACM Permissions — basesepolia
 
-Snapshot block: 47451320 · Updated: 2026-09-29 · Contracts: 19 · Permissions: 121 · Verification: ✅ verified on-chain (as of 2026-07-27)
+Snapshot block: 71526929 · Updated: 2026-12-14 · Contracts: 19 · Permissions: 121 · Verification: ✅ verified on-chain (as of 2026-12-14)
 
 ## 0x976f69F651De9A23195a1B2224B9319f2C48fd81 (`0x976f69F651De9A23195a1B2224B9319f2C48fd81`)
 

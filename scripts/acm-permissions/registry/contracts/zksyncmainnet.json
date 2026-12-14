@@ -2,7 +2,7 @@
   "0x88B1452e512c8fcf83889DdCfe54dF37D561Db82": "ACMCommandsAggregator",
   "0x526159A92A82afE5327d37Ef446b68FD9a5cA914": "AccessControlManager",
   "0x0B906d55025cE88bF713764AAc6F23918a25fA49": "AuxiliaryCommandsAggregator / AuxiliaryCommandsAggregator_Proxy",
-  "0x37a8a74c9Bd7d77c51b0E33e66580BBeAaf3879C": "AuxiliaryCommandsAggregator_Implementation",
+  "0x59B60d543EA456942040DC6B48ECDA10d867A41C": "AuxiliaryCommandsAggregator_Implementation",
   "0xbfbc79D4198963e4a66270F3EfB1fdA0F382E49c": "CriticalTimelock",
   "0x8Ea1A989B036f7Ef21bb95CE4E7961522Ca00287": "DefaultProxyAdmin",
   "0x32f71c95BC8F9d996f89c642f1a84d06B2484AE9": "FastTrackTimelock",

@@ -1,10 +1,10 @@
 {
   "network": "zksyncmainnet",
   "acmAddress": "0x526159A92A82afE5327d37Ef446b68FD9a5cA914",
-  "height": 72263648,
-  "updatedAt": "2026-09-29T08:38:20.293Z",
+  "height": 73358156,
+  "updatedAt": "2026-12-14T05:47:35.460Z",
   "verified": true,
-  "verifiedAt": "2026-07-27T16:40:59.512Z",
+  "verifiedAt": "2026-12-14T05:47:46.678Z",
   "schemaVersion": 1,
   "contracts": [
     {

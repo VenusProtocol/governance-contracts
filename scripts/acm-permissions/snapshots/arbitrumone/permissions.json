@@ -1,10 +1,10 @@
 {
   "network": "arbitrumone",
   "acmAddress": "0xD9dD18EB0cf10CbA837677f28A8F9Bda4bc2b157",
-  "height": 509975492,
-  "updatedAt": "2026-09-29T08:34:20.500Z",
+  "height": 533151224,
+  "updatedAt": "2026-12-14T05:58:10.173Z",
   "verified": true,
-  "verifiedAt": "2026-07-27T16:41:47.955Z",
+  "verifiedAt": "2026-12-14T05:58:27.196Z",
   "schemaVersion": 1,
   "contracts": [
     {

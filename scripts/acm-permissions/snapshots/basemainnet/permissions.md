@@ -1,6 +1,6 @@
 # ACM Permissions — basemainnet
 
-Snapshot block: 51940739 · Updated: 2026-09-29 · Contracts: 20 · Permissions: 130 · Verification: ✅ verified on-chain (as of 2026-07-27)
+Snapshot block: 70184392 · Updated: 2026-12-14 · Contracts: 20 · Permissions: 130 · Verification: ✅ verified on-chain (as of 2026-12-14)
 
 ## AerodromeSlipstreamOracle / AerodromeSlipstreamOracle_Proxy (`0x5DE0B322A74088fD64CDD01042BE2fBc47FE82EC`)
 

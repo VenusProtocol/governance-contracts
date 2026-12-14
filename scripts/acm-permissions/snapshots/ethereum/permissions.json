@@ -1,10 +1,10 @@
 {
   "network": "ethereum",
   "acmAddress": "0x230058da2D23eb8836EC5DB7037ef7250c56E25E",
-  "height": 26081953,
-  "updatedAt": "2026-09-29T08:33:46.609Z",
+  "height": 26626520,
+  "updatedAt": "2026-12-14T05:47:36.056Z",
   "verified": true,
-  "verifiedAt": "2026-07-27T16:40:56.422Z",
+  "verifiedAt": "2026-12-14T05:47:44.209Z",
   "schemaVersion": 1,
   "contracts": [
     {

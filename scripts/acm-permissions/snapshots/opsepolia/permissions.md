@@ -1,6 +1,6 @@
 # ACM Permissions — opsepolia
 
-Snapshot block: 49434142 · Updated: 2026-09-29 · Contracts: 16 · Permissions: 112 · Verification: ✅ verified on-chain (as of 2026-07-27)
+Snapshot block: 52712447 · Updated: 2026-12-14 · Contracts: 16 · Permissions: 112 · Verification: ✅ verified on-chain (as of 2026-12-14)
 
 ## BoundValidator / BoundValidator_Proxy (`0x482469F1DA6Ec736cacF6361Ec41621f811A6800`)
 

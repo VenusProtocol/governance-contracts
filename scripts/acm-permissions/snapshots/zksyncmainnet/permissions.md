@@ -1,6 +1,6 @@
 # ACM Permissions — zksyncmainnet
 
-Snapshot block: 72263648 · Updated: 2026-09-29 · Contracts: 15 · Permissions: 109 · Verification: ✅ verified on-chain (as of 2026-07-27)
+Snapshot block: 73358156 · Updated: 2026-12-14 · Contracts: 15 · Permissions: 109 · Verification: ✅ verified on-chain (as of 2026-12-14)
 
 ## AuxiliaryCommandsAggregator / AuxiliaryCommandsAggregator_Proxy (`0x0B906d55025cE88bF713764AAc6F23918a25fA49`)
 

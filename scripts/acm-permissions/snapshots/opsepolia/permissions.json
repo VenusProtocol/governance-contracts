@@ -1,10 +1,10 @@
 {
   "network": "opsepolia",
   "acmAddress": "0x1652E12C8ABE2f0D84466F0fc1fA4286491B3BC1",
-  "height": 49434142,
-  "updatedAt": "2026-09-29T08:34:04.253Z",
+  "height": 52712447,
+  "updatedAt": "2026-12-14T05:53:46.656Z",
   "verified": true,
-  "verifiedAt": "2026-07-27T16:41:06.424Z",
+  "verifiedAt": "2026-12-14T05:54:09.420Z",
   "schemaVersion": 1,
   "contracts": [
     {

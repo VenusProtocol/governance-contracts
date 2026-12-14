@@ -1,10 +1,10 @@
 {
   "network": "arbitrumsepolia",
   "acmAddress": "0xa36AD96441cB931D8dFEAAaC97D3FaB4B39E590F",
-  "height": 313892667,
-  "updatedAt": "2026-09-29T08:33:44.998Z",
+  "height": 337558158,
+  "updatedAt": "2026-12-14T05:47:53.355Z",
   "verified": true,
-  "verifiedAt": "2026-09-29T08:30:30.862Z",
+  "verifiedAt": "2026-12-14T05:48:10.129Z",
   "schemaVersion": 1,
   "contracts": [
     {
