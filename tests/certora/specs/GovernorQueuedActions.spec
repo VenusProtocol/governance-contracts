@@ -13,12 +13,13 @@ import "../helpers/GovernorTimelockSetup.spec";
  * - `queue` puts every action in place (GovernorQueue.spec, `queueQueuesEveryAction`);
  * - no function except `queue`, `cancel` and `execute` touches a Timelock's queue (`otherFunctionsKeepQueues`), and no
  *   caller other than the Governor can (Timelock.spec, `queueChangesOnlyByAdmin`);
- * - `cancel` and `execute` of another proposal keep it (`cancelKeepsOtherQueuedActions`,
- *   `executeKeepsOtherQueuedActions`);
+ * - `cancel` and `execute` of another proposal clear only that proposal's own actions, at its `eta`, in the Timelock of
+ *   its type (`cancelRemovesOnlyItsOneAction`, `cancelRemovesOnlyItsTwoActions`, and `executeChangesNothingElse` in
+ *   GovernorSteps.spec), so an action leaves a live proposal only when the other one has the identical action;
  * - the `execute` step needs one more fact: two live proposals share a hash only after that hash was canceled. Only
  *   `queue` makes a proposal live, and it keeps this (`sharedActionNeedsCancel`).
  * The actions and the type of a proposal never change and a cancel is final (GovernorProposals.spec), and `eta` is
- * set once (GovernorQueueEta.spec, `onlyQueueSetsEta`). The model and the limits are in GovernorTimelockSetup.spec.
+ * set once (GovernorQueueEta.spec). The model and the limits are in GovernorTimelockSetup.spec.
  */
 
 methods {
@@ -29,12 +30,9 @@ methods {
 }
 
 /// Per Timelock and hash: whether `cancelTransaction` ever cleared it. Only the Governor's `cancel` calls that, with
-/// the canceled proposal's own actions and `eta` (`cancelUnqueuesItsActions`, `cancelRemovesOnlyItsActions`).
+/// the canceled proposal's own actions and `eta` (`cancelUnqueuesItsActions`, `checkCancelRemovesOnlyItsActions`).
 /// Persistent: history is not undone by an unrelated call
 persistent ghost mapping(address => mapping(bytes32 => bool)) canceledHashG;
-
-/// The same, but only for the call under check: a rule that reads it starts from false
-persistent ghost mapping(address => mapping(bytes32 => bool)) canceledNowG;
 
 /// Event `CancelTransaction(bytes32,address,uint256,string,bytes,uint256)` (Timelock.sol:166)
 definition CANCEL_EVENT() returns bytes32 =
@@ -43,7 +41,6 @@ definition CANCEL_EVENT() returns bytes32 =
 hook LOG3(uint offset, uint length, bytes32 topic, bytes32 hash, bytes32 target) {
     if (topic == CANCEL_EVENT()) {
         canceledHashG[executingContract][hash] = true;
-        canceledNowG[executingContract][hash] = true;
     }
 }
 
@@ -59,11 +56,6 @@ function queuedOrCanceled(uint8 proposalType, bytes32 hash) returns bool {
 /// `other` has the action with this hash, at its own `eta`, on the same Timelock
 function sharesAction(uint256 other, uint8 proposalType, bytes32 hash) returns bool {
     return hasAction(other, etaOf(other), hash) && typeOf(other) == proposalType;
-}
-
-/// The same for the rules on `cancel` and `execute`, see `sentHash` in GovernorTimelockHarness.sol
-function sharesSentAction(uint256 other, uint8 proposalType, bytes32 hash) returns bool {
-    return hasSentAction(other, etaOf(other), hash) && typeOf(other) == proposalType;
 }
 
 // ---------------------------------------------------------------- functions that keep every queue
@@ -118,10 +110,8 @@ rule cancelUnqueuesItsActionsSatisfy(env e, uint256 id) {
 }
 
 /// `cancel` changes nothing else in any Timelock: only hashes of this proposal's actions at its `eta` leave, only from
-/// the Timelock of its type, and nothing enters
-rule cancelRemovesOnlyItsActions(env e, uint256 id, uint8 timelockType, bytes32 hash) {
-    assumeDeployed();
-    assumeSentProposal(id);
+/// the Timelock of its type, and nothing enters. Two rules, by the number of actions
+function checkCancelRemovesOnlyItsActions(env e, uint256 id, uint8 timelockType, bytes32 hash) {
     require timelockType <= 2; // Scope: the three Timelocks
     bool queued0 = isQueuedOn(timelockType, hash);
     bool canceled0 = wasCanceledOn(timelockType, hash);
@@ -132,119 +122,32 @@ rule cancelRemovesOnlyItsActions(env e, uint256 id, uint8 timelockType, bytes32 
     assert own => !isQueuedOn(timelockType, hash);
 }
 
-rule cancelRemovesOnlyItsActionsSatisfy(env e, uint256 id, bytes32 hash) {
+rule cancelRemovesOnlyItsOneAction(env e, uint256 id, uint8 timelockType, bytes32 hash) {
+    require actionCount(id) == 1; // Scope: one action. Two actions are in the next rule
+    assumeDeployed();
+    assumeSentProposal(id);
+    checkCancelRemovesOnlyItsActions(e, id, timelockType, hash);
+}
+
+rule cancelRemovesOnlyItsTwoActions(env e, uint256 id, uint8 timelockType, bytes32 hash) {
+    require actionCount(id) == 2; // Scope: two actions. One action is in the rule above
+    assumeDeployed();
+    assumeSentProposal(id);
+    checkCancelRemovesOnlyItsActions(e, id, timelockType, hash);
+}
+
+rule cancelRemovesOnlyItsOneActionSatisfy(env e, uint256 id, bytes32 hash) {
     assumeDeployed();
     assumeSentProposal(id);
     cancel(e, id);
-    satisfy normalTimelock.queuedTransactions[hash] && typeOf(id) == 0 && etaOf(id) != 0;
+    satisfy normalTimelock.queuedTransactions[hash] && typeOf(id) == 0 && etaOf(id) != 0 && actionCount(id) == 1;
 }
 
-/// Canceling another proposal takes an action from a live one only when that other proposal has the identical action at
-/// the same `eta` on the same Timelock, and that hash was canceled there before
-rule cancelKeepsOtherQueuedActions(env e, uint256 live, uint256 i, uint256 other) {
+rule cancelRemovesOnlyItsTwoActionsSatisfy(env e, uint256 id, bytes32 hash) {
     assumeDeployed();
-    assumeSentProposal(live);
-    assumeSentProposal(other);
-    // Scenario under test: a live proposal, one of its actions, and the cancel of another proposal
-    require isLive(live) && i < actionCount(live) && other != live;
-    uint8 liveType = typeOf(live);
-    bytes32 hash = sentHash(live, i, etaOf(live));
-    bool queued0 = isQueuedOn(liveType, hash);
-    bool canceled0 = wasCanceledOn(liveType, hash);
-    bool shared = sharesSentAction(other, liveType, hash);
-    // The step before: the property holds for the live proposal
-    require queued0 || canceled0;
-    // Two live proposals share a hash only after it was canceled (`sharedActionNeedsCancel`)
-    require shared && isLive(other) => canceled0;
-    // A canceled proposal's actions were canceled at its `eta` (`cancelUnqueuesItsActions`): an `eta` is set only while
-    // the proposal is not canceled, so before the cancel
-    require shared && isCanceled(other) => canceled0;
-    // An executed proposal that is not canceled was Queued when executed. Votes are closed and blocks only grow, so it
-    // reads as Executed (GovernorBravoDelegate.sol:446)
-    require isExecuted(other) && !isCanceled(other) => stateNumber(e, other) == EXECUTED();
-    cancel(e, other);
-    bool queued1 = isQueuedOn(liveType, hash);
-    assert isLive(live);
-    assert queued1 || wasCanceledOn(liveType, hash);
-    assert queued0 && !queued1 => shared && canceled0;
-}
-
-/// The exception: an already canceled proposal is canceled again and takes the action of a live one with it
-rule cancelKeepsOtherQueuedActionsSatisfy(env e, uint256 live, uint256 other) {
-    assumeDeployed();
-    assumeSentProposal(live);
-    assumeSentProposal(other);
-    bytes32 hash = sentHash(live, 0, etaOf(live));
-    bool before = isLive(live) && isCanceled(other) && normalTimelock.queuedTransactions[hash];
-    cancel(e, other);
-    satisfy before && typeOf(live) == 0 && other != live && isLive(live) && !normalTimelock.queuedTransactions[hash];
-}
-
-/// Without an identical action in the other proposal, its cancel never takes an action from a live one
-rule cancelWithoutSharedActionKeepsQueue(env e, uint256 live, uint256 i, uint256 other) {
-    assumeDeployed();
-    assumeSentProposal(live);
-    assumeSentProposal(other);
-    require isLive(live) && i < actionCount(live) && other != live; // Scenario under test, as above
-    uint8 liveType = typeOf(live);
-    bytes32 hash = sentHash(live, i, etaOf(live));
-    require isQueuedOn(liveType, hash); // Scenario under test: the action is queued
-    // Scenario under test: no action of the other proposal has the same target, value, signature and data
-    bytes32 plain = sentHash(live, i, 0);
-    // Compared at one same `eta`, 0, so only the action itself counts
-    require !hasSentAction(other, 0, plain);
-    cancel(e, other);
-    assert isQueuedOn(liveType, hash);
-}
-
-/// Even when both have the same `eta` and the same Timelock
-rule cancelWithoutSharedActionKeepsQueueSatisfy(env e, uint256 live, uint256 other) {
-    assumeDeployed();
-    assumeSentProposal(live);
-    assumeSentProposal(other);
-    bytes32 hash = sentHash(live, 0, etaOf(live));
-    cancel(e, other);
-    satisfy isLive(live) && other != live && isQueuedOn(typeOf(live), hash) && etaOf(live) == etaOf(other)
-        && typeOf(live) == typeOf(other);
-}
-
-// ---------------------------------------------------------------- execute
-
-/// Executing another proposal takes an action from a live one only when that other proposal was live with the identical
-/// action, which again needs a canceled one before, or when an executed action cancels such a proposal
-rule executeKeepsOtherQueuedActions(env e, uint256 live, uint256 i, uint256 other) {
-    assumeDeployed();
-    assumeSentProposal(live);
-    assumeSentProposal(other);
-    // Scenario under test: a live proposal, one of its actions, and the execution of another proposal
-    require isLive(live) && i < actionCount(live) && other != live;
-    uint8 liveType = typeOf(live);
-    bytes32 hash = sentHash(live, i, etaOf(live));
-    bool queued0 = isQueuedOn(liveType, hash);
-    bool canceled0 = wasCanceledOn(liveType, hash);
-    bool shared = sharesSentAction(other, liveType, hash);
-    // The step before: the property holds for the live proposal
-    require queued0 || canceled0;
-    // Two live proposals share a hash only after it was canceled (`sharedActionNeedsCancel`)
-    require shared && isLive(other) => canceled0;
-    address timelock = timelockOf(liveType);
-    require !canceledNowG[timelock][hash]; // Start of the record
-    execute(e, other);
-    bool queued1 = isQueuedOn(liveType, hash);
-    assert queued1 || wasCanceledOn(liveType, hash);
-    assert queued0 && !queued1 => shared || canceledNowG[timelock][hash];
-}
-
-/// Two live proposals share an action (`sharedActionNeedsCancelSatisfy`): executing one takes it from the
-/// other, which can then not be executed
-rule executeKeepsOtherQueuedActionsSatisfy(env e, uint256 live, uint256 other) {
-    assumeDeployed();
-    assumeSentProposal(live);
-    assumeSentProposal(other);
-    bytes32 hash = sentHash(live, 0, etaOf(live));
-    bool before = isLive(live) && normalTimelock.queuedTransactions[hash];
-    execute(e, other);
-    satisfy before && typeOf(live) == 0 && other != live && isLive(live) && !normalTimelock.queuedTransactions[hash];
+    assumeSentProposal(id);
+    cancel(e, id);
+    satisfy normalTimelock.queuedTransactions[hash] && typeOf(id) == 0 && etaOf(id) != 0 && actionCount(id) == 2;
 }
 
 // ---------------------------------------------------------------- queue

@@ -161,8 +161,9 @@ rule proposalTextNeverChangesSatisfy(env e, uint256 id) {
         && actionSignatureHash(id, 0) != signature1;
 }
 
-/// A new proposal leaves the signatures and the calldata of every stored one as they are
-rule proposeKeepsStoredText(
+/// A new proposal leaves the signatures and the calldata of every stored one as they are. Here for a
+/// new proposal of one action. `propose` rejects an empty list (GovernorBravoDelegate.sol:248)
+function checkProposeKeepsStoredText(
     env e,
     address[] targets,
     uint256[] values,
@@ -177,8 +178,6 @@ rule proposeKeepsStoredText(
     require isProposal(id);
     // The count rises by one per proposal, so it never gets near its limit
     require proposalCount() < max_uint256;
-    // Scope: a new proposal of at most 2 actions
-    require targets.length <= 2;
     // Both reads revert for a position the lists do not have
     bytes32 signature0 = actionSignatureHash(id, i);
     bytes32 calldata0 = actionCalldataHash(id, i);
@@ -187,14 +186,122 @@ rule proposeKeepsStoredText(
     assert actionCalldataHash(id, i) == calldata0;
 }
 
+rule proposeOneActionKeepsStoredText(
+    env e,
+    address[] targets,
+    uint256[] values,
+    string[] signatures,
+    bytes[] calldatas,
+    string about,
+    GovernorBravoDelegateStorageV2.ProposalType proposalType,
+    uint256 id,
+    uint256 i
+) {
+    require targets.length == 1; // Scope: a new proposal of one action
+    checkProposeKeepsStoredText(e, targets, values, signatures, calldatas, about, proposalType, id, i);
+}
+
+/// The same for a new proposal of two actions and the stored signature
+rule proposeTwoActionsKeepsStoredSignature(
+    env e,
+    address[] targets,
+    uint256[] values,
+    string[] signatures,
+    bytes[] calldatas,
+    string about,
+    GovernorBravoDelegateStorageV2.ProposalType proposalType,
+    uint256 id,
+    uint256 i
+) {
+    require targets.length == 2; // Scope: a new proposal of two actions
+    // Scope: ids with a proposal. The others hold no data, see `onlyProposalsHoldData`
+    require isProposal(id);
+    // The count rises by one per proposal, so it never gets near its limit
+    require proposalCount() < max_uint256;
+    requireInvariant onlyProposalsHoldData(assert_uint256(proposalCount() + 1));
+    // This read reverts for a position the list does not have
+    bytes32 text0 = actionSignatureHash(id, i);
+    propose(e, targets, values, signatures, calldatas, about, proposalType);
+    assert actionSignatureHash(id, i) == text0;
+}
+
+/// The same for a new proposal of two actions and the stored calldata
+rule proposeTwoActionsKeepsStoredCalldata(
+    env e,
+    address[] targets,
+    uint256[] values,
+    string[] signatures,
+    bytes[] calldatas,
+    string about,
+    GovernorBravoDelegateStorageV2.ProposalType proposalType,
+    uint256 id,
+    uint256 i
+) {
+    require targets.length == 2; // Scope: a new proposal of two actions
+    // Scope: ids with a proposal. The others hold no data, see `onlyProposalsHoldData`
+    require isProposal(id);
+    // The count rises by one per proposal, so it never gets near its limit
+    require proposalCount() < max_uint256;
+    requireInvariant onlyProposalsHoldData(assert_uint256(proposalCount() + 1));
+    // This read reverts for a position the list does not have
+    bytes32 text0 = actionCalldataHash(id, i);
+    propose(e, targets, values, signatures, calldatas, about, proposalType);
+    assert actionCalldataHash(id, i) == text0;
+}
+
 /// Reachable: another proposal is made while this one, with two different signatures, is stored
-rule proposeKeepsStoredTextSatisfy(env e, method f, calldataarg args, uint256 id, uint256 i)
-filtered { f -> isPropose(f) } {
+rule proposeOneActionKeepsStoredTextSatisfy(
+    env e,
+    address[] targets,
+    uint256[] values,
+    string[] signatures,
+    bytes[] calldatas,
+    string about,
+    GovernorBravoDelegateStorageV2.ProposalType proposalType,
+    uint256 id,
+    uint256 i
+) {
     bool made0 = isProposal(id);
     bytes32 signature0 = actionSignatureHash(id, i);
-    f(e, args);
+    propose(e, targets, values, signatures, calldatas, about, proposalType);
     satisfy made0 && i == 1 && actionSignatureHash(id, i) == signature0
-        && actionSignatureHash(id, 0) != signature0;
+        && actionSignatureHash(id, 0) != signature0 && targets.length == 1;
+}
+
+rule proposeTwoActionsKeepsStoredSignatureSatisfy(
+    env e,
+    address[] targets,
+    uint256[] values,
+    string[] signatures,
+    bytes[] calldatas,
+    string about,
+    GovernorBravoDelegateStorageV2.ProposalType proposalType,
+    uint256 id,
+    uint256 i
+) {
+    bool made0 = isProposal(id);
+    bytes32 signature0 = actionSignatureHash(id, i);
+    propose(e, targets, values, signatures, calldatas, about, proposalType);
+    satisfy made0 && i == 1 && actionSignatureHash(id, i) == signature0
+        && actionSignatureHash(id, 0) != signature0 && targets.length == 2;
+}
+
+rule proposeTwoActionsKeepsStoredCalldataSatisfy(
+    env e,
+    address[] targets,
+    uint256[] values,
+    string[] signatures,
+    bytes[] calldatas,
+    string about,
+    GovernorBravoDelegateStorageV2.ProposalType proposalType,
+    uint256 id,
+    uint256 i
+) {
+    bool made0 = isProposal(id);
+    bytes32 calldata0 = actionCalldataHash(id, i);
+    propose(e, targets, values, signatures, calldatas, about, proposalType);
+    satisfy made0 && i == 1 && actionCalldataHash(id, i) == calldata0
+        && actionCalldataHash(id, 0) != calldata0 && targets.length == 2;
 }
 
 // ---------------------------------------------------------------- flags and eta

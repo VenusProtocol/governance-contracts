@@ -176,10 +176,28 @@ rule switchChangesOnlyWithPermissionSatisfy(env e, string updateType) {
 /// Only a listed type can be active (RiskOracle.sol:122, :123, :141)
 invariant activeTypeIsListed(bytes32 key)
     isActive(key) => typeExists(key)
-    // The harness helper is not part of the contract
-    filtered { f -> f.selector != sig:clearNextTypeSlot().selector }
+    // `addUpdateType` is in the rule below, where the text is a named argument. The harness helper is not part of the
+    // contract
+    filtered {
+        f -> f.selector != sig:clearNextTypeSlot().selector && f.selector != sig:addUpdateType(string).selector
+    }
 
-rule activeTypeIsListedSatisfy(env e, string newType) {
+/// A listed type is switched back on
+rule activeTypeIsListedSatisfy(env e, string updateType) {
+    bytes32 key = stringHash(updateType);
+    requireInvariant activeTypeIsListed(key);
+    setUpdateTypeActive(e, updateType, true);
+    satisfy isActive(key) && typeExists(key) && typeCount() == 2;
+}
+
+/// The same after adding a type
+rule activeTypeIsListedAfterAdding(env e, string newType, bytes32 key) {
+    requireInvariant activeTypeIsListed(key);
+    addUpdateType(e, newType);
+    assert isActive(key) => typeExists(key);
+}
+
+rule activeTypeIsListedAfterAddingSatisfy(env e, string newType) {
     bytes32 key = stringHash(newType);
     requireInvariant activeTypeIsListed(key);
     bool active0 = isActive(key);
@@ -190,10 +208,27 @@ rule activeTypeIsListedSatisfy(env e, string newType) {
 /// No type is listed twice (RiskOracle.sol:118)
 invariant noTypeIsListedTwice(uint256 i, uint256 j)
     i < j && j < typeCount() => typeHashAt(i) != typeHashAt(j)
-    // The harness helper is not part of the contract
-    filtered { f -> f.selector != sig:clearNextTypeSlot().selector }
+    // `addUpdateType` is in the rule below, where the text is a named argument. The harness helper is not part of the
+    // contract
+    filtered {
+        f -> f.selector != sig:clearNextTypeSlot().selector && f.selector != sig:addUpdateType(string).selector
+    }
 
-rule noTypeIsListedTwiceSatisfy(env e, string newType) {
+/// Two different types are listed while one is switched
+rule noTypeIsListedTwiceSatisfy(env e, string updateType) {
+    requireInvariant noTypeIsListedTwice(0, 1);
+    setUpdateTypeActive(e, updateType, false);
+    satisfy typeCount() == 2 && typeHashAt(0) != typeHashAt(1);
+}
+
+/// The same after adding a type
+rule noTypeIsListedTwiceAfterAdding(env e, string newType, uint256 i, uint256 j) {
+    requireInvariant noTypeIsListedTwice(i, j);
+    addUpdateType(e, newType);
+    assert i < j && j < typeCount() => typeHashAt(i) != typeHashAt(j);
+}
+
+rule noTypeIsListedTwiceAfterAddingSatisfy(env e, string newType) {
     requireInvariant noTypeIsListedTwice(0, 1);
     addUpdateType(e, newType);
     satisfy typeCount() == 2 && typeHashAt(0) != typeHashAt(1) && typeLengthAt(0) == typeLengthAt(1);
@@ -202,11 +237,28 @@ rule noTypeIsListedTwiceSatisfy(env e, string newType) {
 /// Every listed type has 1 to 64 bytes (RiskOracle.sol:113)
 invariant listedTypeLengthIsInRange(uint256 i)
     i < typeCount() => typeLengthAt(i) >= 1 && typeLengthAt(i) <= 64
-    // The harness helper is not part of the contract
-    filtered { f -> f.selector != sig:clearNextTypeSlot().selector }
+    // `addUpdateType` is in the rule below, where the text is a named argument. The harness helper is not part of the
+    // contract
+    filtered {
+        f -> f.selector != sig:clearNextTypeSlot().selector && f.selector != sig:addUpdateType(string).selector
+    }
+
+/// A type of one byte is listed while it is switched off
+rule listedTypeLengthIsInRangeSatisfy(env e, string updateType) {
+    requireInvariant listedTypeLengthIsInRange(0);
+    setUpdateTypeActive(e, updateType, false);
+    satisfy typeCount() == 1 && typeLengthAt(0) == 1;
+}
+
+/// The same after adding a type
+rule listedTypeLengthIsInRangeAfterAdding(env e, string newType, uint256 i) {
+    requireInvariant listedTypeLengthIsInRange(i);
+    addUpdateType(e, newType);
+    assert i < typeCount() => typeLengthAt(i) >= 1 && typeLengthAt(i) <= 64;
+}
 
 /// A text of one byte is listed
-rule listedTypeLengthIsInRangeSatisfy(env e, string newType) {
+rule listedTypeLengthIsInRangeAfterAddingSatisfy(env e, string newType) {
     addUpdateType(e, newType);
     satisfy typeCount() == 1 && typeLengthAt(0) == 1;
 }

@@ -7,6 +7,7 @@
  *
  * Limits: every string and bytes value, given or stored, has at most 96 bytes (`loop_iter` 3 and
  * `hashing_length_bound` 96 in the conf). The stewards accept values of 32 or 64 bytes, and a type has at most 64.
+ * The rules on the stored new value, previous value and additional data take lengths of 0, 32, 64 or 96 bytes.
  */
 
 methods {
@@ -32,6 +33,9 @@ function assumeReadable(uint256 id) {
     // Scope: the limit in the header
     require a <= 96 && b <= 96 && c <= 96 && d <= 96 && f <= 96;
 }
+
+/// Whole 32 byte words. The Prover only approximates how Solidity cuts off a last word that is partly used
+definition isWholeWords(uint256 length) returns bool = length == 0 || length == 32 || length == 64 || length == 96;
 
 /// Publishing reverts for a sender that is not authorized, a type that is not active, and market 0
 /// (RiskOracle.sol:43, :283, :285)
@@ -199,6 +203,8 @@ rule publishStoresNewValue(
     env e, string referenceId, bytes newValue, string updateType, address market, uint96 poolId, uint32 dstEid,
     bytes additionalData
 ) {
+    // Scope: the lengths in the header
+    require isWholeWords(newValue.length);
     bytes32 given = bytesHash(newValue);
     publishRiskParameterUpdate(e, referenceId, newValue, updateType, market, poolId, dstEid, additionalData);
     assert newValueHash(counter()) == given;
@@ -218,6 +224,8 @@ rule publishStoresAdditionalData(
     env e, string referenceId, bytes newValue, string updateType, address market, uint96 poolId, uint32 dstEid,
     bytes additionalData
 ) {
+    // Scope: the lengths in the header
+    require isWholeWords(additionalData.length);
     bytes32 given = bytesHash(additionalData);
     publishRiskParameterUpdate(e, referenceId, newValue, updateType, market, poolId, dstEid, additionalData);
     assert additionalDataHash(counter()) == given;
@@ -239,7 +247,14 @@ rule publishRecordsPreviousValue(
     env e, string referenceId, bytes newValue, string updateType, address market, uint96 poolId, uint32 dstEid,
     bytes additionalData
 ) {
-    bytes32 previous = newValueHash(latestId(stringHash(updateType), market));
+    uint256 latest0 = latestId(stringHash(updateType), market);
+    // Shown by `latestIdMatchesItsPair` in RiskOracleUpdates.spec
+    require latest0 <= counter();
+    uint256 a; uint256 b; uint256 length; uint256 c; uint256 d;
+    a, b, length, c, d = contentLengths(latest0);
+    // Scope: the lengths in the header
+    require isWholeWords(length);
+    bytes32 previous = newValueHash(latest0);
     publishRiskParameterUpdate(e, referenceId, newValue, updateType, market, poolId, dstEid, additionalData);
     assert previousValueHash(counter()) == previous;
 }

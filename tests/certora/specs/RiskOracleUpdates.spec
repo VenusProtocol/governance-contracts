@@ -201,15 +201,63 @@ rule latestIdMovesOnlyToNewUpdateSatisfy(
 
 /// Every stored update keeps its type under the hash of that type (RiskOracle.sol:284, :297)
 invariant storedTypeKeyIsHashOfType(uint256 id)
-    isStored(id) => currentContract.updatesById[id].updateTypeKey == updateTypeHash(id);
+    isStored(id) => currentContract.updatesById[id].updateTypeKey == updateTypeHash(id)
+    // The two publish functions are in the rules below, where the texts are named arguments
+    filtered { f -> !isPublish(f) }
 
-rule storedTypeKeyIsHashOfTypeSatisfy(
+/// A stored update keeps its type while a sender is added
+rule storedTypeKeyIsHashOfTypeSatisfy(env e, address sender) {
+    requireInvariant storedTypeKeyIsHashOfType(1);
+    addAuthorizedSender(e, sender);
+    satisfy counter() == 1 && currentContract.updatesById[1].updateTypeKey == updateTypeHash(1);
+}
+
+/// The same after a publish
+rule storedTypeKeyIsHashOfTypeAfterPublish(
+    env e, string referenceId, bytes newValue, string updateType, address market, uint96 poolId, uint32 dstEid,
+    bytes additionalData, uint256 id
+) {
+    requireInvariant storedTypeKeyIsHashOfType(id);
+    publishRiskParameterUpdate(e, referenceId, newValue, updateType, market, poolId, dstEid, additionalData);
+    assert isStored(id) => currentContract.updatesById[id].updateTypeKey == updateTypeHash(id);
+}
+
+rule storedTypeKeyIsHashOfTypeAfterPublishSatisfy(
     env e, string referenceId, bytes newValue, string updateType, address market, uint96 poolId, uint32 dstEid,
     bytes additionalData
 ) {
     publishRiskParameterUpdate(e, referenceId, newValue, updateType, market, poolId, dstEid, additionalData);
     satisfy counter() == 1 && currentContract.updatesById[1].updateTypeKey == updateTypeHash(1)
         && updateType.length == 9;
+}
+
+/// The same after a bulk publish of one entry, for a type of 0, 32 or 64 bytes. The Prover only approximates how a text
+/// that does not fill its last 32 bytes is stored from a list. The rule above covers the other lengths, and
+/// RiskOracleBulkContent.spec shows that a bulk call hands each entry to the same publish step
+rule storedTypeKeyIsHashOfTypeAfterBulk(
+    env e, string[] referenceIds, bytes[] newValues, string[] updateTypes, address[] markets, uint96[] poolIds,
+    uint32[] dstEids, bytes[] additionalData, uint256 id
+) {
+    // Scenario under test: one entry
+    require referenceIds.length == 1 && updateTypes.length == 1;
+    // Scope: the lengths above
+    require updateTypes[0].length == 0 || updateTypes[0].length == 32 || updateTypes[0].length == 64;
+    requireInvariant storedTypeKeyIsHashOfType(id);
+    publishBulkRiskParameterUpdates(
+        e, referenceIds, newValues, updateTypes, markets, poolIds, dstEids, additionalData
+    );
+    assert isStored(id) => currentContract.updatesById[id].updateTypeKey == updateTypeHash(id);
+}
+
+rule storedTypeKeyIsHashOfTypeAfterBulkSatisfy(
+    env e, string[] referenceIds, bytes[] newValues, string[] updateTypes, address[] markets, uint96[] poolIds,
+    uint32[] dstEids, bytes[] additionalData
+) {
+    publishBulkRiskParameterUpdates(
+        e, referenceIds, newValues, updateTypes, markets, poolIds, dstEids, additionalData
+    );
+    satisfy referenceIds.length == 1 && updateTypes.length == 1 && updateTypes[0].length == 32 && counter() == 1
+        && currentContract.updatesById[1].updateTypeKey == updateTypeHash(1);
 }
 
 /// The strings and bytes at id 0 and above the counter are empty, so a first update records an empty previous value
@@ -227,7 +275,7 @@ rule noContentOutsideCounterSatisfy(
 }
 
 /// No function changes a string or bytes field of a stored update (RiskOracle.sol:306). View and pure functions are
-/// filtered: they change nothing
+/// filtered: they change nothing. The bulk function has its own rule in RiskOracleBulk.spec
 rule storedContentNeverChanges(env e, method f, calldataarg args, uint256 id) filtered {
     f -> !f.isView && !f.isPure
 } {

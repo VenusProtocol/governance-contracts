@@ -1,3 +1,4 @@
+import "GovernorProposalSetup.spec";
 import "XvsVaultSummary.spec";
 
 /*
@@ -15,7 +16,7 @@ import "XvsVaultSummary.spec";
  * Timelock to the Governor (TargetModel makes the same calls with another sender, which can hold any role). Each such
  * step is a call to one Governor or Timelock function. The rules on one step hold for any caller, so for the property
  * in GovernorQueuedActions.spec they cover these steps too. A nested execution makes its own calls and unqueues its own
- * actions, on top of what GovernorExecute.spec counts for the outer one.
+ * actions, on top of what GovernorSteps.spec counts for the outer one.
  *
  * Left out: a Timelock that accepts the admin role of another Timelock. It needs a passed proposal that names it, and
  * from then on the Governor is no longer the admin there, which `assumeDeployed` excludes.
@@ -43,14 +44,6 @@ methods {
     function _.proposalCount() external => NONDET;
 
     function timelockHash(uint256, uint256, uint256) external returns (bytes32) envfree;
-    function sentHash(uint256, uint256, uint256) external returns (bytes32) envfree;
-    function sentTextsFit(uint256, uint256) external returns (bool) envfree;
-    // Only `sentHash` calls it, on the Governor harness itself
-    function _.hashAction(address, uint256, string, bytes, uint256) external => DISPATCHER(true);
-    function signatureLength(uint256, uint256) external returns (uint256) envfree;
-    function calldataLength(uint256, uint256) external returns (uint256) envfree;
-    function actionTarget(uint256, uint256) external returns (address) envfree;
-    function actionValue(uint256, uint256) external returns (uint256) envfree;
     function NormalTimelock.GRACE_PERIOD() external returns (uint256) envfree;
     function NormalTimelock.MINIMUM_DELAY() external returns (uint256) envfree;
 
@@ -60,20 +53,6 @@ methods {
         TargetModel.callBack(uint256, uint256)
     ] default NONDET;
 }
-
-definition typeOf(uint256 id) returns uint8 = currentContract.proposals[id].proposalType;
-definition etaOf(uint256 id) returns uint256 = currentContract.proposals[id].eta;
-definition isCanceled(uint256 id) returns bool = currentContract.proposals[id].canceled;
-definition isExecuted(uint256 id) returns bool = currentContract.proposals[id].executed;
-definition actionCount(uint256 id) returns uint256 = currentContract.proposals[id].targets.length;
-
-/// Queued, and neither executed nor canceled since
-definition isLive(uint256 id) returns bool = etaOf(id) != 0 && !isExecuted(id) && !isCanceled(id);
-
-/// Results of `stateNumber`, in the order of the enum (GovernorBravoInterfaces.sol `ProposalState`)
-definition SUCCEEDED() returns uint8 = 4;
-definition QUEUED() returns uint8 = 5;
-definition EXECUTED() returns uint8 = 7;
 
 function timelockOf(uint8 proposalType) returns address {
     if (proposalType == 0) {
@@ -124,24 +103,6 @@ function assumeDeployed() {
         && criticalTimelock.delay >= normalTimelock.MINIMUM_DELAY();
 }
 
-/// A proposal as `propose` stores it, within the limits in the header
-function assumeProposal(uint256 id) {
-    // `propose` takes the type as an enum of three values (GovernorBravoDelegate.sol:233)
-    require typeOf(id) <= 2;
-    // Equal lists, at least one action (GovernorBravoDelegate.sol:243, :248)
-    require currentContract.proposals[id].values.length == actionCount(id)
-        && currentContract.proposals[id].signatures.length == actionCount(id)
-        && currentContract.proposals[id].calldatas.length == actionCount(id);
-    // Scope: at most 2 actions
-    require actionCount(id) == 1 || actionCount(id) == 2;
-    // Scope: short signatures and calldata
-    require signatureLength(id, 0) <= 64 && calldataLength(id, 0) <= 64;
-    if (actionCount(id) == 2) {
-        // The same scope for the second action
-        require signatureLength(id, 1) <= 64 && calldataLength(id, 1) <= 64;
-    }
-}
-
 /// Whether one of the proposal's actions has this hash at `eta`
 function hasAction(uint256 id, uint256 eta, bytes32 hash) returns bool {
     if (timelockHash(id, 0, eta) == hash) {
@@ -149,28 +110,6 @@ function hasAction(uint256 id, uint256 eta, bytes32 hash) returns bool {
     }
     if (actionCount(id) == 2) {
         return timelockHash(id, 1, eta) == hash;
-    }
-    return false;
-}
-
-/// `assumeProposal` for the rules on `cancel` and `execute`, which encode signatures and calldata straight from storage
-function assumeSentProposal(uint256 id) {
-    assumeProposal(id);
-    // Scope: the same limit of 64 bytes, for the lengths as that encoding reads them
-    require sentTextsFit(id, 0);
-    if (actionCount(id) == 2) {
-        // The same scope for the second action
-        require sentTextsFit(id, 1);
-    }
-}
-
-/// `hasAction` for the rules on `cancel` and `execute`
-function hasSentAction(uint256 id, uint256 eta, bytes32 hash) returns bool {
-    if (sentHash(id, 0, eta) == hash) {
-        return true;
-    }
-    if (actionCount(id) == 2) {
-        return sentHash(id, 1, eta) == hash;
     }
     return false;
 }

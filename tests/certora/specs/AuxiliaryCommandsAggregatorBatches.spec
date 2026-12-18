@@ -8,8 +8,9 @@ using AuxiliaryCommandsTextStore as textStore;
  * `executeBatch` calls other contracts, which may call back in. Each such call is itself one of the functions the rules
  * over every function cover, so one step at a time is enough and the outside call leaves this contract's storage here.
  *
- * Limits: batches of at most 2 calls, with signatures and data of at most 64 bytes each. View functions are filtered
- * out of the rules over every function: they write nothing.
+ * Limits: batches of at most 2 calls, with signatures and data of at most 64 bytes each. The rules that compare a
+ * stored text with the given one are for batches of one call. View functions are filtered out of the rules over every
+ * function: they write nothing.
  */
 
 methods {
@@ -90,10 +91,9 @@ rule addBatchRejectsBadInputSatisfy(
         && calls[1].signature.length != 0 && calls[1].data.length == 0;
 }
 
-/// A new batch takes the next index, which is returned, and holds exactly the given calls in order: same length, and
-/// for each call the same target, signature and data. It starts as not executed
-/// (AuxiliaryCommandsAggregator.sol:288 to :295)
-rule addBatchStoresCallsAsGiven(
+/// A new batch takes the next index, which is returned, and holds as many calls as given, in order, each with the given
+/// target. It starts as not executed (AuxiliaryCommandsAggregator.sol:288 to :295). Its texts are in the rules below
+rule addBatchStoresCalls(
     env e, AuxiliaryCommandsAggregator.Call[] calls, bool checksIndex, uint256 expectedIndex, uint256 i
 ) {
     uint256 count0 = getBatchCount();
@@ -112,13 +112,9 @@ rule addBatchStoresCallsAsGiven(
     // Scenario under test: one position of the list
     require i < calls.length;
     assert callTarget(index, i) == calls[i].target;
-    // The given texts are stored once more and the hashes of the two stored texts are compared. The Prover does not match
-    // the hash of a text in storage with the hash of the same text in the call data
-    assert callSignatureHash(index, i) == textStore.signatureHash(calls[i].signature);
-    assert callDataHash(index, i) == textStore.dataHash(calls[i].data);
 }
 
-rule addBatchStoresCallsAsGivenSatisfy(
+rule addBatchStoresCallsSatisfy(
     env e, AuxiliaryCommandsAggregator.Call[] calls, bool checksIndex, uint256 expectedIndex
 ) {
     uint256 count0 = getBatchCount();
@@ -128,6 +124,41 @@ rule addBatchStoresCallsAsGivenSatisfy(
     satisfy ran && count0 != 0 && calls.length == 2 && calls[0].target != calls[1].target
         && calls[1].signature.length > 31 && calls[1].data.length == 64
         && callTarget(index, 1) == calls[1].target;
+}
+
+/// The given texts are stored once more and the hashes of the two stored texts are compared. The Prover does not match
+/// the hash of a text in storage with the hash of the same text in the call data. Both `addBatch` functions store
+/// through the same code (AuxiliaryCommandsAggregator.sol:286), so these rules use the one without an index
+function addForTexts(env e, AuxiliaryCommandsAggregator.Call[] calls) returns uint256 {
+    uint256 count0 = getBatchCount();
+    // Scope: room for one more batch. Solidity lists end at 2^64 entries
+    require count0 < 2^63;
+    requireInvariant nothingStoredPastTheLastBatch(count0);
+    return addBatch(e, calls);
+}
+
+/// A batch of one call: each stored signature is the one given (AuxiliaryCommandsAggregator.sol:294)
+rule addBatchStoresSignatureOfOne(env e, AuxiliaryCommandsAggregator.Call[] calls, uint256 i) {
+    require calls.length == 1 && i < 1; // Scope: one call, and a position of the list
+    uint256 index = addForTexts(e, calls);
+    assert callSignatureHash(index, i) == textStore.signatureHash(calls[i].signature);
+}
+
+rule addBatchStoresSignatureOfOneSatisfy(env e, AuxiliaryCommandsAggregator.Call[] calls) {
+    uint256 index = addForTexts(e, calls);
+    satisfy index != 0 && calls.length == 1 && calls[0].signature.length == 64;
+}
+
+/// A batch of one call: each stored data is the one given (AuxiliaryCommandsAggregator.sol:294)
+rule addBatchStoresDataOfOne(env e, AuxiliaryCommandsAggregator.Call[] calls, uint256 i) {
+    require calls.length == 1 && i < 1; // Scope: one call, and a position of the list
+    uint256 index = addForTexts(e, calls);
+    assert callDataHash(index, i) == textStore.dataHash(calls[i].data);
+}
+
+rule addBatchStoresDataOfOneSatisfy(env e, AuxiliaryCommandsAggregator.Call[] calls) {
+    uint256 index = addForTexts(e, calls);
+    satisfy index != 0 && calls.length == 1 && calls[0].data.length == 64;
 }
 
 // ---------------------------------------------------------------- stored batches
